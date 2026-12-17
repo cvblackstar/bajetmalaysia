@@ -1,40 +1,12 @@
 <!DOCTYPE html>
 <html lang="ms">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sekilas: Screen Translator — Aplikasi Android oleh Bajet MY</title>
-    <meta name="description" content="Sekilas terjemah teks Cina dan Jepun di skrin telefon terus ke Bahasa Melayu atau English. Sesuai untuk beli-belah di Taobao, 1688 dan Pinduoduo. Percuma di Google Play.">
-    <link rel="stylesheet" href="style.css?v=20260923-2">
-    <style>
-        .app-hero{padding:4.5rem 1.25rem 3.5rem;background:linear-gradient(135deg,#0b2b4a,#1d5fa0);color:#fff;text-align:center}
-        .app-hero img.app-icon{width:112px;height:112px;border-radius:26px;box-shadow:0 10px 30px rgba(0,0,0,.3)}
-        .app-hero h1{color:#fff !important;-webkit-text-fill-color:#fff;background:none;margin:1rem 0 .5rem;font-size:clamp(2rem,5vw,3rem)}
-        .app-hero p{max-width:680px;margin:0 auto 1.75rem;line-height:1.7;color:#e7f0f7}
-        .play-btn{display:inline-flex;align-items:center;gap:.6rem;background:#000;color:#fff;padding:.85rem 1.5rem;border-radius:12px;text-decoration:none;font-weight:700;border:1px solid rgba(255,255,255,.35)}
-        .play-btn:hover{background:#1a1a1a}
-        .play-btn small{display:block;font-weight:400;font-size:.75rem;opacity:.85}
-        .app-sub{font-size:.9rem;color:#cfe0ee;margin-top:.9rem}
-        .app-wrap{max-width:1100px;margin:auto;padding:3.5rem 1.25rem}
-        .app-wrap h2{text-align:center;margin-bottom:1.25rem}
-        .steps,.features{display:grid;gap:1.25rem;margin:0 0 3.5rem}
-        .steps{grid-template-columns:repeat(3,1fr)}
-        .features{grid-template-columns:repeat(2,1fr)}
-        .app-card{background:#fff;border:1px solid #e4e9ee;border-radius:16px;padding:1.5rem;box-shadow:0 5px 18px rgba(0,0,0,.05)}
-        .app-card h3{margin:.25rem 0 .5rem}
-        .app-card p,.app-note{line-height:1.7;color:#52606d;margin:0}
-        .step-no{display:inline-block;width:2rem;height:2rem;border-radius:50%;background:#0b5a88;color:#fff;font-weight:800;text-align:center;line-height:2rem}
-        .shots{display:flex;gap:1rem;overflow-x:auto;padding:0 0 1rem;margin:0 0 3.5rem;scroll-snap-type:x mandatory;justify-content:center}
-        .shots img{width:220px;height:auto;border-radius:18px;border:1px solid #e4e9ee;box-shadow:0 5px 18px rgba(0,0,0,.08);scroll-snap-align:center;flex:0 0 auto}
-        .app-links{text-align:center;line-height:2}
-        .app-links a{color:#075985;margin:0 .6rem}
-        @media(max-width:800px){.steps,.features{grid-template-columns:1fr}.shots{justify-content:flex-start}}
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sekilas: Screen Translator — terjemah skrin ke Bahasa Melayu</title>
+<meta name="description" content="Sekilas terjemah teks Cina dan Jepun di skrin telefon terus ke Bahasa Melayu atau English, betul-betul atas teks asal. Percuma di Google Play.">
 <link rel="icon" href="favicon.ico" sizes="32x32">
-<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png">
-<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
-<link rel="manifest" href="site.webmanifest">
 <link rel="canonical" href="https://bajetmy.my/sekilas.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Bajet MY">
@@ -47,9 +19,171 @@
 <meta property="og:image" content="https://bajetmy.my/assets/sekilas/og-sekilas.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://bajetmy.my/assets/sekilas/og-sekilas.jpg">
+<meta name="theme-color" content="#4f46e5">
 <link rel="stylesheet" href="fonts.css">
-<link rel="stylesheet" href="theme-glass.css?v=20261118">
-<script src="site-ui.js?v=20261118" data-skin="glass"></script>
+<style>
+:root{
+  --ink:#1e1b4b;--muted:#4c4a6b;--blue:#1d4ed8;--indigo:#4f46e5;--violet:#6d28d9;
+  --glass:rgba(255,255,255,.62);--glass-strong:rgba(255,255,255,.8);--edge:rgba(255,255,255,.95);
+  --shadow:0 18px 50px rgba(49,46,129,.14);--r:24px;
+  --hero:linear-gradient(135deg,#6d28d9,#4f46e5 50%,#1d4ed8);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Plus Jakarta Sans",system-ui,sans-serif;color:var(--ink);line-height:1.6;
+  background:linear-gradient(160deg,#e6dfff 0%,#ddefff 45%,#ffe6da 100%);min-height:100vh;overflow-x:hidden}
+body::before,body::after{content:"";position:fixed;z-index:-1;border-radius:50%;filter:blur(70px);opacity:.55;pointer-events:none}
+body::before{width:520px;height:520px;background:#a78bfa;top:-160px;left:-140px}
+body::after{width:460px;height:460px;background:#7dd3fc;bottom:-160px;right:-120px}
+h1,h2,h3{font-family:"Bricolage Grotesque","Plus Jakarta Sans",sans-serif;line-height:1.15;margin:0}
+a{color:var(--blue)}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+.glass{background:var(--glass);border:1px solid var(--edge);border-radius:var(--r);box-shadow:var(--shadow);
+  -webkit-backdrop-filter:blur(18px) saturate(1.4);backdrop-filter:blur(18px) saturate(1.4)}
+html[lang=ms] [data-l=en],html[lang=en] [data-l=ms]{display:none!important}
+
+.top{position:sticky;top:12px;z-index:20;margin:12px auto 0;max-width:1140px;padding:0 20px}
+.top .bar{display:flex;align-items:center;gap:16px;padding:10px 12px 10px 14px;border-radius:999px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:800;font-size:1.1rem}
+.brand img{width:34px;height:34px;border-radius:10px}
+.nav{display:flex;gap:4px;margin-left:auto}
+.nav a{color:var(--muted);text-decoration:none;font-weight:600;font-size:.92rem;padding:8px 12px;border-radius:999px}
+.nav a:hover{background:rgba(255,255,255,.7);color:var(--ink)}
+.lang{display:flex;background:rgba(30,27,75,.08);border-radius:999px;padding:3px}
+.lang button{border:0;background:none;font:700 .85rem "Plus Jakarta Sans",sans-serif;color:var(--muted);padding:6px 12px;border-radius:999px;cursor:pointer}
+.lang button[aria-pressed=true]{background:#fff;color:var(--indigo);box-shadow:0 2px 8px rgba(49,46,129,.15)}
+
+.play{display:inline-flex;align-items:center;gap:12px;background:#0b0b12;color:#fff;text-decoration:none;
+  padding:12px 24px 12px 18px;border-radius:16px;border:1px solid #3a3a48;box-shadow:0 10px 30px rgba(11,11,18,.25);transition:transform .2s,box-shadow .2s}
+.play:hover{transform:translateY(-2px);box-shadow:0 14px 36px rgba(11,11,18,.32)}
+.play svg{width:34px;height:38px;flex:none}
+.play small{display:block;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;opacity:.85;line-height:1.1}
+.play b{display:block;font-size:1.45rem;font-weight:700;line-height:1.1}
+.play.sm{padding:6px 14px 6px 10px;border-radius:999px;gap:8px}
+.play.sm svg{width:18px;height:20px}.play.sm b{font-size:.9rem}
+
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:64px 0 40px}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:999px;background:var(--glass-strong);border:1px solid var(--edge);font-weight:700;font-size:.85rem;color:var(--indigo)}
+.pill i{width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 4px rgba(34,197,94,.2)}
+.hero h1{font-size:clamp(2.4rem,5.4vw,4rem);margin:18px 0 16px;letter-spacing:-.02em}
+.hero h1 span{background:var(--hero);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{font-size:1.15rem;color:var(--muted);max-width:560px;margin:0 0 28px}
+.hero .meta{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:22px;color:var(--muted);font-size:.92rem;font-weight:600}
+.hero .meta span::before{content:"✓";color:var(--indigo);margin-right:6px;font-weight:800}
+
+.stage{position:relative;display:flex;justify-content:center}
+.stage::before{content:"";position:absolute;inset:8% 4%;background:var(--hero);border-radius:48px;filter:blur(50px);opacity:.35}
+.phone{position:relative;width:300px;height:610px;border-radius:46px;background:#14122b;padding:12px;box-shadow:0 30px 80px rgba(30,27,75,.35),inset 0 0 0 2px #2c2a4a}
+.screen{position:relative;width:100%;height:100%;border-radius:36px;overflow:hidden;background:#fff}
+.notch{position:absolute;top:10px;left:50%;transform:translateX(-50%);width:84px;height:22px;background:#14122b;border-radius:999px;z-index:5}
+.status{display:flex;justify-content:space-between;padding:12px 22px 0;font-size:11px;font-weight:700;color:#111}
+.shop{padding:10px 14px}
+.shop .search{height:30px;border-radius:999px;background:#f3f4f6;margin:8px 0 12px;display:flex;align-items:center;padding:0 12px;font-size:12px;color:#9ca3af}
+.prod{height:200px;border-radius:16px;background:linear-gradient(135deg,#fde68a,#fca5a5 55%,#f9a8d4);position:relative;overflow:hidden}
+.prod::after{content:"";position:absolute;width:150px;height:90px;border-radius:50% 50% 18px 18px;background:rgba(255,255,255,.75);left:50%;top:58%;transform:translate(-50%,-50%) rotate(-8deg);box-shadow:0 12px 24px rgba(0,0,0,.12)}
+.t{position:relative;display:inline-grid;font-size:13px;color:#111;margin:0;justify-items:start}
+.t>.src,.t>.tr{grid-area:1/1}
+.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:10px}
+.tag{background:#ef4444;color:#fff;border-radius:6px;padding:2px 8px;font-weight:800;font-size:12px}
+.price{color:#ef4444;font-weight:800;font-size:22px}
+.title{font-weight:700;font-size:14px;margin-top:10px;display:block}
+.muted{color:#6b7280;font-size:12px}
+.chip{border:1px solid #e5e7eb;border-radius:8px;padding:3px 8px;font-size:12px}
+.cta{position:absolute;left:14px;right:14px;bottom:18px;height:44px;border-radius:999px;background:#ef4444;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:14px}
+.cta .t{color:#fff;font-size:14px}
+.t .tr{white-space:nowrap;padding:1px 6px;margin:-2px -6px;border-radius:7px;
+  background:rgba(255,255,255,.96);border:1.5px solid #6366f1;color:var(--ink);font-weight:700;font-size:12px;box-shadow:0 4px 14px rgba(79,70,229,.25);
+  opacity:0;transform:scale(.94);transition:opacity .45s var(--d,0s),transform .45s var(--d,0s);z-index:3}
+.cta .t{justify-items:center}
+.shop .title{display:grid;margin-top:12px}
+.screen.on .tr{opacity:1;transform:none}
+.t>.src{transition:opacity .4s}
+.screen.on .t>.src{opacity:0}
+.scan{position:absolute;left:0;right:0;height:80px;top:-80px;background:linear-gradient(180deg,transparent,rgba(167,139,250,.45),transparent);z-index:4;pointer-events:none}
+.screen.scanning .scan{animation:scan 1s ease-in-out forwards}
+@keyframes scan{from{top:-80px}to{top:100%}}
+.bubble{position:absolute;right:14px;top:77%;width:52px;height:52px;border-radius:50%;background:#6d28d9;border:3px solid #fff;color:#fff;
+  display:grid;place-items:center;font-size:24px;font-weight:700;box-shadow:0 8px 22px rgba(109,40,217,.45);z-index:6}
+.bubble::after{content:"";position:absolute;inset:-3px;border-radius:50%;border:3px solid #a78bfa;opacity:0}
+.screen.tap .bubble{animation:press .5s}
+.screen.tap .bubble::after{animation:ring .8s ease-out}
+@keyframes press{50%{transform:scale(.86)}}
+@keyframes ring{from{opacity:.9;transform:scale(1)}to{opacity:0;transform:scale(2)}}
+.finger{position:absolute;width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.55);border:2px solid rgba(30,27,75,.25);right:23px;top:calc(77% + 9px);z-index:7;opacity:0;transform:translate(30px,40px)}
+.screen.tap .finger{animation:finger 1s ease}
+@keyframes finger{0%{opacity:0;transform:translate(30px,40px)}40%{opacity:1;transform:none}70%{opacity:1;transform:scale(.9)}100%{opacity:0;transform:none}}
+.demo-caption{position:absolute;bottom:-42px;left:50%;transform:translateX(-50%);white-space:nowrap;font-weight:700;font-size:.9rem;color:var(--muted)}
+.demo-caption b{color:var(--indigo)}
+
+section.block{padding:72px 0}
+.head{text-align:center;max-width:680px;margin:0 auto 40px}
+.kicker{font-weight:800;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--indigo)}
+.head h2{font-size:clamp(1.9rem,3.6vw,2.7rem);margin:10px 0 12px;letter-spacing:-.01em}
+.head p{color:var(--muted);margin:0;font-size:1.05rem}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.step{padding:28px}
+.step .n{width:46px;height:46px;border-radius:14px;background:var(--hero);color:#fff;display:grid;place-items:center;font-weight:800;font-size:1.2rem;margin-bottom:18px;box-shadow:0 8px 20px rgba(79,70,229,.35)}
+.step h3{font-size:1.3rem;margin-bottom:8px}
+.step p{margin:0;color:var(--muted)}
+.feat{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:20px}
+.feat .glass{padding:20px}
+.feat h3{font-size:1.05rem;margin:8px 0 6px}
+.feat p{margin:0;color:var(--muted);font-size:.93rem}
+.ico{width:40px;height:40px;border-radius:12px;background:rgba(79,70,229,.1);display:grid;place-items:center;color:var(--indigo)}
+.ico svg{width:22px;height:22px}
+.langs{display:grid;grid-template-columns:1fr auto 1fr;gap:20px;align-items:center;padding:32px}
+.langs h3{font-size:1rem;color:var(--muted);font-family:"Plus Jakarta Sans",sans-serif;font-weight:700;margin-bottom:14px}
+.flags{display:flex;flex-wrap:wrap;gap:10px}
+.lg{display:flex;align-items:center;gap:10px;padding:10px 16px;border-radius:16px;background:#fff;border:1px solid #e9e7fb;font-weight:700}
+.lg span{font-family:"Bricolage Grotesque",sans-serif;font-size:1.3rem;color:var(--indigo);min-width:26px;text-align:center}
+.arrow{width:64px;height:64px;border-radius:50%;background:var(--hero);display:grid;place-items:center;color:#fff;box-shadow:0 10px 24px rgba(79,70,229,.35)}
+.langs .note{grid-column:1/-1;margin:6px 0 0;color:var(--muted);font-size:.92rem;text-align:center}
+.plans{display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:880px;margin:0 auto}
+.plan{padding:32px;position:relative}
+.plan h3{font-size:1.4rem}
+.plan .amt{font-family:"Bricolage Grotesque",sans-serif;font-size:2.6rem;font-weight:800;margin:10px 0 2px}
+.plan .amt small{font-size:1rem;color:var(--muted);font-weight:600;font-family:"Plus Jakarta Sans",sans-serif}
+.plan ul{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:10px}
+.plan li{padding-left:28px;position:relative;color:var(--muted)}
+.plan li::before{content:"";position:absolute;left:0;top:4px;width:18px;height:18px;border-radius:50%;background:rgba(79,70,229,.12) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%234f46e5' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E") center/11px no-repeat}
+.plan.pro{background:var(--hero);color:#fff;border-color:rgba(255,255,255,.4)}
+.plan.pro li,.plan.pro .amt small{color:#e0e7ff}
+.plan.pro li::before{background-color:rgba(255,255,255,.22);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E")}
+.ribbon{position:absolute;top:18px;right:18px;background:#fff;color:var(--indigo);font-weight:800;font-size:.75rem;padding:4px 10px;border-radius:999px}
+.fine{text-align:center;color:var(--muted);font-size:.88rem;margin-top:16px}
+.faq{max-width:820px;margin:0 auto;display:grid;gap:12px}
+.faq details{padding:0 24px;border-radius:18px}
+.faq summary{list-style:none;cursor:pointer;padding:20px 32px 20px 0;font-weight:700;font-size:1.05rem;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:0;top:50%;transform:translateY(-50%);font-size:1.5rem;color:var(--indigo);transition:transform .2s}
+.faq details[open] summary::after{transform:translateY(-50%) rotate(45deg)}
+.faq details p{margin:0 0 20px;color:var(--muted)}
+.final{text-align:center;padding:56px 24px;background:var(--hero);color:#fff;border-radius:32px;box-shadow:0 24px 60px rgba(79,70,229,.35);position:relative;overflow:hidden}
+.final::after{content:"文";position:absolute;right:-20px;bottom:-70px;font-size:260px;opacity:.08;font-weight:700}
+.final h2{font-size:clamp(1.8rem,3.6vw,2.6rem);margin-bottom:10px}
+.final p{color:#e0e7ff;margin:0 0 26px}
+.final .play{background:#fff;color:#0b0b12;border-color:#fff}
+footer.foot{padding:48px 0 40px;text-align:center;color:var(--muted);font-size:.9rem}
+footer.foot .footer-policies{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 18px;margin:0 0 10px}
+footer.foot a{color:var(--muted)}
+
+@media(max-width:960px){
+  .hero{grid-template-columns:1fr;text-align:center;padding-top:40px}
+  .hero p.lead{margin-left:auto;margin-right:auto}.hero .meta{justify-content:center}
+  .stage{margin:10px 0 50px}
+  .feat{grid-template-columns:1fr 1fr}
+  .nav{display:none}.lang{margin-left:auto}
+}
+@media(max-width:720px){
+  .grid3,.plans{grid-template-columns:1fr}
+  .langs{grid-template-columns:1fr;justify-items:center;text-align:center}.flags{justify-content:center}
+  .arrow{transform:rotate(90deg)}
+  .top .play.sm{display:none}
+  section.block{padding:52px 0}
+}
+@media(max-width:440px){.feat{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-SKRD4Q889Y"></script>
 <script>
@@ -62,53 +196,244 @@
      crossorigin="anonymous"></script>
 </head>
 <body>
-<header class="site-header"><div class="header-inner"><a href="index.html" class="logo">BAJET MY</a><nav class="main-nav"><a href="index.html">Utama</a><a href="index.html#kalkulator">Kalkulator</a><a href="panduan.html">Panduan</a><a href="tentang-kami.html">Tentang Kami</a></nav></div></header>
-<main>
-<section class="app-hero"><div class="container">
-<img class="app-icon" src="assets/sekilas/icon-256.png" alt="Ikon aplikasi Sekilas" width="112" height="112">
-<h1>Sekilas: Screen Translator</h1>
-<p>Tak faham tulisan Cina masa beli-belah di Taobao, 1688 atau Pinduoduo? Ketik butang 文 dan teks di skrin terus diterjemah ke Bahasa Melayu atau English, di tempat asalnya.</p>
-<a class="play-btn" href="https://play.google.com/store/apps/details?id=com.cvblackstar.sekilas" target="_blank" rel="noopener"><span style="font-size:1.6rem">▶</span><span><small>Dapatkan di</small>Google Play</span></a>
-<p class="app-sub">Percuma · Android · Cina &amp; Jepun ke BM / English</p>
+
+<header class="top"><div class="bar glass">
+  <a class="brand" href="#top"><img src="assets/sekilas/icon-256.png" alt="" width="34" height="34">Sekilas</a>
+  <nav class="nav" aria-label="Sekilas">
+    <a href="#cara"><span data-l="ms">Cara guna</span><span data-l="en">How it works</span></a>
+    <a href="#bahasa"><span data-l="ms">Bahasa</span><span data-l="en">Languages</span></a>
+    <a href="#harga"><span data-l="ms">Harga</span><span data-l="en">Pricing</span></a>
+    <a href="#soalan">FAQ</a>
+  </nav>
+  <div class="lang" role="group" aria-label="Language">
+    <button type="button" data-set="ms" aria-pressed="true">BM</button>
+    <button type="button" data-set="en" aria-pressed="false">EN</button>
+  </div>
+  <a class="play sm" href="https://play.google.com/store/apps/details?id=com.cvblackstar.sekilas" target="_blank" rel="noopener"><svg viewBox="0 0 30 34" aria-hidden="true"><use href="#playlogo"/></svg><b><span data-l="ms">Muat turun</span><span data-l="en">Download</span></b></a>
+</div></header>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="playlogo" viewBox="0 0 30 34">
+    <path d="M1.2.6 17 16.9 1.2 33.2C.7 32.9.4 32.3.4 31.6V2.2C.4 1.5.7.9 1.2.6z" fill="#00d7fe"/>
+    <path d="M22.3 11.6 17 16.9 1.2.6c.5-.3 1.2-.3 1.9.1l19.2 10.9z" fill="#00f076"/>
+    <path d="M22.3 22.2 3.1 33.1c-.7.4-1.4.4-1.9.1L17 16.9l5.3 5.3z" fill="#ff3a44"/>
+    <path d="m28.4 15.1-6.1-3.5L17 16.9l5.3 5.3 6.1-3.5c1.3-.8 1.3-2.8 0-3.6z" fill="#ffd400"/>
+  </symbol></defs></svg>
+
+<main id="top">
+<div class="wrap">
+  <section class="hero">
+    <div>
+      <span class="pill"><i></i><span data-l="ms">Kini di Google Play</span><span data-l="en">Now on Google Play</span></span>
+      <h1 data-l="ms">Faham tulisan Cina <span>sekilas pandang.</span></h1>
+      <h1 data-l="en">Read Chinese <span>at a glance.</span></h1>
+      <p class="lead" data-l="ms">Beli-belah di aplikasi China tapi tak faham apa tertulis? Ketik butang 文 dan teks di skrin terus jadi Bahasa Melayu atau English, betul-betul atas tulisan asal.</p>
+      <p class="lead" data-l="en">Shopping on Chinese apps but can't read a word? Tap the 文 button and the text on your screen turns into Malay or English, right on top of the original.</p>
+      <a class="play" href="https://play.google.com/store/apps/details?id=com.cvblackstar.sekilas" target="_blank" rel="noopener">
+        <svg viewBox="0 0 30 34" aria-hidden="true"><use href="#playlogo"/></svg>
+        <span><small data-l="ms">Dapatkannya di</small><small data-l="en">Get it on</small><b>Google Play</b></span>
+      </a>
+      <div class="meta">
+        <span data-l="ms">Percuma</span><span data-l="en">Free</span>
+        <span data-l="ms">Atas mana-mana aplikasi</span><span data-l="en">Works over any app</span>
+        <span data-l="ms">Diproses dalam telefon</span><span data-l="en">Runs on your phone</span>
+      </div>
+    </div>
+
+    <div class="stage">
+      <div class="phone"><div class="screen" id="demo" role="img" aria-label="Demo: Chinese shopping page translated by Sekilas">
+        <div class="notch"></div>
+        <div class="status"><span>9:41</span><span>5G ▮▮▮</span></div>
+        <div class="shop">
+          <div class="search">搜索商品</div>
+          <div class="prod"></div>
+          <div class="row">
+            <span class="t tag"><span class="src">限时秒杀</span><span class="tr" style="--d:.0s"><span data-l="ms">Jualan kilat</span><span data-l="en">Flash sale</span></span></span>
+            <span class="price">¥59.9</span>
+            <span class="t muted"><span class="src">已拼3.2万件</span><span class="tr" style="--d:.08s"><span data-l="ms">32k terjual</span><span data-l="en">32k sold</span></span></span>
+          </div>
+          <span class="t title"><span class="src">夏季透气运动鞋 男女同款</span><span class="tr" style="--d:.16s"><span data-l="ms">Kasut sukan tak panas, uniseks</span><span data-l="en">Breathable summer sneakers, unisex</span></span></span>
+          <div class="row">
+            <span class="t chip"><span class="src">包邮</span><span class="tr" style="--d:.24s"><span data-l="ms">Pos percuma</span><span data-l="en">Free shipping</span></span></span>
+            <span class="t chip"><span class="src">七天无理由退货</span><span class="tr" style="--d:.32s"><span data-l="ms">Pulang dalam 7 hari</span><span data-l="en">7-day returns</span></span></span>
+          </div>
+          <div class="row">
+            <span class="t chip"><span class="src">尺码表</span><span class="tr" style="--d:.4s"><span data-l="ms">Jadual saiz</span><span data-l="en">Size chart</span></span></span>
+            <span class="t muted"><span class="src">好评率98%</span><span class="tr" style="--d:.48s"><span data-l="ms">98% ulasan baik</span><span data-l="en">98% positive</span></span></span>
+          </div>
+        </div>
+        <div class="cta"><span class="t"><span class="src">立即购买</span><span class="tr" style="--d:.56s"><span data-l="ms">Beli sekarang</span><span data-l="en">Buy now</span></span></span></div>
+        <div class="scan"></div>
+        <div class="bubble">文</div>
+        <div class="finger"></div>
+      </div></div>
+      <div class="demo-caption"><span data-l="ms">Ketik <b>文</b> untuk terjemah</span><span data-l="en">Tap <b>文</b> to translate</span></div>
+    </div>
+  </section>
+</div>
+
+<section class="block" id="cara"><div class="wrap">
+  <div class="head">
+    <div class="kicker" data-l="ms">Cara guna</div><div class="kicker" data-l="en">How it works</div>
+    <h2 data-l="ms">Tiga langkah je.</h2><h2 data-l="en">Just three steps.</h2>
+    <p data-l="ms">Tak perlu salin teks, tak perlu tangkap skrin, tak perlu tukar aplikasi.</p>
+    <p data-l="en">No copying, no screenshots, no switching apps.</p>
+  </div>
+  <div class="grid3">
+    <article class="glass step"><div class="n">1</div>
+      <h3 data-l="ms">Buka Sekilas</h3><h3 data-l="en">Open Sekilas</h3>
+      <p data-l="ms">Ketik <b>KETIK UNTUK BACA</b>. Butang 文 kecil akan terapung di tepi skrin.</p>
+      <p data-l="en">Tap <b>TAP TO READ</b>. A small 文 button floats at the edge of your screen.</p></article>
+    <article class="glass step"><div class="n">2</div>
+      <h3 data-l="ms">Buka aplikasi lain</h3><h3 data-l="en">Open any app</h3>
+      <p data-l="ms">Aplikasi beli-belah, media sosial, komik atau menu. Apa-apa yang ada tulisan Cina atau Jepun.</p>
+      <p data-l="en">Shopping, social media, comics or menus. Anything with Chinese or Japanese text.</p></article>
+    <article class="glass step"><div class="n">3</div>
+      <h3 data-l="ms">Ketik 文</h3><h3 data-l="en">Tap 文</h3>
+      <p data-l="ms">Terjemahan keluar atas teks asal. Harga, gambar dan susun atur kekal di tempatnya.</p>
+      <p data-l="en">Translations appear over the original. Prices, pictures and layout stay where they are.</p></article>
+  </div>
+  <div class="feat">
+    <div class="glass"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="4" y="4" width="16" height="16" rx="3" stroke-dasharray="3 3"/></svg></div>
+      <h3 data-l="ms">Pilih kawasan</h3><h3 data-l="en">Select an area</h3>
+      <p data-l="ms">Tahan butang untuk terjemah satu bahagian skrin sahaja.</p><p data-l="en">Hold the button to translate just one part of the screen.</p></div>
+    <div class="glass"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg></div>
+      <h3 data-l="ms">Terjemah auto</h3><h3 data-l="en">Live translate</h3>
+      <p data-l="ms">Skrol je. Ia terjemah sendiri bila korang berhenti.</p><p data-l="en">Just scroll. It translates by itself when you stop.</p></div>
+    <div class="glass"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20l4-1 11-11-3-3L5 16l-1 4z"/></svg></div>
+      <h3 data-l="ms">Betulkan sendiri</h3><h3 data-l="en">Fix it yourself</h3>
+      <p data-l="ms">Ubah terjemahan yang pelik. Sekilas ingat untuk lain kali.</p><p data-l="en">Correct an odd translation and Sekilas remembers it.</p></div>
+    <div class="glass"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></div>
+      <h3 data-l="ms">Privasi terjaga</h3><h3 data-l="en">Private</h3>
+      <p data-l="ms">Skrin dibaca dalam telefon. Tiada gambar dihantar ke mana-mana.</p><p data-l="en">Your screen is read on the phone. Nothing is uploaded.</p></div>
+  </div>
 </div></section>
 
-<section class="app-wrap">
-<h2>Cara guna</h2>
-<div class="steps">
-<article class="app-card"><span class="step-no">1</span><h3>Buka Sekilas</h3><p>Ketik <strong>KETIK UNTUK BACA</strong>. Butang 文 kecil akan terapung di skrin.</p></article>
-<article class="app-card"><span class="step-no">2</span><h3>Buka aplikasi lain</h3><p>Aplikasi beli-belah, media sosial, komik atau menu. Apa-apa saja yang ada tulisan Cina atau Jepun.</p></article>
-<article class="app-card"><span class="step-no">3</span><h3>Ketik 文</h3><p>Terjemahan keluar betul-betul atas teks asal. Harga, gambar dan susun atur kekal di tempatnya.</p></article>
-</div>
+<section class="block" id="bahasa"><div class="wrap">
+  <div class="head">
+    <div class="kicker" data-l="ms">Bahasa</div><div class="kicker" data-l="en">Languages</div>
+    <h2 data-l="ms">Dari Cina &amp; Jepun, ke bahasa korang.</h2><h2 data-l="en">From Chinese &amp; Japanese, into your language.</h2>
+  </div>
+  <div class="glass langs">
+    <div>
+      <h3 data-l="ms">Baca dari</h3><h3 data-l="en">Reads</h3>
+      <div class="flags">
+        <div class="lg"><span>中</span><b data-l="ms">Cina</b><b data-l="en">Chinese</b></div>
+        <div class="lg"><span>あ</span><b data-l="ms">Jepun</b><b data-l="en">Japanese</b></div>
+      </div>
+    </div>
+    <div class="arrow"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+    <div>
+      <h3 data-l="ms">Terjemah ke</h3><h3 data-l="en">Translates into</h3>
+      <div class="flags">
+        <div class="lg"><span>BM</span><b>Bahasa Melayu</b></div>
+        <div class="lg"><span>EN</span><b>English</b></div>
+      </div>
+    </div>
+    <p class="note" data-l="ms">Tukar BM / EN bila-bila masa dengan satu ketik. Aplikasi sendiri boleh guna dalam Bahasa Melayu atau English.</p>
+    <p class="note" data-l="en">Switch between BM and EN any time with one tap. The app itself comes in English or Bahasa Melayu.</p>
+  </div>
+</div></section>
 
-<div class="shots">
-<img src="assets/sekilas/screen-1.webp" alt="Skrin utama Sekilas" width="220" height="471" loading="lazy">
-<img src="assets/sekilas/screen-2.webp" alt="Tips untuk terjemahan lebih baik" width="220" height="471" loading="lazy">
-<img src="assets/sekilas/screen-3.webp" alt="Contoh tips bergambar" width="220" height="471" loading="lazy">
-<img src="assets/sekilas/screen-4.webp" alt="Tetapan dan pilihan tema" width="220" height="471" loading="lazy">
-</div>
+<section class="block" id="harga"><div class="wrap">
+  <div class="head">
+    <div class="kicker" data-l="ms">Harga</div><div class="kicker" data-l="en">Pricing</div>
+    <h2 data-l="ms">Semua fungsi percuma.</h2><h2 data-l="en">Every feature is free.</h2>
+    <p data-l="ms">Iklan bantu tampung kos. Tak suka iklan? Buang sekali, selamanya.</p>
+    <p data-l="en">Ads help cover the costs. Don't like ads? Remove them once, for good.</p>
+  </div>
+  <div class="plans">
+    <div class="glass plan">
+      <h3 data-l="ms">Percuma</h3><h3 data-l="en">Free</h3>
+      <div class="amt">RM0</div>
+      <ul>
+        <li data-l="ms">Semua fungsi terjemahan</li><li data-l="en">Every translation feature</li>
+        <li data-l="ms">Tema, sejarah &amp; pembetulan</li><li data-l="en">Themes, history &amp; corrections</li>
+        <li data-l="ms">Iklan sekali-sekala, hanya dalam aplikasi Sekilas</li><li data-l="en">Occasional ads, only inside Sekilas</li>
+      </ul>
+    </div>
+    <div class="glass plan pro">
+      <span class="ribbon" data-l="ms">Sekali bayar</span><span class="ribbon" data-l="en">One-time</span>
+      <h3 data-l="ms">Buang iklan</h3><h3 data-l="en">Remove ads</h3>
+      <div class="amt">RM10.99 <small data-l="ms">sekali sahaja</small><small data-l="en">once</small></div>
+      <ul>
+        <li data-l="ms">Semua dalam Percuma</li><li data-l="en">Everything in Free</li>
+        <li data-l="ms">Tiada iklan langsung</li><li data-l="en">No ads at all</li>
+        <li data-l="ms">Tiada langganan bulanan</li><li data-l="en">No monthly subscription</li>
+        <li data-l="ms">Sokong pembangun tempatan</li><li data-l="en">Supports a local developer</li>
+      </ul>
+    </div>
+  </div>
+  <p class="fine" data-l="ms">Beli dalam aplikasi melalui Google Play. Harga di Malaysia; negara lain mungkin berbeza.</p>
+  <p class="fine" data-l="en">Bought in the app through Google Play. Malaysian price; other countries may differ.</p>
+</div></section>
 
-<h2>Kenapa Sekilas?</h2>
-<div class="features">
-<article class="app-card"><h3>Atas mana-mana aplikasi</h3><p>Tak perlu salin teks atau tangkap skrin. Pilih satu kawasan saja kalau nak, atau hidupkan terjemah auto supaya ia terjemah sendiri bila korang berhenti skrol.</p></article>
-<article class="app-card"><h3>Dibuat untuk beli-belah</h3><p>Senarai istilah beli-belah bagi terjemahan Melayu yang lebih natural. Teks yang sesak dipaparkan dalam kad bernombor supaya senang baca.</p></article>
-<article class="app-card"><h3>Betulkan ikut cara korang</h3><p>Kalau terjemahan pelik, betulkan sendiri dan Sekilas akan ingat untuk lain kali. Boleh juga lapor terjemahan salah dengan satu ketik.</p></article>
-<article class="app-card"><h3>Privasi terjaga</h3><p>Bacaan dan terjemahan berlaku dalam telefon korang. Gambar skrin tidak disimpan atau dihantar ke mana-mana. Lepas pek bahasa dimuat turun, ia boleh guna tanpa internet.</p></article>
-</div>
+<section class="block" id="soalan"><div class="wrap">
+  <div class="head">
+    <div class="kicker">FAQ</div>
+    <h2 data-l="ms">Soalan lazim</h2><h2 data-l="en">Common questions</h2>
+  </div>
+  <div class="faq">
+    <details class="glass"><summary><span data-l="ms">Betul ke percuma?</span><span data-l="en">Is it really free?</span></summary>
+      <p data-l="ms">Ya. Semua fungsi percuma dengan iklan. Kalau nak buang iklan, ada pembelian sekali RM10.99 dalam aplikasi.</p>
+      <p data-l="en">Yes. Every feature is free with ads. To remove ads there's a one-time RM10.99 purchase in the app.</p></details>
+    <details class="glass"><summary><span data-l="ms">Skrin saya dihantar ke internet ke?</span><span data-l="en">Is my screen sent anywhere?</span></summary>
+      <p data-l="ms">Tidak. Bacaan teks dan terjemahan berlaku dalam telefon korang. Gambar skrin tidak disimpan atau dihantar ke mana-mana.</p>
+      <p data-l="en">No. Reading and translating happen on your phone. Screen images are not saved or sent anywhere.</p></details>
+    <details class="glass"><summary><span data-l="ms">Kenapa keluar notis rakaman skrin?</span><span data-l="en">Why does Android show a screen-recording notice?</span></summary>
+      <p data-l="ms">Itu satu-satunya cara Android benarkan aplikasi membaca skrin. Sekilas hanya melihat bila korang ketik butang 文 atau hidupkan terjemah auto.</p>
+      <p data-l="en">That's the only way Android lets an app read the screen. Sekilas only looks when you tap 文 or turn on live translate.</p></details>
+    <details class="glass"><summary><span data-l="ms">Boleh guna tanpa internet?</span><span data-l="en">Does it work offline?</span></summary>
+      <p data-l="ms">Boleh. Lepas pek bahasa dimuat turun kali pertama, terjemahan jalan tanpa internet.</p>
+      <p data-l="en">Yes. After the language packs download the first time, translation works without internet.</p></details>
+    <details class="glass"><summary><span data-l="ms">Telefon apa yang boleh guna?</span><span data-l="en">Which phones are supported?</span></summary>
+      <p data-l="ms">Telefon Android 8.0 ke atas. Buat masa ini belum ada versi iPhone.</p>
+      <p data-l="en">Android 8.0 and newer. There's no iPhone version for now.</p></details>
+    <details class="glass"><summary><span data-l="ms">Terjemahan salah, macam mana?</span><span data-l="en">What if a translation is wrong?</span></summary>
+      <p data-l="ms">Tekan lama terjemahan tu untuk betulkan sendiri, atau ketik Lapor. Laporan korang bantu kami baiki istilah untuk semua pengguna.</p>
+      <p data-l="en">Long-press it to fix it yourself, or tap Report. Your reports help us improve the word list for everyone.</p></details>
+  </div>
+</div></section>
 
-<div class="app-card" style="margin-bottom:2.5rem;text-align:center">
-<h3>Percuma dengan iklan</h3>
-<p class="app-note">Semua fungsi percuma. Iklan bantu tampung kos operasi, dan korang boleh buang iklan dengan satu pembelian sekali sahaja dalam aplikasi.</p>
+<div class="wrap" style="padding-bottom:20px">
+  <div class="final">
+    <h2 data-l="ms">Jom cuba Sekilas.</h2><h2 data-l="en">Give Sekilas a try.</h2>
+    <p data-l="ms">Percuma. Pasang dalam beberapa saat.</p><p data-l="en">Free. Installs in seconds.</p>
+    <a class="play" href="https://play.google.com/store/apps/details?id=com.cvblackstar.sekilas" target="_blank" rel="noopener">
+      <svg viewBox="0 0 30 34" aria-hidden="true"><use href="#playlogo"/></svg>
+      <span><small data-l="ms">Dapatkannya di</small><small data-l="en">Get it on</small><b>Google Play</b></span>
+    </a>
+  </div>
 </div>
-
-<div class="app-links">
-<a href="https://sites.google.com/view/sekilas-privacy" target="_blank" rel="noopener">Dasar Privasi Sekilas</a>
-<a href="mailto:hello@bajetmy.my">Maklum balas: hello@bajetmy.my</a>
-</div>
-<a class="button primary back" href="index.html" style="display:inline-block;margin-top:2rem">← Kembali ke Utama</a>
-</section>
 </main>
-<footer class="site-footer"><div class="footer-inner"><p class="footer-brand">BAJET MY</p><p>Faham Duit. Urus Duit. Rancang Hidup.</p><p>Maklumat di laman ini adalah untuk tujuan pendidikan dan rujukan umum sahaja.</p><p>© 2026 Bajet MY</p></div>
-<p class="footer-policies"><a href="tentang-kami.html#hubungi-kami">Hubungi Kami</a><a href="disclaimer.html">Penafian</a><a href="privacy.html">Privasi</a><a href="affiliate-disclosure.html">Pendedahan Affiliate</a></p>
-</footer>
+
+<footer class="foot"><div class="wrap">
+  <p class="footer-policies">
+    <a href="https://sites.google.com/view/sekilas-privacy" target="_blank" rel="noopener"><span data-l="ms">Dasar privasi Sekilas</span><span data-l="en">Sekilas privacy policy</span></a>
+    <a href="mailto:hello@bajetmy.my">hello@bajetmy.my</a>
+    <a href="index.html"><span data-l="ms">Laman utama Bajet MY</span><span data-l="en">Bajet MY home</span></a>
+  </p>
+  <p>© 2026 Bajet MY. <span data-l="ms">Google Play dan logo Google Play ialah tanda dagangan Google LLC.</span><span data-l="en">Google Play and the Google Play logo are trademarks of Google LLC.</span></p>
+</div></footer>
+
+<script>
+(function(){
+  var root=document.documentElement,btns=document.querySelectorAll('.lang button');
+  function setLang(l){root.lang=l;btns.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.set===l)});try{localStorage.setItem('sekilas-lang',l)}catch(e){}}
+  var q=new URLSearchParams(location.search).get('lang'),saved=null;try{saved=localStorage.getItem('sekilas-lang')}catch(e){}
+  setLang(q==='en'||q==='ms'?q:(saved||'ms'));
+  btns.forEach(function(b){b.addEventListener('click',function(){setLang(b.dataset.set)})});
+  var s=document.getElementById('demo');
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){s.classList.add('on');return}
+  function cycle(){
+    s.classList.remove('on','scanning','tap');
+    setTimeout(function(){s.classList.add('tap')},1600);
+    setTimeout(function(){s.classList.add('scanning')},2300);
+    setTimeout(function(){s.classList.add('on')},3000);
+    setTimeout(function(){s.classList.remove('on')},8000);
+  }
+  cycle();setInterval(cycle,9000);
+})();
+</script>
 </body>
 </html>
