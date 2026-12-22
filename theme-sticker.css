@@ -1,83 +1,101 @@
 /* Tema "Sticker Pop": halaman kalkulator. Dimuatkan selepas style.css dan menindih kelas sedia ada. */
-:root{--s-bg:#fff6e5;--s-ink:#1a1a1a;--s-paper:#fff;--s-muted:#4b4b4b;--s-y:#ffd23f;--s-p:#ff8fb1;--s-b:#7ab8ff;--s-g:#5fd39b;--s-o:#ff9f4a;
-  --s-bd:2.5px solid var(--s-ink);--s-sh:4px 4px 0 var(--s-ink);
-  --navy:var(--s-ink);--text:var(--s-ink);--muted:var(--s-muted);--border:var(--s-ink);--background:var(--s-bg);--green:#0b7a4f;--green-light:#d9f6e8}
-body{background-color:var(--s-bg);background-image:radial-gradient(rgba(26,26,26,.12) 1.2px,transparent 1.2px);background-size:22px 22px;color:var(--s-ink);font-family:"Plus Jakarta Sans",system-ui,sans-serif;font-weight:500}
+:root{--s-bg:#fff6e5;--s-ink:#1a1a1a;--s-line:#1a1a1a;--s-on:#1a1a1a;--s-dash:rgba(26,26,26,.25);--s-soft:rgba(0,0,0,.1);--s-dot:rgba(26,26,26,.12);--s-loss:#ffc9d6;--s-lift:var(--s-paper);--s-paper:#fff;--s-muted:#4b4b4b;--s-y:#ffd23f;--s-p:#ff8fb1;--s-b:#7ab8ff;--s-g:#5fd39b;--s-o:#ff9f4a;
+  --s-bd:2.5px solid var(--s-line);--s-sh:4px 4px 0 var(--s-line);
+  --navy:var(--s-ink);--text:var(--s-ink);--muted:var(--s-muted);--border:var(--s-line);--background:var(--s-bg);--green:#0b7a4f;--green-light:#d9f6e8}
+body{background-color:var(--s-bg);background-image:radial-gradient(var(--s-dot) 1.2px,transparent 1.2px);background-size:22px 22px;color:var(--s-ink);font-family:"Plus Jakarta Sans",system-ui,sans-serif;font-weight:500}
 h1,h2,h3,h4,.logo,.footer-brand{font-family:"Bricolage Grotesque","Plus Jakarta Sans",sans-serif;letter-spacing:-.02em}
-
-/* Kepala */
-.site-header{background:var(--s-y);color:var(--s-ink);border-bottom:var(--s-bd);box-shadow:none}
-.header-inner{padding:10px 16px;min-height:64px}
-.site-header .logo{color:var(--s-ink);background:var(--s-paper);border:var(--s-bd);border-radius:12px;padding:2px 12px;box-shadow:3px 3px 0 var(--s-ink);transform:rotate(-2deg);font-size:1.3rem;text-decoration:none}
-.main-nav{gap:8px}
-.main-nav a{color:var(--s-ink);font-weight:800;border:var(--s-bd);border-radius:999px;padding:5px 13px;background:var(--s-paper);text-decoration:none;transition:transform .15s,box-shadow .15s}
-.main-nav a:hover{color:var(--s-ink);transform:translate(-2px,-2px);box-shadow:var(--s-sh)}
 
 /* Tajuk halaman */
 .section{background:transparent}
 .section-heading h1,.section-heading h2{color:var(--s-ink);font-size:clamp(2rem,5vw,3rem);line-height:1.05}
 .section-heading p{color:var(--s-muted);font-weight:600}
-.eyebrow{background:var(--s-p);color:var(--s-ink);border:var(--s-bd);border-radius:999px;padding:3px 12px;letter-spacing:.06em;transform:rotate(-2deg)}
+.eyebrow{background:var(--s-p);color:var(--s-on);border:var(--s-bd);border-radius:999px;padding:3px 12px;letter-spacing:.06em;transform:rotate(-2deg)}
 
 /* Kad borang & keputusan */
-.calculator-form-card,.calculator-result-card{background:var(--s-paper);border:var(--s-bd);border-radius:22px;box-shadow:6px 6px 0 var(--s-ink)}
+.calculator-form-card,.calculator-result-card{background:var(--s-paper);border:var(--s-bd);border-radius:22px;box-shadow:6px 6px 0 var(--s-line)}
 .calculator-result-card{top:86px}
-.calculator-form-card h2,.calculator-result-card h2{color:var(--s-ink);display:inline-block;background:var(--s-y);border:var(--s-bd);border-radius:12px;padding:2px 12px;box-shadow:3px 3px 0 var(--s-ink);font-size:1.2rem}
+.calculator-form-card h2,.calculator-result-card h2{color:var(--s-on);display:inline-block;background:var(--s-y);border:var(--s-bd);border-radius:12px;padding:2px 12px;box-shadow:3px 3px 0 var(--s-line);font-size:1.2rem}
 .calculator-result-card h2{background:var(--s-g)}
 .form-group label{color:var(--s-ink);font-weight:800}
 .form-group small{color:var(--s-muted)}
 .form-group input[type=number],.form-group input[type=month],.form-group input[type=text],.form-group select,.input-wrapper{border:var(--s-bd);border-radius:12px;background:var(--s-paper);color:var(--s-ink);font-weight:700}
-.form-group input:focus,.form-group select:focus,.input-wrapper:focus-within{outline:none;box-shadow:3px 3px 0 var(--s-ink);border-color:var(--s-ink)}
-.input-wrapper span{background:var(--s-y);color:var(--s-ink);border-right:var(--s-bd);font-weight:800}
+.form-group input:focus,.form-group select:focus,.input-wrapper:focus-within{outline:none;box-shadow:3px 3px 0 var(--s-line);border-color:var(--s-line)}
+.input-wrapper span{background:var(--s-y);color:var(--s-on);border-right:var(--s-bd);font-weight:800}
 .input-wrapper .suffix{border-left:var(--s-bd)}
 .form-section-title{color:var(--s-ink)}
 .checkbox-label{font-weight:700}
-input[type=checkbox],input[type=radio]{accent-color:var(--s-ink)}
+input[type=checkbox],input[type=radio]{accent-color:#6d4aff}
 .button.primary,.calculate-button{background:var(--s-ink);color:var(--s-paper);border:var(--s-bd);border-radius:14px;box-shadow:4px 4px 0 var(--s-p);font-weight:800}
 .button.primary:hover,.calculate-button:hover{background:var(--s-ink);transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--s-p)}
-.button.secondary{background:var(--s-paper);color:var(--s-ink);border:var(--s-bd);box-shadow:3px 3px 0 var(--s-ink)}
-.calc-form-error{border:var(--s-bd);border-radius:12px;background:#ffe0e6;color:var(--s-ink);font-weight:700}
+.button.secondary{background:var(--s-paper);color:var(--s-ink);border:var(--s-bd);box-shadow:3px 3px 0 var(--s-line)}
+.calc-form-error{border:var(--s-bd);border-radius:12px;background:#ffe0e6;color:var(--s-on);font-weight:700}
 
-.take-home{background:var(--s-g);border:var(--s-bd);border-radius:18px;box-shadow:4px 4px 0 var(--s-ink)}
-.take-home span{color:var(--s-ink);font-weight:800}
-.take-home strong{color:var(--s-ink);font-family:"Bricolage Grotesque",sans-serif;letter-spacing:-.03em}
-.take-home.loss{background:#ffc9d6}
+.take-home{background:var(--s-g);border:var(--s-bd);border-radius:18px;box-shadow:4px 4px 0 var(--s-line)}
+.take-home span{color:var(--s-on);font-weight:800}
+.take-home strong{color:var(--s-on);font-family:"Bricolage Grotesque",sans-serif;letter-spacing:-.03em}
+.take-home.loss{background:var(--s-loss)}
 .take-home.loss strong{color:#9b1c3a}
-.result-row{border-bottom:2px dashed rgba(26,26,26,.25)}
+.result-row{border-bottom:2px dashed var(--s-dash)}
 .result-row span{color:var(--s-muted)}.result-row strong{color:var(--s-ink)}
 .result-row.total-row{border-top:var(--s-bd);border-bottom:0}
-.pcb-notice{background:var(--s-b);border:var(--s-bd);border-radius:16px;box-shadow:3px 3px 0 var(--s-ink);color:var(--s-ink)}
-.pcb-notice strong{color:var(--s-ink)}.pcb-notice p{color:var(--s-ink)}
-.progress-track,.segment-bar{border:2px solid var(--s-ink);background:var(--s-paper)}
+.pcb-notice{background:var(--s-b);border:var(--s-bd);border-radius:16px;box-shadow:3px 3px 0 var(--s-line);color:var(--s-on)}
+.pcb-notice strong{color:var(--s-on)}.pcb-notice p{color:var(--s-on)}
+.progress-track,.segment-bar{border:2px solid var(--s-line);background:var(--s-paper)}
 .progress-fill{background:var(--s-p)}
-.dsr-gauge{border:2px solid var(--s-ink)}
+.dsr-gauge{border:2px solid var(--s-line)}
 
 /* Simpan & kongsi senario */
-.calculator-data-tools{background:var(--s-paper);border:var(--s-bd);border-radius:16px;box-shadow:3px 3px 0 var(--s-ink)}
-.calculator-data-actions button{border:var(--s-bd);border-radius:12px;font-weight:800;box-shadow:3px 3px 0 var(--s-ink)}
-.share-primary{background:var(--s-y);color:var(--s-ink)}
+.calculator-data-tools{background:var(--s-paper);border:var(--s-bd);border-radius:16px;box-shadow:3px 3px 0 var(--s-line)}
+.calculator-data-actions button{border:var(--s-bd);border-radius:12px;font-weight:800;box-shadow:3px 3px 0 var(--s-line)}
+.share-primary{background:var(--s-y);color:var(--s-on)}
 
 /* Penerangan di bawah kalkulator */
 .light-section{background:transparent}
 .topic{background:var(--s-paper);border:var(--s-bd);border-radius:18px;box-shadow:var(--s-sh)}
-.topic-icon{background:var(--s-y);border:var(--s-bd);border-radius:14px;width:52px;height:52px;display:grid;place-items:center}
+.topic-icon{color:var(--s-on);background:var(--s-y);border:var(--s-bd);border-radius:14px;width:52px;height:52px;display:grid;place-items:center}
 .topic h3{color:var(--s-ink)}.topic p{color:var(--s-muted)}
-.principle-box{background:var(--s-paper);border:var(--s-bd);border-radius:22px;box-shadow:6px 6px 0 var(--s-ink);color:var(--s-ink)}
+.principle-box{background:var(--s-paper);border:var(--s-bd);border-radius:22px;box-shadow:6px 6px 0 var(--s-line);color:var(--s-ink)}
 .principle-box h2{color:var(--s-ink)}.principle-box p{color:var(--s-muted)}
-.principle-box .eyebrow{transform:none}
+.principle-box{padding:30px 24px}.principle-box .eyebrow{transform:none}
+button,.button{font-family:inherit}
 
-/* Kaki */
-.site-footer{background:var(--s-y);color:var(--s-ink);border-top:var(--s-bd)}
-.site-footer p,.footer-brand,.footer-policies a{color:var(--s-ink)}
+@media(max-width:860px){.calculator-form-card,.calculator-result-card{box-shadow:4px 4px 0 var(--s-line)}}
 
-/* Navigasi bawah (telefon) */
-.bottom-nav{display:none}
-@media(max-width:860px){
-  .main-nav{display:none}
-  .bottom-nav{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:90;background:var(--s-paper);border:var(--s-bd);border-radius:20px;box-shadow:var(--s-sh);justify-content:space-around;padding:6px}
-  .bottom-nav a{display:flex;flex-direction:column;align-items:center;font-size:.7rem;font-weight:800;padding:4px 10px;border-radius:12px;color:var(--s-ink);text-decoration:none}
-  .bottom-nav a b{font-size:1.25rem;line-height:1.2}.bottom-nav a.on{background:var(--s-y);border:2px solid var(--s-ink)}
-  body{padding-bottom:84px}
-  .calculator-form-card,.calculator-result-card{box-shadow:4px 4px 0 var(--s-ink)}
-}
+/* Halaman khusus */
+.fuel-price-banner{background:var(--s-y);color:var(--s-on);border:var(--s-bd);box-shadow:var(--s-sh)}
+.fuel-price-label{color:var(--s-on)}.fuel-price-badge{background:#fff;color:var(--s-on);border:var(--s-bd)}
+.fuel-hero-result{background:var(--s-g);border:var(--s-bd)}.fuel-hero-result :is(span,small,strong,label),.saving-period-control label{color:var(--s-on)}
+.saving-period-control select,.saving-period-control select:focus{border:2px solid var(--s-line)}
+.fuel-car-result,.fuel-car-result.car-b,.fuel-graph-card{background:var(--s-paper);border:var(--s-bd)}
+.fuel-stat{border-top:2px dashed var(--s-dash)}.chart-grid{stroke:var(--s-dash)}
+.budget-result .take-home strong,.take-home strong[style]{color:var(--s-on)!important}
+.take-home strong[style*="192, 57, 43"]{color:#8c1d18!important}
+.dsr-badge{border:2px solid var(--s-line);background:#fff;color:var(--s-on)}
+.dsr-badge.moderate{color:#8a5a12}.dsr-badge.good,.ypp-tag.ok{color:#0a6b45}
+
+/* Mod gelap: garisan dan bayang kekal gelap, warna sticker kekal terang */
+[data-theme=dark]{color-scheme:dark;--s-bg:#1d1a2b;--s-ink:#f7f3ff;--s-paper:#2f2a45;--s-muted:#c9c3de;--s-line:#0b0914;--s-dash:rgba(255,255,255,.22);--s-soft:rgba(255,255,255,.16);--s-dot:rgba(255,255,255,.07);--s-lift:#1d1a2b;--green:#7fe3b4;--green-light:#1f4a3a;--white:var(--s-paper);--blue-light:#25213a}
+[data-theme=dark] :is(.input-wrapper,.form-group input,.form-group select){background:var(--s-lift)}
+[data-theme=dark] .input-wrapper input{background:transparent}
+[data-theme=dark] :is(.button.primary,.calculate-button){background:var(--s-y);color:var(--s-on);box-shadow:4px 4px 0 var(--s-line)}
+[data-theme=dark] :is(.button.primary,.calculate-button):hover{background:var(--s-y);box-shadow:6px 6px 0 var(--s-line)}
+[data-theme=dark] .calculator-data-actions button:not(.share-primary){background:var(--s-lift);color:var(--s-ink)}
+[data-theme=dark] :is(.ig-panel,.yt-lookup,.yt-faq details,.comparison-group,.scenario-card,.planner-card,.retirement-goal-box,.chart-wrap,.debt-box,.metric,.ria-card,.retirement-metric,.sale-stats div,.range-stats div,.ig-table-wrap,.kwsp-schedule-wrap,.schedule-summary>div){background:var(--s-paper);border-color:var(--s-soft)}
+[data-theme=dark] :is(.metric,.ria-card,.retirement-metric,.sale-stats div,.range-stats div,.debt-box,.schedule-summary>div,.comparison-metrics-grid .metric,.sync-note,.scenario-diff){background:var(--s-lift)}
+[data-theme=dark] :is(.button-link,.lang-switch a,.lang-switch span,.yt-search input){background:var(--s-lift);color:var(--s-ink);border-color:var(--s-soft)}
+[data-theme=dark] .comparison-group h3{color:var(--s-ink)}
+[data-theme=dark] .scenario-badge{background:var(--s-g);color:var(--s-on)}
+[data-theme=dark] :is(#thresholdTable,.kwsp-schedule) :is(th,td){border-color:var(--s-soft)}
+[data-theme=dark] :is(#thresholdTable,.kwsp-schedule) thead th{background:var(--s-lift)}
+[data-theme=dark] :is(.ig-row.ig-active,.debt-box.highlight,#thresholdTable tbody tr.ig-active,.status.good,.retirement-status.good,.work-option){background:rgba(95,211,155,.16)}
+[data-theme=dark] :is(.status.caution,.retirement-status.caution){background:rgba(255,159,74,.16)}
+[data-theme=dark] :is(.status.error){background:rgba(255,120,140,.18)}
+[data-theme=dark] :is(.fuel-car-result,.fuel-car-result.car-b){background:var(--s-lift)}
+[data-theme=dark] .chart-line-a{stroke:#9fc2ff}[data-theme=dark] .chart-dot-a{fill:#9fc2ff}
+[data-theme=dark] .chart-wrap svg text:not([fill]){fill:currentColor}
+[data-theme=dark] .chart-wrap [stroke="#2e7d32"]{stroke:#5fd39b}[data-theme=dark] .chart-wrap [stroke="#1565c0"]{stroke:#7ab8ff}
+[data-theme=dark] .chart-wrap [fill="#2e7d32"]{fill:#5fd39b}[data-theme=dark] .chart-wrap [fill="#1565c0"]{fill:#7ab8ff}
+.scenario-badge{color:#1f5c23}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+[data-theme=dark] .chart-wrap [fill="#555"]{fill:#c9c3de}[data-theme=dark] .chart-wrap [fill="#6b5415"]{fill:#ffd23f}[data-theme=dark] .chart-wrap [fill="white"]{fill:#1d1a2b}
+[data-theme=dark] .chart-wrap [stroke="#555"]{stroke:#c9c3de}[data-theme=dark] .chart-wrap [stroke="#0f8b5f"]{stroke:#5fd39b}
