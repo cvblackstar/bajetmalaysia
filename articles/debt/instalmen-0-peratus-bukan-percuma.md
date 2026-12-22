@@ -1,21 +1,65 @@
 ---
-title: "Instalmen 0%: Kenapa Rasa Percuma, Tapi Sebenarnya Tak"
+title: "Instalmen 0%: Kisah Haziq dan Lima Barang “Je”"
 slug: "instalmen-0-peratus-bukan-percuma"
 category: "Hutang & Pinjaman"
 tags: ["Instalmen 0%", "Easy Payment Plan", "Kad Kredit", "Yuran Pemprosesan"]
 published: "2026-10-01"
-updated: "2026-10-01"
+updated: "2026-12-22"
 author: "Bajet MY"
-description: "Instalmen 0% nampak macam beli tanpa kos. Tapi ada yuran pemprosesan, risiko kadar faedah biasa bila terlewat bayar, dan satu kesan psikologi yang lebih besar."
+description: "Phone RM6,000, tapi RM167 sebulan je. Lepas lima barang 0% Installment, Haziq tak mampu bayar tayar RM180. Kisahnya, dan kos instalmen 0% yang jarang disebut."
 calculator: "bayar-hutang"
 status: "published"
 ---
 
-# Instalmen 0%: Kenapa Rasa Percuma, Tapi Sebenarnya Tak
+# Instalmen 0%: Kisah Haziq dan Lima Barang “Je”
 
-"0% instalmen 12 bulan" memang menarik. Phone RM3,000? Bayar RM250 sebulan, takde faedah. Siapa tak nak?
+"RM167 sebulan je."
 
-Tapi "0% faedah" tak sama dengan "percuma". Ada empat benda yang jarang disebut.
+Itu yang Haziq cakap masa ambil phone baru. Harga RM6,000, tapi 0% Installment. 36 bulan.
+
+Gaji dia RM2,500. Tolak KWSP dan PERKESO, masuk akaun lebih kurang RM2,200.
+
+Sewa bilik RM550. Makan dan barang dapur RM600. Ansuran motor RM230. Minyak dan bil telefon RM215. Bagi mak RM100.
+
+Tinggal RM505. Jadi RM167 tu memang mampu.
+
+![Bajet Haziq: lima barang 0% Installment berjumlah RM389 sebulan, baki RM116 pada 26 hari bulan](assets/instalmen-story.png)
+
+Lepas tu SmartWatch Fitbit, RM100 je. Tilam, RM58 je. Kasut, RM35 je. Air fryer, sebab semua orang di pejabat dah ada. RM29 je.
+
+Semua 0% Installment. Setiap kali beli, dia kira yang satu tu je.
+
+26 hari bulan, tayar motor dia pecah masa balik kerja. Hujan pula tu.
+
+"Dua-dua tayar dah botak ni. RM180 siap pasang," kata abang bengkel.
+
+Haziq buka app bank. Baki RM116.
+
+Dia berdiri di bengkel tu, basah, dan buat pertama kali campur semua "je" dia.
+
+RM389 sebulan.
+
+Phone RM6,000 di tangan. Tayar RM180 tak lepas.
+
+Abang bengkel tengok muka dia, lepas tu senyum.
+
+"Takpe dik. Boleh installment. RM15 sebulan je."
+
+> **Nota:** Kisah ini rekaan. Harga dan bajet ialah contoh.
+
+## Kat mana silap Haziq?
+
+Bukan pada phone tu seorang. RM167 memang muat dalam baki RM505 dia. Silapnya, dia semak setiap barang satu-satu, tapi tak pernah semak jumlahnya.
+
+| Bajet sebulan Haziq | Jumlah |
+|---|---:|
+| Gaji bersih | RM2,200 |
+| Sewa, makan, motor, minyak, bil dan mak | RM1,695 |
+| Baki sebelum installment | RM505 |
+| Lima installment 0% | RM389 |
+| **Baki sebenar** | **RM116** |
+
+Dan "0% faedah" pun tak sama dengan "percuma". Ada empat benda yang jarang disebut.
 
 ![Infografik kos tersembunyi instalmen 0%](assets/instalmen-0-infographic.png)
 
@@ -42,11 +86,11 @@ Kalau terlewat bayar satu bulan, bank boleh membatalkan kadar 0% dan mengenakan 
 
 ## 3. Ia tetap hutang, dan ia makan ruang DSR
 
-Instalmen 0% duduk atas kad kredit korang. Bulan-bulan tu, RM250 sebulan sudah terikat. Kalau ada tiga atau empat instalmen serentak, tiba-tiba hampir seribu ringgit dah hilang dari gaji sebelum sempat buat apa-apa. Ini yang menjejaskan DSR dan ruang bernafas bulanan.
+Inilah yang kena pada Haziq. Setiap installment nampak kecil, tapi lima serentak mengikat RM389 sebulan, lebih kurang 18% gaji bersih dia. Yang phone tu pula berjalan tiga tahun. Ini yang menjejaskan DSR dan ruang bernafas bulanan, sampai tayar RM180 pun tak lepas.
 
 ## 4. Kesan psikologi: harga jadi terasa kecil
 
-Ini yang paling berbahaya. Bila harga dipecahkan, RM3,000 jadi "RM250 je". Otak kita fokus pada angka bulanan, bukan jumlah penuh. Ramai orang akhirnya beli barang yang mereka tak akan beli kalau kena bayar RM3,000 sekali gus. Ini sebab utama instalmen 0% digunakan dalam jualan: ia menjadikan barang mahal terasa mampu.
+Ini yang paling berbahaya. Bila harga dipecahkan, RM6,000 jadi "RM167 je". Otak kita fokus pada angka bulanan, bukan jumlah penuh. Ramai orang akhirnya beli barang yang mereka tak akan beli kalau kena bayar RM6,000 sekali gus. Ini sebab utama instalmen 0% digunakan dalam jualan: ia menjadikan barang mahal terasa mampu.
 
 ## Bila instalmen 0% memang berbaloi?
 
@@ -61,7 +105,7 @@ Tak semua buruk. Ia boleh berbaloi kalau:
 
 1. Tanya: **kalau takde pilihan instalmen, adakah aku masih nak beli?** Kalau jawapannya tak, jangan.
 2. **Kira jumlah penuh termasuk yuran**, bukan angka bulanan.
-3. **Semak berapa instalmen lain yang sedang berjalan** dan kesannya pada DSR.
+3. **Campur semua instalmen yang sedang berjalan**, macam Haziq buat di bengkel, tapi buat sebelum beli.
 4. **Set bayaran automatik** supaya tak terlewat.
 5. Guna kalkulator bayar hutang untuk lihat berapa lama baki hutang korang akan selesai.
 

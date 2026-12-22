@@ -1,19 +1,53 @@
 ---
-title: "Snowball vs Avalanche: Cara Mana Paling Laju Habiskan Hutang?"
+title: "Bayar Hutang Mana Dulu? Kisah Farid dan Aina"
 slug: "snowball-vs-avalanche-bayar-hutang"
 category: "Hutang & Pinjaman"
 tags: ["Snowball", "Avalanche", "Bayar Hutang", "Kad Kredit"]
 published: "2026-10-01"
-updated: "2026-10-01"
+updated: "2026-12-22"
 author: "Bajet MY"
-description: "Dua kaedah popular untuk habiskan banyak hutang: snowball dan avalanche. Contoh kiraan sebenar, apa bezanya, dan kenapa jumlah bayaran tambahan lebih penting daripada kaedah."
+description: "Farid nak bayar hutang faedah paling tinggi, Aina nak yang paling kecil. Bezanya RM42 je. Kisah mereka, dan cara pilih antara snowball dan avalanche."
 calculator: "bayar-hutang"
 status: "published"
 ---
 
-# Snowball vs Avalanche: Cara Mana Paling Laju Habiskan Hutang?
+# Bayar Hutang Mana Dulu? Kisah Farid dan Aina
 
-Kalau korang ada lebih daripada satu hutang, soalan biasa ialah: bayar yang mana dulu? Ada dua kaedah yang paling kerap disebut, **snowball** dan **avalanche**. Dua-duanya bagus. Bezanya kecil, tapi bukan kosong.
+Pukul 11 malam. Anak dah tidur. Atas meja makan ada tiga penyata hutang dan satu kalkulator.
+
+Farid baru dapat kerja hujung minggu. RM300 lebih setiap bulan. Pertama kali dalam dua tahun, ada duit lebih.
+
+Dan mereka bergaduh pasal duit tu.
+
+![Pilihan Farid dan Aina: hutang pertama habis pada bulan 13 atau bulan 6, beza faedah RM42](assets/hutang-story.png)
+
+"Kita bayar kad yang 18% dulu. Itu yang paling mahal," kata Farid.
+
+"Saya nak bayar yang RM2,000 dulu. Itu yang paling kecil," kata Aina.
+
+"Tapi tak logik, awak."
+
+"Saya tahu."
+
+Farid kira juga, nak buktikan dia betul. Memang dia betul. Cara dia lebih jimat.
+
+RM42. Untuk 23 bulan.
+
+Dia tengok nombor tu lama.
+
+"Saya bukan nak jimat," kata Aina perlahan. "Saya nak rasa habis. Satu pun jadilah."
+
+Malam tu mereka pilih yang kecil.
+
+Bulan keenam, Aina ambil gunting dan potong kad tu di meja yang sama. Separuh dia buang. Separuh lagi Farid tampal di peti ais.
+
+Tinggal dua.
+
+> **Nota:** Kisah ini rekaan. Kiraan sekadar contoh.
+
+## Siapa yang betul?
+
+Dua-dua. Cara Farid dipanggil **avalanche**, cara Aina dipanggil **snowball**. Farid jimat lebih sikit. Aina nampak hasil lebih cepat, dan itu yang buat orang terus bayar.
 
 ![Infografik snowball vs avalanche dengan contoh kiraan](assets/snowball-avalanche-infographic.png)
 
@@ -30,7 +64,7 @@ Bila satu hutang habis, bayaran yang dibebaskan itu dipindahkan ke hutang seteru
 
 ## Contoh kiraan
 
-Andaikan tiga hutang (angka contoh, bukan data sebenar sesiapa):
+Ini tiga hutang Farid dan Aina (angka contoh):
 
 | Hutang | Baki | Kadar setahun | Bayaran minimum |
 |---|---:|---:|---:|
@@ -39,19 +73,19 @@ Andaikan tiga hutang (angka contoh, bukan data sebenar sesiapa):
 | Kad kredit B | RM2,000 | 15% | RM100 |
 | **Jumlah** | **RM19,000** | | **RM650** |
 
-**Kalau bayar minimum sahaja:** semua hutang habis dalam kira-kira **44 bulan**, dengan jumlah faedah sekitar **RM3,855**.
+**Kalau bayar minimum sahaja:** semua hutang habis dalam kira-kira **47 bulan**, dengan jumlah faedah sekitar **RM3,945**.
 
 **Kalau tambah RM300 sebulan (jumlah RM950):**
 
 | | Snowball | Avalanche |
 |---|---:|---:|
-| Semua hutang habis | 26 bulan | 26 bulan |
-| Jumlah faedah | RM2,301 | RM2,165 |
+| Semua hutang habis | 23 bulan | 23 bulan |
+| Jumlah faedah | RM2,113 | RM2,071 |
 | Hutang pertama habis | Bulan ke-6 | Bulan ke-13 |
 
 Perhatikan tiga benda:
-1. **Dua-dua kaedah menjimatkan lebih RM1,500 faedah** berbanding bayar minimum sahaja (RM1,554 untuk snowball, RM1,690 untuk avalanche).
-2. **Avalanche jimat RM136 lebih** daripada snowball dalam contoh ni.
+1. **Dua-dua kaedah menjimatkan lebih RM1,800 faedah** berbanding bayar minimum sahaja (RM1,832 untuk snowball, RM1,874 untuk avalanche).
+2. **Avalanche jimat RM42 lebih** daripada snowball dalam contoh ni.
 3. **Snowball habiskan hutang pertama dalam 6 bulan**, avalanche ambil 13 bulan. Kalau korang perlukan rasa "progress" untuk kekal konsisten, ini bukan perkara kecil.
 
 Perbezaan antara kaedah dalam contoh ni kecil. Perbezaan antara **bayar tambahan dan tak bayar tambahan** jauh lebih besar.
@@ -82,6 +116,8 @@ Tak ada jawapan tunggal. Cara senang:
 3. **Tentukan jumlah tambahan** yang realistik setiap bulan, walaupun RM100.
 4. **Elak tambah hutang baharu** semasa membayar, terutamanya instalmen 0% atau kad kredit.
 5. **Simpan sedikit dana kecemasan** supaya tak terpaksa berhutang semula bila ada kecemasan.
+
+> **Pembetulan 22 Disember 2026:** Versi awal artikel ini menyebut 26 bulan dan beza RM136. Kiraan itu tertinggal bayaran yang dipindahkan selepas satu hutang habis. Angka di atas sudah dibetulkan.
 
 ## Sumber
 
