@@ -5,7 +5,7 @@ category: "Kos Sara Hidup"
 type: "berita"
 tags: ["MyEG", "JPJ", "Roadtax", "Zetrix AI", "Penipuan"]
 published: "2026-10-06"
-updated: "2026-10-06"
+updated: "2026-12-22"
 author: "Bajet MY"
 description: "MyEG dan Zetrix AI gagal serahkan RM314 juta hasil kutipan JPJ dari Mei hingga September 2026. Apa yang berlaku, berapa besar jumlahnya sehari, dan cara renew roadtax atau lesen sekarang."
 status: "published"
@@ -40,14 +40,19 @@ Tempoh 19 Mei hingga 30 September ialah lebih kurang **135 hari**.
 | 21 Ogos 2026 | Syarikat serahkan cek RM231 juta bertarikh 30 September |
 | 30 September 2026 | Cek ditunaikan, tapi bank tidak memprosesnya atas arahan syarikat sendiri |
 | 5 Oktober 2026 | Perkhidmatan MyEG dan Zetrix AI sebagai ejen kutipan JPJ digantung |
+| 7 Oktober 2026 | Zetrix AI sahkan kepada Bursa Malaysia bahawa ia berhutang RM314 juta kepada JPJ |
+| 13 Oktober 2026 | SPRM dan polis bekerjasama menyiasat tunggakan ini |
+| 27 Oktober 2026 | Loke beritahu Dewan Rakyat kerajaan dalam proses mengambil tindakan undang-undang, termasuk saman sivil |
+
+> **Kemas kini 22 Disember 2026:** Kami tidak menemui pengumuman bahawa tunggakan ini sudah dibayar atau penggantungan ditarik balik. Terus guna saluran JPJ di bawah.
 
 ## Tbf: cerita ini belum habis
 
 - **Bukan masalah bertahun-tahun.** Ada dakwaan di media sosial bahawa tunggakan ini sudah lama. Loke menjelaskan tunggakan ini bermula Mei tahun ini.
-- **Ada cadangan penyelesaian.** FMT melaporkan Zetrix AI sudah menghantar cadangan penyelesaian.
-- **Tindakan undang-undang.** Kementerian Pengangkutan dan JPJ berkata akan mengambil tindakan undang-undang sewajarnya untuk mendapatkan semula tunggakan.
+- **Ada cadangan penyelesaian.** Zetrix AI mencadangkan bayaran RM100 juta dahulu dan baki RM214 juta dalam tempoh enam bulan. Ketika dilaporkan, kerajaan belum membuat keputusan.
+- **Tindakan undang-undang.** Kerajaan mahu keseluruhan tunggakan bersama penalti dijelaskan sebelum mempertimbangkan sebarang permohonan untuk beroperasi semula.
 
-Jadi adil untuk kita tunggu penjelasan penuh daripada kedua-dua pihak sebelum membuat kesimpulan.
+Siasatan bukan bermakna sesiapa sudah didapati bersalah, jadi adil untuk kita tunggu hasilnya.
 
 ## Cara renew roadtax atau lesen sekarang
 
@@ -64,11 +69,13 @@ Bila ramai orang keliru tentang mana nak renew, scammer suka mengambil peluang. 
 
 ## Ringkasan
 
-MyEG dan Zetrix AI gagal menyerahkan RM314 juta hasil kutipan JPJ dalam tempoh lebih kurang 135 hari, atau kira-kira RM2.3 juta sehari. Perkhidmatan mereka digantung mulai 5 Oktober 2026 dan kerajaan akan mengambil tindakan undang-undang. Untuk renew roadtax atau lesen, gunakan aplikasi MyJPJ, portal JPJ atau kaunter JPJ.
+MyEG dan Zetrix AI gagal menyerahkan RM314 juta hasil kutipan JPJ dalam tempoh lebih kurang 135 hari, atau kira-kira RM2.3 juta sehari. Perkhidmatan mereka digantung mulai 5 Oktober 2026, dan pada 27 Oktober kerajaan berkata saman sivil sedang diproses. Untuk renew roadtax atau lesen, gunakan aplikasi MyJPJ, portal JPJ atau kaunter JPJ.
 
 ## Sumber
 
-- RTM: MyEG dan Zetrix AI digantung susulan tunggakan RM314 juta, tiada motif politik (5 Oktober 2026)
-- mStar: JPJ keluarkan 35 notis tunggakan RM314 juta sebelum gantung perkhidmatan MyEG, Zetrix AI (5 Oktober 2026)
-- Newswav: MYEG gagal langsaikan tunggakan kutipan hasil RM314 juta sejak Mei, kata Loke (Oktober 2026)
-- FMT: Zetrix AI hantar cadangan penyelesaian (5 Oktober 2026)
+- [mStar: JPJ keluarkan 35 notis sebelum gantung MyEG, Zetrix AI (5 Oktober 2026)](https://www.mstar.com.my/lokal/semasa/2026/10/05/jpj-keluarkan-35-notis-tunggakan-rm314-juta-sebelum-gantung-perkhidmatan-myeg-zetrix-ai)
+- [FMT: Tunggakan sejak Mei 2026, bukan 2023, kata Loke (5 Oktober 2026)](https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/10/05/tunggakan-rm314-juta-zentrix-sejak-mei-2026-bukan-2023-kata-loke)
+- [The Edge: Zetrix AI confirms RM314m JPJ arrears (8 Oktober 2026)](https://theedgemalaysia.com/node/820958)
+- [FMT: MACC, police probe MyEG, Zetrix (13 Oktober 2026)](https://www.freemalaysiatoday.com/category/nation/2026/10/13/macc-police-probe-myeg-zetrix-over-jpj-arrears)
+- [Fintech News Malaysia: Zetrix AI offers RM100 million upfront](https://fintechnews.my/62459/various/zetrix-ai-jpj-arrears-settlement-proposal/)
+- [DagangNews: Kerajaan bakal saman MyEG, Zetrix AI (27 Oktober 2026)](https://www.dagangnews.com/article/terkini/kerajaan-bakal-saman-myeg-zetrix-ai-berhubung-tunggakan-hasil-jpj-rm314-juta-anthony-loke-76510)

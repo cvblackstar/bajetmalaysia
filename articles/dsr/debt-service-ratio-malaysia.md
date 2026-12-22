@@ -4,7 +4,7 @@ slug: "debt-service-ratio-malaysia"
 category: "Hutang & Pinjaman"
 tags: [DSR, Hutang, Pinjaman, Pinjaman Rumah]
 published: "2026-09-22"
-updated: "2026-09-22"
+updated: "2026-12-22"
 author: "Bajet MY"
 description: "Panduan memahami Debt Service Ratio (DSR), formula pengiraan dan batasannya dalam menilai kemampuan membayar hutang."
 calculator: "dsr"
@@ -44,7 +44,7 @@ Bank Negara Malaysia menekankan bahawa institusi kewangan perlu menilai kemampua
 
 **Tidak.** Jangan anggap satu angka DSR sebagai jaminan kelulusan.
 
-PIDM menggunakan 60% sebagai rujukan umum dalam bahan literasi kewangannya, tetapi keputusan sebenar bergantung kepada institusi kewangan, jenis pembiayaan, profil peminjam dan penilaian kemampuan keseluruhan.
+PIDM menyebut bank umumnya menerima DSR di bawah 60%, tetapi menasihatkan kita kekalkan DSR sekitar 30% hingga 40%. Had bank bukan sasaran yang selesa. Walau apa pun, keputusan sebenar bergantung kepada institusi kewangan, jenis pembiayaan, profil peminjam dan penilaian kemampuan keseluruhan.
 
 Bank Negara Malaysia juga menjelaskan bahawa DSR ialah salah satu ukuran kemampuan membayar hutang, bukan keseluruhan penilaian kewangan.
 
@@ -109,6 +109,6 @@ Gunakan DSR sebagai salah satu alat untuk memahami kemampuan kewangan anda, buka
 
 ## Sumber
 
-- Bank Negara Malaysia — Measures to Promote Responsible Financing Practices
-- Bank Negara Malaysia — Financial Stability Review
-- PIDM — What Is Debt Service Ratio
+- [Bank Negara Malaysia: Measures to Promote Responsible Financing Practices](https://www.bnm.gov.my/-/measures-to-promote-responsible-financing-practices)
+- [Bank Negara Malaysia: Annual Report 2025, Promoting Financial Stability](https://www.bnm.gov.my/publications/ar2025/ch1b)
+- [PIDM: What Is Debt Service Ratio](https://www.pidm.gov.my/finlit/manage-your-financial-commitments/what-is-debt-service-ratio)
