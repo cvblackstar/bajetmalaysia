@@ -1,53 +1,81 @@
 ---
-title: "Pinjaman 5% Lebih Mahal Daripada 8%? Kisah Bumbung Kamal"
+title: "Pinjaman 5% Lebih Mahal Daripada 8%? Kisah Dapur Mak Kamal"
 slug: "faham-hutang-sebelum-meminjam"
 category: "Hutang & Pinjaman"
 tags: ["Hutang", "Pinjaman", "DSR", "Financial Literacy"]
 published: "2026-09-23"
 updated: "2026-12-22"
 author: "Bajet MY"
-description: "Dua tawaran pinjaman RM5,000. Yang 5% rupanya lebih mahal RM609. Cara baca kadar flat dan kadar efektif, dan apa yang berubah mulai 1 Januari 2027."
+description: "Dua tawaran pinjaman RM10,000, dua-dua lima tahun. Yang 5% rupanya lebih mahal RM334. Cara baca kadar flat dan kadar efektif, dan apa yang berubah mulai 1 Januari 2027."
 calculator: "dsr"
 status: "published"
 ---
 
-# Pinjaman 5% Lebih Mahal Daripada 8%? Kisah Bumbung Kamal
+# Pinjaman 5% Lebih Mahal Daripada 8%? Kisah Dapur Mak Kamal
 
-Bumbung dapur bocor lagi. Kali ni tukang kata tak boleh tampal dah, kena tukar. RM5,000.
+"Dapur bocor lagi. Sikit je," mesej mak.
 
-Kamal dan Rina buka dua tawaran pinjaman atas meja.
-
-"Yang ni la," kata Kamal. "5% je. RM104 sebulan. Yang satu lagi 8%, RM157 sebulan."
-
-Memang nampak jelas. Gaji bersih Kamal RM2,700. Sewa RM750, makan RM700, kereta RM430, bil dan sekolah anak RM350, minyak RM220. Tinggal RM250 je sebulan. RM104 lagi senang nak bernafas.
-
-Rina tak jawab. Dia ambil sampul surat, kira di belakang.
-
-"Awak, yang RM104 tu berapa lama?"
-
-"Lima tahun."
-
-"Yang RM157?"
+"Sikit tu berapa baldi?" tanya Kamal.
 
 "Tiga."
 
-Rina pusingkan sampul tu ke arah Kamal. RM6,250. RM5,641.
+"Habis tu, mak masak macam mana?"
 
-"Yang 5% tu lagi mahal, RM609."
+"Pakai payung."
 
-"Tapi dia 5%. Yang ni 8%."
+Esoknya Kamal terus balik kampung, bawa tukang sekali.
 
-"Saya pun tak faham," kata Rina. "Tapi nombor ni tak tipu."
+Bukan sikit. Siling dah jatuh sebelah. Kabinet reput. Wayar lampu pun dah kena air.
+
+"Tampal bumbung je tak guna dah," kata tukang. "Dapur ni kena buat balik. Buat yang perlu je pun, RM10,000."
+
+Mak cepat-cepat menyampuk. "Takpe la. Mak boleh masak kat luar."
+
+Kamal tak jawab. Dia tengah kira dalam kepala.
+
+Gaji bersih dia RM3,400. Sewa RM850. Makan RM800. Kereta RM520. Bil dan sekolah anak RM380. Minyak dan tol RM300. Bagi mak RM150. Tinggal RM400 sebulan. RM10,000 memang tak ada.
+
+Malam tu, dia dan isteri dia, Rina, buka dua tawaran pinjaman peribadi atas meja. Dua-dua RM10,000. Dua-dua lima tahun.
+
+Satu, kadar faedah 5% setahun. Satu lagi, kadar faedah 8% setahun.
+
+"Yang 5% la," kata Kamal. "Buat apa nak bayar faedah lagi tinggi."
+
+"Kejap. Ansuran dia berapa sebulan?" tanya Rina.
+
+Yang 5%, RM208.
+
+Yang 8%, RM203.
+
+Kamal ambil kertas tu. Dia ingat Rina salah baca. Tak.
+
+Sampai habis lima tahun, yang 5% tu lagi mahal RM334.
+
+"Macam mana 5% boleh lagi mahal?"
+
+Rina tunjuk satu perkataan kecil di sebelah 5% tu. Flat.
+
+Isnin tu, dia telefon bank dan tanya maksudnya.
+
+"Flat tu, faedah dikira atas RM10,000 penuh setiap tahun," cerita dia pada Kamal. "Walaupun hutang kita dah tinggal separuh."
+
+"Yang 8% tu?"
+
+"Dikira atas baki yang tinggal je. Makin kita bayar, makin kecil faedah dia."
+
+Kamal pandang kertas 5% tu sekali lagi. "Nasib baik awak tanya."
+
+Mereka ambil yang RM203.
 
 > **Nota:** Kisah dan tawaran ini rekaan. Kiraan contoh oleh Bajet MY.
 
-![Infografik: pinjaman RM5,000 pada 5% flat berbanding 8% baki berkurangan](assets/faham-hutang-infographic.png)
+![Infografik: pinjaman RM10,000 selama lima tahun pada 5% flat berbanding 8% baki berkurangan](assets/faham-hutang-infographic.png)
 
 ## Kenapa 5% boleh jadi lebih mahal daripada 8%?
 
 Sebab dua kadar tu dikira dengan cara yang berbeza.
 
-**5% tu kadar flat.** Faedah dikira atas RM5,000 penuh, setiap tahun, selama lima tahun. Walaupun hutang korang dah tinggal separuh, faedah masih dikira macam korang belum bayar apa-apa.
+**5% tu kadar flat.** Faedah dikira atas RM10,000 penuh, setiap tahun, selama lima tahun. Walaupun hutang korang dah tinggal separuh, faedah masih dikira macam korang belum bayar apa-apa.
 
 **8% tu atas baki berkurangan.** Faedah dikira atas baki yang tinggal je. Bila hutang makin kecil, faedah pun makin kecil.
 
@@ -56,12 +84,14 @@ Kalau 5% flat tu ditukar kepada cara kira yang sama, kadar sebenarnya lebih kura
 | | Tawaran A | Tawaran B |
 |---|---:|---:|
 | Kadar yang diiklankan | 5% flat | 8% baki berkurangan |
-| Tempoh | 5 tahun | 3 tahun |
-| Ansuran sebulan | RM104 | RM157 |
-| **Jumlah dibayar** | **RM6,250** | **RM5,641** |
+| Pinjaman | RM10,000 | RM10,000 |
+| Tempoh | 5 tahun | 5 tahun |
+| Ansuran sebulan | RM208 | RM203 |
+| **Jumlah dibayar** | **RM12,500** | **RM12,166** |
+| Jumlah faedah | RM2,500 | RM2,166 |
 | Kadar sebenar setahun | ~9.2% | 8% |
 
-Sebahagian beza RM609 tu datang daripada kadar, dan sebahagian lagi daripada tempoh yang lebih panjang.
+Jumlah pinjaman sama, tempoh pun sama. Jadi beza RM334 tu datang daripada cara faedah dikira je.
 
 ## Mulai 1 Januari 2027, kadar flat tak dibenarkan lagi
 
@@ -73,32 +103,40 @@ Tiga perkara lain dalam dasar tu:
 - **Had tempoh 10 tahun kekal**, termasuk untuk pinjaman peribadi yang bercagarkan rumah.
 - **Pinjaman melebihi RM100,000** perlukan modul pendidikan kewangan dulu.
 
-Larangan ni untuk pinjaman baharu. Jadi kalau ada orang tawarkan kadar flat sekarang, jangan terburu-buru semata-mata sebab ansurannya rendah.
+Larangan ni untuk pinjaman baharu. Jadi kalau ada orang tawarkan kadar flat sekarang, jangan terburu-buru semata-mata sebab kadarnya nampak rendah.
 
 ## Lima soalan sebelum tandatangan
 
 1. **Berapa kadar efektif setahun (EIR atau EPR)?** Ini satu-satunya kadar yang adil untuk dibandingkan.
-2. **Berapa jumlah semua yang saya bayar sampai habis?** Darab ansuran dengan bilangan bulan, macam Rina buat.
+2. **Berapa jumlah semua yang saya bayar sampai habis?** Darab ansuran dengan bilangan bulan, dan bandingkan tawaran yang sama tempoh.
 3. **Ada yuran lain?** Yuran proses, insurans dan duti setem boleh menambah kos.
 4. **Kalau nak habiskan awal, ada penalti?**
 5. **Kalau terlewat sebulan, apa jadi?**
 
 ## Mampu bayar, atau cuma lulus?
 
-Bank tengok nisbah hutang berbanding gaji, atau DSR. Kalau Kamal ambil Tawaran B, hutang dia RM430 campur RM157, bersamaan RM587 sebulan. Itu lebih kurang **22% gaji bersih**. Nampak sihat.
+Bank tengok nisbah hutang berbanding gaji, atau DSR. Dengan tawaran yang Kamal ambil, hutang dia RM520 kereta campur RM203, bersamaan RM723 sebulan. Itu lebih kurang **21% gaji bersih**. Nampak sihat.
 
-Tapi baki sebenar dia cuma RM250. Tolak RM157, tinggal **RM93** untuk apa-apa yang tak dijangka. DSR kata boleh. Dapur kata cukup-cukup makan.
+Tapi baki sebenar dia RM400. Tolak RM203, tinggal **RM197** untuk apa-apa yang tak dijangka. DSR kata boleh. Kalau tayar kereta pecah bulan tu, terus rasa sempit.
 
 Jadi kira dua-dua. Guna [kalkulator DSR](https://bajetmy.my/dsr.html) untuk tengok dari kaca mata bank, kemudian tengok baki hujung bulan korang sendiri. Kalau baki tu terlalu nipis, mungkin lebih baik pinjam jumlah yang lebih kecil, atau tanya tukang kalau boleh bayar berperingkat.
 
-## Apa jadi dengan bumbung tu?
+## Apa jadi dengan dapur mak?
 
-Mereka pilih yang RM157. Kamal kerja lebih masa dua Sabtu sebulan untuk tutup beza ansuran tu. Sampul surat Rina masih ada, dilekat di pintu dapur, bawah bumbung yang dah tak bocor.
+Dua bulan lepas tu, hujan lebat. Kamal terus call mak.
+
+"Mak, dapur okay?"
+
+"Okay. Mak tengah duduk kat dapur ni."
+
+"Buat apa?"
+
+"Saja. Nak dengar hujan."
 
 ## Ringkasan
 
 - Jangan bandingkan kadar flat dengan kadar efektif. Minta kadar efektif untuk kedua-duanya.
-- Ansuran rendah selalunya bermaksud tempoh lebih panjang dan jumlah lebih mahal.
+- Bandingkan tawaran dengan jumlah dan tempoh yang sama. Ansuran yang nampak rendah mungkin cuma sebab tempohnya lebih panjang.
 - Semak baki hujung bulan, bukan DSR sahaja.
 
 ## Sumber
