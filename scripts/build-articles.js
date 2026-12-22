@@ -25,6 +25,7 @@ const calculatorLinks = {
   'bayar-hutang': { href: 'bayar-hutang.html', label: 'Kira Pelan Bayar Hutang Anda' },
   'gaji-bersih': { href: 'gaji-bersih.html', label: 'Kira Gaji Bersih Anda' }
 };
+const AUTHOR = { name: 'Mahzuz', page: 'cara-kami-semak.html#penulis' };
 const typeLabels = { berita: 'Berita', 'sudut-pandang': 'Sudut Pandang' };
 
 function esc(value) {
@@ -143,7 +144,7 @@ function renderPage(template, meta, markdown, published = []) {
   const minutes = Math.max(1, Math.round(content.replace(/<[^>]+>/g, ' ').trim().split(/\s+/).length / 200));
   const dates = `<time datetime="${esc(meta.published)}">${esc(formatDate(meta.published))}</time>${meta.updated && meta.updated !== meta.published ? `<span>Dikemas kini ${esc(formatDate(meta.updated))}</span>` : ''}`;
   const ctaHtml = calc ? `<div class="article-cta"><strong>🧮 Kira berdasarkan angka anda sendiri</strong><p>Gunakan kalkulator Bajet MY yang berkaitan dengan panduan ini.</p><a href="${calc.href}">${calc.label} →</a></div>` : '';
-  const article = `<div class="eyebrow">${esc(eyebrow)}</div><h1>${esc(meta.title)}</h1><p class="article-lead">${esc(meta.description)}</p><div class="article-meta">${dates}<span class="read-time">${minutes} min baca</span></div><div class="article-content">${content}${opinionNote}</div>${ctaHtml}${AD_UNIT}${relatedHtml}`;
+  const article = `<div class="eyebrow">${esc(eyebrow)}</div><h1>${esc(meta.title)}</h1><p class="article-lead">${esc(meta.description)}</p><div class="article-meta"><span class="byline">Oleh <a href="${AUTHOR.page}">${AUTHOR.name}</a></span>${dates}<span class="read-time">${minutes} min baca</span></div><div class="article-content">${content}${opinionNote}</div>${ctaHtml}${AD_UNIT}${relatedHtml}`;
   const jsonLd = JSON.stringify({
     '@context': 'https://schema.org',
     '@type': meta.type === 'berita' ? 'NewsArticle' : meta.type === 'sudut-pandang' ? 'OpinionNewsArticle' : 'Article',
@@ -155,6 +156,7 @@ function renderPage(template, meta, markdown, published = []) {
     articleSection: meta.category,
     inLanguage: 'ms-MY',
     mainEntityOfPage: url,
+    author: { '@type': 'Person', name: AUTHOR.name, url: SITE + AUTHOR.page },
     publisher: { '@type': 'Organization', name: 'Bajet MY', url: SITE }
   }).replace(/</g, '\\u003c');
   const head = [

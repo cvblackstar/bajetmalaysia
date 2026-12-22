@@ -8,7 +8,8 @@
   const fmtDate = d => { const [y, m, day] = String(d).split("-"); return day ? `${+day} ${MONTHS[+m - 1]} ${y}` : d; };
 
   // Indeks carian: kad kalkulator & permainan (dari HTML), apps, kemudian artikel bila data dimuatkan
-  const index = [...document.querySelectorAll(".h-card")].map(a => ({
+  const seen = new Set();
+  const index = [...document.querySelectorAll(".h-card")].filter(a => !seen.has(a.getAttribute("href")) && seen.add(a.getAttribute("href"))).map(a => ({
     href: a.getAttribute("href"), ico: a.querySelector(".h-ico").textContent, title: a.querySelector("h3").textContent,
     text: a.querySelector("p").textContent, kind: a.classList.contains("game") ? "Permainan" : "Kalkulator"
   }));
@@ -50,29 +51,32 @@
   });
   paintRecent();
 
-  // Pemilih situasi: semua panel ada dalam HTML; JS tunjuk satu sahaja dan ingat pilihan terakhir
-  const tabs = [...document.querySelectorAll(".h-tabs [role=tab]")];
-  const pick = (tab, focus) => {
-    tabs.forEach(t => {
-      const on = t === tab;
-      t.setAttribute("aria-selected", on); t.tabIndex = on ? 0 : -1;
-      $(t.getAttribute("aria-controls")).hidden = !on;
-    });
-    if (focus) tab.focus();
-  };
-  if (tabs.length) {
-    pick(tabs.find(t => t.id === read("bmySituasi", "")) || tabs[0]);
+  // Kumpulan tab: semua panel ada dalam HTML; JS tunjuk satu sahaja
+  const setupTabs = (selector, prefix, key, eventName, param) => {
+    const tabs = [...document.querySelectorAll(selector + " [role=tab]")];
+    if (!tabs.length) return;
+    const pick = (tab, focus) => {
+      tabs.forEach(t => {
+        const on = t === tab;
+        t.setAttribute("aria-selected", on); t.tabIndex = on ? 0 : -1;
+        $(t.getAttribute("aria-controls")).hidden = !on;
+      });
+      if (focus) tab.focus();
+    };
+    pick((key && tabs.find(t => t.id === read(key, ""))) || tabs[0]);
     tabs.forEach((tab, i) => {
       tab.addEventListener("click", () => {
-        pick(tab); write("bmySituasi", tab.id);
-        if (typeof window.gtag === "function") window.gtag("event", "pick_situation", { situation: tab.id.replace("mula-tab-", "") });
+        pick(tab); if (key) write(key, tab.id);
+        if (typeof window.gtag === "function") window.gtag("event", eventName, { [param]: tab.id.replace(prefix, "") });
       });
       tab.addEventListener("keydown", e => {
         const step = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[e.key];
         if (step) { e.preventDefault(); pick(tabs[(i + step + tabs.length) % tabs.length], true); }
       });
     });
-  }
+  };
+  setupTabs(".h-tabs", "mula-tab-", "bmySituasi", "pick_situation", "situation");
+  setupTabs(".h-pills", "kira-tab-", "", "pick_calculator_topic", "topic");
 
   // Kalkulator mini: anggaran ringkas sebelum PCB (KWSP 11%, PERKESO 0.5% & SIP 0.2% atas gaji sehingga RM6,000)
   const gross = $("miniGross");

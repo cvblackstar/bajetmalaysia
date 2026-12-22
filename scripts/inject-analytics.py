@@ -17,7 +17,7 @@ ADSENSE_SNIPPET = f'''<script async src="https://pagead2.googlesyndication.com/p
 # No ads on pages without real content (AdSense policy) or on the unrelated Salasilah app pages.
 NO_ADS = {'404.html', 'article.html', 'salasilah.html', 'salasilah-en.html'}
 
-POLICY_FOOTER = '''<p class="footer-policies"><a href="tentang-kami.html#hubungi-kami">Hubungi Kami</a><a href="disclaimer.html">Penafian</a><a href="privacy.html">Privasi</a><a href="affiliate-disclosure.html">Pendedahan Affiliate</a></p>'''
+POLICY_FOOTER = '''<p class="footer-policies"><a href="tentang-kami.html#hubungi-kami">Hubungi Kami</a><a href="cara-kami-semak.html">Cara Kami Semak</a><a href="disclaimer.html">Penafian</a><a href="privacy.html">Privasi</a><a href="affiliate-disclosure.html">Pendedahan Affiliate</a></p>'''
 
 html_files = sorted(Path('.').glob('*.html'))
 if not html_files:

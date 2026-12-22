@@ -64,6 +64,15 @@
 .h-cta{display:inline-block;font:800 1.05rem "Plus Jakarta Sans",sans-serif;background:var(--s-y);border:var(--s-bd);border-radius:16px;padding:13px 22px;box-shadow:var(--s-sh);margin-bottom:22px;transition:transform .15s,box-shadow .15s}
 .h-cta:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--s-line)}.home .h-cta{color:#1a1a1a}
 
+/* Kalkulator ikut topik */
+.h-grid[hidden]{display:none}.h-first{margin-top:28px}
+.h-pills{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:20px}
+.h-pills button{font:800 .95rem/1.2 "Plus Jakarta Sans",sans-serif;min-height:44px;color:var(--s-ink);background:var(--s-paper);border:var(--s-bd);border-radius:999px;padding:9px 16px;cursor:pointer;display:flex;align-items:center;gap:8px;transition:transform .15s,box-shadow .15s}
+.h-pills button:hover{transform:translateY(-2px)}
+.h-pills button[aria-selected=true]{background:var(--s-y);color:#1a1a1a;box-shadow:3px 3px 0 var(--s-line)}
+#kalkulator .h-grid{grid-template-columns:repeat(3,1fr)}#kalkulator .h-card{min-height:150px}
+.h-gamebox{margin-bottom:34px;grid-template-columns:1fr}.h-gamebox .h-card{flex-direction:row;flex-wrap:wrap;align-items:center;gap:4px 16px}.h-gamebox .h-ico{margin:0}.h-gamebox p{flex-basis:100%}
+
 /* Pemilih situasi */
 .h-sec,.h-mula{scroll-margin-top:90px}
 .h-start{background:var(--s-paper);color:var(--s-ink);border:var(--s-bd);border-radius:24px;box-shadow:8px 8px 0 var(--s-line);padding:22px}
@@ -85,10 +94,13 @@
 .h-read{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:16px;font-size:.92rem;font-weight:700}
 .h-read span{opacity:.8}.home .h-read a{text-decoration:underline;text-underline-offset:3px}
 .reveal{opacity:0;transform:translateY(22px);transition:opacity .5s,transform .5s cubic-bezier(.3,1.5,.5,1)}.reveal.in{opacity:1;transform:none}
-@media(max-width:860px){.h-hero{grid-template-columns:1fr;padding-top:34px}.h-receipt{transform:none}.h-apps,.h-news,.h-about,.h-path ol{grid-template-columns:1fr}
+/* Telefon: kalkulator utama dahulu, kemudian kalkulator mini gaji */
+@media(max-width:860px){.home{display:flex;flex-direction:column}.home>*{order:3;min-width:0}.h-hero{display:contents}.h-hero>div:first-child{order:0;padding-top:34px}.home>#kalkulator{order:1;margin:26px 0 0}.h-hero>div:last-child{order:2;margin-top:48px}
+ .h-receipt{transform:none}.h-apps,.h-news,.h-about,.h-path ol{grid-template-columns:1fr}
   .h-search kbd{display:none}.h-search input{padding-right:16px}.h-sec{margin:48px 0}
   .h-start{padding:16px;box-shadow:5px 5px 0 var(--s-line)}.h-tabs{grid-template-columns:repeat(3,1fr);gap:8px}.h-tabs button{font-size:.82rem;padding:12px 4px}
-  #kalkulator .h-grid{grid-template-columns:1fr 1fr;gap:12px}#kalkulator .h-card{padding:14px}#kalkulator .h-card p{display:none}
+  #kalkulator .h-grid{grid-template-columns:1fr 1fr;gap:12px}#kalkulator .h-card{padding:14px;min-height:0}#kalkulator .h-card p{font-size:.82rem;line-height:1.4}
+  .h-pills{flex-wrap:nowrap;overflow-x:auto;margin:0 -16px 14px;padding:4px 16px 8px;scrollbar-width:none}.h-pills::-webkit-scrollbar{display:none}.h-pills button{flex:none}
   #kalkulator .h-ico{width:42px;height:42px;font-size:1.25rem;margin-bottom:4px}#kalkulator .h-card h3{font-size:1rem}
   .h-news a{padding:18px}.h-news a>span:last-child{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}}
 @media(prefers-reduced-motion:reduce){.h-sticker{animation:none}.reveal{opacity:1;transform:none}}

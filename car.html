@@ -59,7 +59,7 @@
      crossorigin="anonymous"></script>
 <link rel="stylesheet" href="fonts.css">
 <link rel="stylesheet" href="theme-sticker.css?v=20261222">
-<link rel="stylesheet" href="site-chrome.css?v=20261222">
+<link rel="stylesheet" href="site-chrome.css?v=20261222b">
 <script src="site-ui.js?v=20261222" data-skin="sticker"></script>
 </head>
 <body>
@@ -107,9 +107,18 @@
                         </div>
 
                         <div class="form-group">
-                            <label for="interestRate">Kadar Faedah Setahun (%)</label>
-                            <input type="number" id="interestRate" value="3.0" min="0.1" max="15" step="0.05" required>
-                            <small>Kadar faedah purata pinjaman kenderaan konvensional/islamik.</small>
+                            <label for="rateMethod">Cara faedah dikira</label>
+                            <select id="rateMethod">
+                                <option value="reducing" selected>Baki berkurangan (baharu)</option>
+                                <option value="flat">Kadar flat (cara lama)</option>
+                            </select>
+                            <small>Mulai 1 Jun 2026, pinjaman kereta baharu beralih kepada baki berkurangan.</small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="annualRate">Kadar Setahun (%)</label>
+                            <input type="number" id="annualRate" value="5.0" min="0.1" max="15" step="0.05" required>
+                            <small id="rateHint">Masukkan kadar efektif (EIR) yang bank bagi.</small>
                         </div>
 
                         <div class="form-group">
@@ -153,6 +162,10 @@
                             <strong id="resTotalLoan">RM 0.00</strong>
                         </div>
                         <div class="result-row">
+                            <span>Kadar efektif setahun (EIR)</span>
+                            <strong id="resEir">0.00%</strong>
+                        </div>
+                        <div class="result-row">
                             <span>Jumlah Faedah Keseluruhan</span>
                             <strong id="resTotalInterest">RM 0.00</strong>
                         </div>
@@ -164,12 +177,36 @@
 
                     <div class="pcb-notice">
                         <strong>Nota Penting</strong>
-                        <p>Pengiraan ini menggunakan formula faedah tetap (flat rate) kenderaan standard di Malaysia. Anggaran belum mengambil kira kos insurans kenderaan (takaful) dan cukai jalan (roadtax) tahunan.</p>
+                        <p>Kiraan ini guna baki berkurangan, melainkan korang pilih kadar flat. Anggaran belum mengambil kira kos insurans kenderaan (takaful) dan cukai jalan (roadtax) tahunan.</p>
                     </div>
 
                 </div>
 
             </div>
+<section class="calc-guide">
+<h2>Apa yang berubah pada 2026?</h2>
+<p>Dulu pinjaman kereta dikira dengan <strong>kadar flat</strong>: faedah dikira atas jumlah pinjaman asal, setiap tahun, walaupun hutang dah berkurang. Mulai <strong>1 Jun 2026</strong>, undang-undang sewa beli yang baharu menggantikan cara ini dengan <strong>baki berkurangan</strong>. Faedah dikira atas baki hutang yang tinggal sahaja.</p>
+<p>Ada tempoh peralihan untuk bank kemas kini sistem, jadi korang mungkin masih jumpa sebut harga lama. Sebab itu kalkulator ini ada dua pilihan kaedah.</p>
+<div class="note"><p><strong>Jangan bandingkan 3% flat dengan 5% baki berkurangan terus.</strong> 3% flat selama 7 tahun sebenarnya bersamaan lebih kurang 5.57% setahun atas baki berkurangan. Tanya bank: "Berapa EIR?"</p></div>
+<h2>Contoh: kereta RM80,000</h2>
+<p>Bayaran muka RM8,000, pinjaman RM72,000, kadar 5% setahun atas baki berkurangan.</p>
+<div class="tbl"><table><thead><tr><th>Tempoh</th><th>Sebulan</th><th>Jumlah faedah</th></tr></thead><tbody>
+<tr><td>5 tahun</td><td>RM1,359</td><td>RM9,524</td></tr><tr><td>7 tahun</td><td>RM1,018</td><td>RM13,482</td></tr><tr><td>9 tahun</td><td>RM829</td><td>RM17,558</td></tr></tbody></table></div>
+<p>Ansuran 9 tahun nampak lebih ringan sebanyak RM529 sebulan berbanding 5 tahun, tapi korang bayar faedah <strong>RM8,034 lebih</strong>. Kalau bayaran muka dinaikkan ke RM16,000 untuk pinjaman 7 tahun, ansuran turun ke RM905 dan faedah turun ke RM11,984.</p>
+<h2>Ansuran bukan satu-satunya kos</h2>
+<p>Kalkulator ini kira pinjaman sahaja. Sebelum tandatangan, tambah juga:</p>
+<ul><li>Insurans atau takaful dan cukai jalan, setiap tahun</li><li>Minyak, tol dan parkir. Guna <a href="fuel.html">kalkulator minyak</a> untuk bandingkan dua kereta</li><li>Servis, tayar dan bateri</li></ul>
+<p>Lepas itu, semak <a href="dsr.html">DSR</a> untuk tengok sama ada komitmen hutang korang masih selesa selepas tambah ansuran ini.</p>
+<h2>Soalan lazim</h2>
+<details><summary>Kadar berapa yang patut saya masukkan?</summary><p>Guna kadar efektif (EIR) yang bank bagi. Pada Disember 2026, kadar terendah yang diiklankan untuk kereta baru bermula sekitar 4.1% setahun, dan ada bank yang menunjukkan 5.1% hingga 6.75%. Kereta terpakai biasanya lebih tinggi. Kadar sebenar bergantung pada bank, kereta dan rekod kredit korang.</p></details>
+<details><summary>Pinjaman kereta saya sebelum Jun 2026. Ada apa-apa berubah?</summary><p>Kontrak lama masih ikut cara kira asal. Tapi bank menawarkan diskaun ihsan kepada pelanggan yang layak dan mahu selesaikan pinjaman kadar tetap lama lebih awal. Tanya bank korang berapa jumlahnya sebelum buat keputusan.</p></details>
+<details><summary>Kalau bayar habis awal, jimat tak?</summary><p>Dengan baki berkurangan, ya. Faedah dikira atas baki, jadi bila baki dah habis dibayar, tiada lagi faedah selepas itu.</p></details>
+<details><summary>Kenapa jawapan bank berbeza sikit?</summary><p>Bank mungkin masukkan yuran, insurans dalam pinjaman, atau bundarkan ansuran. Angka di sini anggaran untuk membandingkan pilihan, bukan tawaran.</p></details>
+<h2>Sumber</h2>
+<ul class="src"><li><a href="https://www.thestar.com.my/business/business-news/2026/03/17/bnm-hire-purchase-amendment-act-2026-allows-fixed-variable-rates-adopts-fairer-reducing-balance-method" target="_blank" rel="noopener">The Star / Bernama: BNM, Akta Sewa Beli (Pindaan) 2026 dan kaedah baki berkurangan</a></li><li><a href="https://www.malaymail.com/news/malaysia/2026/03/15/goodbye-rule-of-78-and-flat-interest-rates-reformed-hire-purchase-act-to-kick-in-on-june-1/212736" target="_blank" rel="noopener">Malay Mail: Akta baharu berkuat kuasa 1 Jun 2026</a></li><li><a href="https://www.abm.org.my/press-releases/banks-in-malaysia-introduce-changes-to-hire-purchase-financing-with-early-settlement-discounts/" target="_blank" rel="noopener">Persatuan Bank-Bank Dalam Malaysia: Diskaun penyelesaian awal</a></li><li><a href="https://rates.my/car-loan" target="_blank" rel="noopener">Rates.my: Kadar pinjaman kereta, Disember 2026</a></li></ul>
+<p class="src">Contoh dikira oleh Bajet MY. <a href="cara-kami-semak.html">Cara kami semak angka</a>.</p>
+</section>
+
 
         </div>
     </section>
@@ -181,9 +218,9 @@
         <p>Faham Duit. Urus Duit. Rancang Hidup.</p>
         <p>© 2026 Bajet MY</p>
     </div>
-<p class="footer-policies"><a href="tentang-kami.html#hubungi-kami">Hubungi Kami</a><a href="disclaimer.html">Penafian</a><a href="privacy.html">Privasi</a><a href="affiliate-disclosure.html">Pendedahan Affiliate</a></p>
+<p class="footer-policies"><a href="tentang-kami.html#hubungi-kami">Hubungi Kami</a><a href="cara-kami-semak.html">Cara Kami Semak</a><a href="disclaimer.html">Penafian</a><a href="privacy.html">Privasi</a><a href="affiliate-disclosure.html">Pendedahan Affiliate</a></p>
 </footer>
 
-<script src="car.js"></script>
+<script src="car.js?v=20261222"></script>
 </body>
 </html>
