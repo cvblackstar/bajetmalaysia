@@ -15,25 +15,43 @@ status: "published"
 
 Faizal bukan jenis yang senang kena tipu. Dia siap semak dulu.
 
-Mesej tu masuk ikut Telegram. "Labur RM300, dapat RM900 dalam 3 jam." Nama syarikat ada. Logo ada. Nombor pendaftaran pun ada.
+Iklan tu dia nampak dalam group Telegram. "Labur RM300, dapat RM900 dalam 3 jam." Logo ada. Nombor pendaftaran pun ada.
 
-Faizal pengawal keselamatan, gaji bersih RM1,950. Lepas sewa, makan, susu anak dan motor, bulan tu dia ada baki RM310. Jadi dia berhati-hati. Dia buka Senarai Amaran Pelabur di laman Suruhanjaya Sekuriti, taip nama syarikat tu.
+Dia pengawal keselamatan, gaji bersih RM1,950. Sewa RM600. Makan RM550. Susu dan lampin anak RM200. Motor dan minyak RM230. Bil telefon RM60. Tinggal RM310.
 
-Tak ada.
+Hujung minggu ni anak dia genap setahun. Dengan RM310, dapat buat kecil-kecil je. Dengan RM900, boleh jemput semua orang.
 
-"Okay, bersih," kata dia. Dia hantar RM300.
+Jadi dia semak betul-betul. Dia buka Senarai Amaran Pelabur di laman Suruhanjaya Sekuriti, taip nama syarikat tu. Tak ada.
 
-Tiga jam kemudian, admin hantar screenshot. Untung dia RM2,700. "Tahniah bro! Untuk keluarkan, bayar cukai RM450 dulu."
+"Okay, bersih."
 
-Faizal pinjam RM450 daripada kawan satu syif, Muthu.
+Dia mesej admin di WhatsApp. "Transfer ke akaun Razif ya. Dia akauntan kami." Faizal hantar RM300. Baki dia tinggal RM10.
 
-Lepas tu ada caj lagi. RM600.
+Tiga jam lepas tu, admin hantar screenshot. Untung RM2,700! Tapi kalau nak keluarkan, kena bayar "cukai" RM450 dulu.
 
-Muthu yang mula rasa pelik. "Bagi saya tengok nombor akaun tu." Dia semak di Semak Mule. Akaun tu dah ada laporan polis. Atas nama orang perseorangan, bukan nama syarikat.
+Faizal mana ada RM450. Dia mesej Muthu, kawan satu syif. "Boleh pinjam RM450? Esok saya bayar balik."
 
-"Tapi syarikat tu betul wujud. Saya dah semak," kata Faizal.
+"Boleh. Anak sakit ke?"
 
-"Syarikat tu memang wujud," kata Muthu. "Cuma bukan dia yang mesej awak."
+"Tak. Berita baik. Nanti saya cerita."
+
+Muthu terus transfer. Faizal terus bayar.
+
+Dua jam dia tunggu. Untung tak masuk. Yang masuk, mesej admin lagi. Ada caj baru pula, RM600.
+
+Faizal mesej Muthu sekali lagi. Kali ni Muthu tak terus transfer.
+
+"Untuk apa sebenarnya?"
+
+"Nak keluarkan untung pelaburan. Kena bayar caj dulu."
+
+"Bagi saya nombor akaun tu."
+
+Muthu semak di Semak Mule. Lima minit kemudian dia balas. Akaun tu dah ada laporan polis.
+
+"Tapi syarikat tu betul wujud. Saya dah semak."
+
+"Memang wujud," balas Muthu. "Cuma bukan dia yang mesej awak."
 
 > **Nota:** Kisah ini rekaan, berdasarkan taktik scam pelaburan yang sebenar.
 
@@ -69,8 +87,8 @@ Cari nombor telefon di laman rasmi mereka, bukan nombor dalam mesej. Tanya, "Bet
 |---|---|
 | "RM300 jadi RM900 dalam 3 jam" | Itu 200% dalam tiga jam. Pelaburan sah tak menjanjikan pulangan tetap setinggi ini |
 | "Bayar cukai dulu untuk keluarkan untung" | Duit "untung" tu cuma nombor pada skrin. Bayaran pertama selalu diikuti bayaran kedua |
-| Akaun atas nama peribadi | Syarikat berlesen tak kutip pelaburan ke akaun orang perseorangan |
-| Semuanya dalam Telegram | Tiada pejabat, tiada kontrak, tiada orang yang boleh dicari |
+| "Transfer ke akaun Razif, dia akauntan kami" | Syarikat berlesen tak kutip pelaburan ke akaun orang perseorangan |
+| Semuanya dalam Telegram dan WhatsApp | Tiada pejabat, tiada kontrak, tiada orang yang boleh dicari |
 
 ## Berapa ramai yang kena?
 
@@ -87,13 +105,21 @@ Bertindak dalam 24 jam pertama. Lagi cepat lapor, lagi besar peluang duit sempat
 
 Bank, polis dan NSRC tak akan minta kata laluan, PIN atau TAC korang.
 
-## Muthu belum dapat balik RM450 dia
+## Kenapa Muthu tak marah?
 
-Tapi dia yang temankan Faizal pergi balai malam tu. Dalam perjalanan, Faizal tanya kenapa Muthu tak marah.
+Malam tu Muthu bawa Faizal pergi balai. Faizal diam je sepanjang jalan. RM300 dia hilang. RM450 Muthu pun hilang.
 
-"Tahun lepas saya kena RM800," kata Muthu. "Tak ada siapa bagitahu saya pasal Semak Mule."
+"Kenapa awak tak marah saya?"
 
-Kalau korang tahu, bagitahu seorang lagi. Untuk taktik scam yang lain, baca [kisah Kak Lina dan scam cinta](https://bajetmy.my/artikel/scam-cinta-romance-scam-online.html) dan [macam mana skim piramid berfungsi](https://bajetmy.my/artikel/skim-piramid-rekrut-bukan-jualan.html).
+Muthu pandang depan. "Tahun lepas saya kena RM800. Saya malu, jadi saya tak cerita kat siapa-siapa."
+
+Lampu hijau. Dia jalan.
+
+"Kalau saya cerita masa tu, mungkin awak tak kena."
+
+Hujung minggu tu, kek kecil je. Muthu yang bawa. Sebelum tiup lilin, Faizal hantar satu mesej dalam group keluarga. Ayat pertama dia: "Saya dah kena scam. Saya malu, tapi tolong baca."
+
+Kalau korang dah tahu cara semak, bagitahu seorang lagi. Untuk taktik scam yang lain, baca [kisah Kak Lina dan scam cinta](https://bajetmy.my/artikel/scam-cinta-romance-scam-online.html) dan [macam mana skim piramid berfungsi](https://bajetmy.my/artikel/skim-piramid-rekrut-bukan-jualan.html).
 
 ## Ringkasan
 
