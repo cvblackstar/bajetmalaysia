@@ -4,7 +4,7 @@ slug: "bagaimana-bank-negara-menentukan-opr"
 category: "Ekonomi & OPR"
 tags: [OPR, Bank Negara Malaysia, Inflasi, Ekonomi]
 published: "2026-09-23"
-updated: "2026-09-23"
+updated: "2026-12-22"
 author: "Bajet MY"
 description: "Panduan ringkas tentang bagaimana Bank Negara Malaysia melalui Monetary Policy Committee (MPC) menentukan Overnight Policy Rate (OPR)."
 calculator: ""
@@ -50,7 +50,7 @@ Sebagai contoh, jika inflasi meningkat tetapi pertumbuhan ekonomi lemah, keputus
 
 ## OPR Malaysia sekarang
 
-Setakat **3 September 2026**, BNM merekodkan OPR pada **2.75%**. Jadual BNM menunjukkan keputusan MPC seterusnya pada **5 November 2026**.
+Pada mesyuarat terakhir 2026, **5 November 2026**, BNM mengekalkan OPR pada **2.75%**. Keputusan MPC seterusnya dijadualkan pada **21 Januari 2027**.
 
 Untuk keputusan terkini, rujuk halaman rasmi [OPR Decisions BNM](https://www.bnm.gov.my/monetary-stability/opr-decisions) kerana keputusan dan justifikasi boleh berubah mengikut keadaan ekonomi.
 

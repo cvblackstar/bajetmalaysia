@@ -1,0 +1,187 @@
+#!/usr/bin/env node
+// Renders the article infographics (assets/<name>-infographic.png) in the Bajet MY sticker style.
+// Usage: node scripts/build-infographics.js [name ...]   (no name = all)
+// Needs playwright-core and Chromium; set CHROME_PATH if Chromium is not found automatically.
+const fs = require('fs');
+const path = require('path');
+
+const ASSETS = path.join(__dirname, '..', 'assets');
+const font = (n) => 'data:font/woff2;base64,' + fs.readFileSync(path.join(ASSETS, 'fonts', `${n}.woff2`)).toString('base64');
+
+const css = () => `@font-face{font-family:B;font-weight:500 800;src:url(${font('bricolage-grotesque')})}@font-face{font-family:P;font-weight:400 800;src:url(${font('plus-jakarta-sans')})}
+*{box-sizing:border-box;margin:0}body{width:1000px;padding:56px;background:#fff6e5 radial-gradient(#1a1a1a1a 1.4px,transparent 1.4px) 0 0/24px 24px;font:500 23px/1.4 P;color:#1a1a1a}
+.tag{display:inline-block;background:#ff8fb1;border:3px solid;border-radius:99px;padding:6px 20px;font:800 20px P;transform:rotate(-2deg)}h1{font:800 60px/1.06 B;letter-spacing:-.02em;margin:22px 0 14px}h1 mark{background:#ffd23f;color:inherit;border:3px solid;border-radius:16px;padding:0 14px;display:inline-block;transform:rotate(-1deg)}
+.sub{font-size:25px;margin-bottom:30px}.box{background:#fff;border:3px solid;border-radius:24px;box-shadow:7px 7px 0 #1a1a1a;padding:26px 28px;margin-bottom:28px}.box h2{font:800 27px B;margin-bottom:12px}
+.row{display:flex;justify-content:space-between;gap:24px;padding:12px 0;border-top:2px dashed #1a1a1a40;font-size:25px}.box h2+.row,.row:first-child{border:0}.row b{font-weight:800;white-space:nowrap}.row.sum{border-top:3px solid;font-weight:800;font-size:29px;margin-top:4px}
+.g{display:grid;grid-template-columns:repeat(var(--n,3),1fr);gap:22px;margin-bottom:28px}.g>div{border:3px solid;border-radius:22px;box-shadow:6px 6px 0 #1a1a1a;padding:22px}.g small{display:block;font:700 20px P}.g strong{display:block;font:800 44px/1.1 B;margin:6px 0;letter-spacing:-.01em}.g.w strong{font-size:32px}.g p{font-size:21px}
+.n{display:flex;gap:20px;align-items:center;padding:12px 0;border-top:2px dashed #1a1a1a40}.box h2+.n,.n:first-child{border:0}.n i{flex:none;width:46px;height:46px;border:3px solid;border-radius:14px;font:800 24px/40px B;text-align:center}.n b{display:block;font:700 25px/1.3 P}.n span{font-size:21px}
+.t{display:grid;grid-template-columns:200px 1fr;gap:20px;align-items:center;margin-bottom:18px}.t>b{font:800 25px/1.15 B;border:3px solid;border-radius:18px;padding:16px;text-align:center;box-shadow:4px 4px 0 #1a1a1a}.t>div{background:#fff;border:3px solid;border-radius:18px;padding:16px 22px;box-shadow:4px 4px 0 #1a1a1a}
+.bar{display:flex;border:3px solid;border-radius:20px;overflow:hidden;box-shadow:6px 6px 0 #1a1a1a;margin-bottom:28px}.bar div{padding:18px 8px;text-align:center;border-left:3px solid;font-size:20px;font-weight:600}.bar div:first-child{border:0}.bar strong{display:block;font:800 34px/1.15 B}
+.h{padding:10px 0}.h p{display:flex;justify-content:space-between;font-size:24px;margin-bottom:6px}.h div{height:26px;border:3px solid;border-radius:99px;overflow:hidden;background:#f3f0ea}.h i{display:block;height:100%;border-right:3px solid}
+table{width:100%;border-collapse:collapse;font-size:24px}th{font:700 20px P;text-align:right;padding:6px 0 10px}td{padding:12px 0;border-top:2px dashed #1a1a1a40;text-align:right;font-weight:800}th:first-child,td:first-child{text-align:left;font-weight:500}
+.note{background:#1a1a1a;color:#fff;border-radius:20px;padding:22px 26px;font-weight:700;font-size:24px;margin-bottom:26px}.ft{display:flex;justify-content:space-between;align-items:end;gap:30px;font-size:18px}.ft b{font:800 30px B;white-space:nowrap}.ft span{text-align:right}
+.y{background:#ffd23f}.gr{background:#5fd39b}.bl{background:#7ab8ff}.pk{background:#ff8fb1}.or{background:#ff9f4a}`;
+
+const C = ['bl', 'gr', 'y', 'pk', 'or'];
+const head = (tag, title, sub) => `<span class="tag">${tag}</span><h1>${title}</h1><p class="sub">${sub}</p>`;
+const box = (title, body) => `<div class="box"><h2>${title}</h2>${body}</div>`;
+const rows = (list, sum) => list.map(([a, b]) => `<div class="row"><span>${a}</span><b>${b}</b></div>`).join('') + (sum ? `<div class="row sum"><span>${sum[0]}</span><b>${sum[1]}</b></div>` : '');
+const cards = (list, wide) => `<div class="g${wide ? ' w' : ''}" style="--n:${list.length === 4 ? 2 : Math.min(list.length, 3)}">${list.map(([s, b, p, c], i) => `<div class="${c || C[i % 5]}"><small>${s}</small><strong>${b}</strong><p>${p || ''}</p></div>`).join('')}</div>`;
+const nums = (list, from = 1) => list.map((x, i) => { const [a, b] = [].concat(x); return `<div class="n"><i class="${C[i % 5]}">${i + from}</i><div><b>${a}</b>${b ? `<span>${b}</span>` : ''}</div></div>`; }).join('');
+const steps = (list) => list.map(([a, b], i) => `<div class="t"><b class="${C[(i + 2) % 5]}">${a}</b><div>${b}</div></div>`).join('');
+const bar = (list) => `<div class="bar">${list.map(([w, a, b, c]) => `<div class="${c}" style="flex:${w}"><strong>${a}</strong>${b}</div>`).join('')}</div>`;
+const hbars = (list, max) => list.map(([a, b, v], i) => `<div class="h"><p><span>${a}</span><b>${b}</b></p><div><i class="${C[i % 5]}" style="width:${(v / max) * 100}%"></i></div></div>`).join('');
+const table = (th, trs) => `<table><tr>${th.map((x) => `<th>${x}</th>`).join('')}</tr>${trs.map((r) => `<tr>${r.map((x) => `<td>${x}</td>`).join('')}</tr>`).join('')}</table>`;
+const note = (s) => `<div class="note">${s}</div>`;
+const foot = (s) => `<div class="ft"><b>Bajet MY</b><span>Sumber: ${s}</span></div>`;
+
+const PAGES = {
+  'pelepasan-cukai-2026': head('SEBELUM 31 DISEMBER 2026', 'Pelepasan RM2,500 <mark>bukan</mark> dapat balik RM2,500', 'Jimat sebenar bergantung pada kadar cukai korang.')
+    + cards([['Kadar 6%', 'RM150', 'jimat'], ['Kadar 11%', 'RM275', 'jimat'], ['Kadar 19%', 'RM475', 'jimat']])
+    + box('Duit masih milik korang', rows([['SSPN (simpanan bersih 2026)', 'RM8,000'], ['PRS dan anuiti tertangguh', 'RM3,000']]))
+    + box('Semak resit yang dah ada', rows([['Gaya hidup: buku, telefon, internet', 'RM2,500'], ['Sukan dan gim', 'RM1,000'], ['Taska dan tadika berdaftar', 'RM3,000'], ['Perubatan ibu bapa', 'RM8,000'], ['Pelancongan dalam negara', 'RM1,000']]))
+    + note('Jangan beli semata-mata untuk jimat cukai. Isi dengan simpanan dahulu.') + foot('LHDN, Borang TP3 (1/2026)'),
+  'bap-2027': head('BUKA SEKOLAH 2027', 'BAP naik <mark>RM200</mark>, tapi masuk lepas sekolah buka', 'Bantuan Awal Persekolahan. Beli ikut giliran supaya Januari tak sesak.')
+    + cards([['Sekolah buka', '4 Jan', 'semua negeri', 'pk'], ['Agihan Kumpulan A', '10 Jan', 'Kedah, Kelantan, Terengganu', 'y'], ['Agihan Kumpulan B', '11 Jan', 'negeri lain', 'gr']])
+    + box('Beli yang mana dulu?', steps([['Sebelum 4 Januari', 'Baju yang muat, kasut, beg dan alat tulis asas'], ['Tunggu BAP', 'Baju helai kedua, baju sukan, beg baru'], ['Selepas Januari', 'Buku tambahan, tuisyen, barang ikut trend']]))
+    + note('Semua murid warganegara layak tanpa mengira pendapatan. Diserah tunai di sekolah sehingga 28 Februari.') + foot('Kenyataan KPM, 16 Disember 2026'),
+  '2027-garis-masa': head('SIMPAN UNTUK RUJUKAN', '2027: bila duit korang <mark>berubah?</mark>', 'Tak semuanya bermula 1 Januari.')
+    + steps([['Januari', '<b>KWSP:</b> Simpanan Asas RM300,000 pada umur 60. <b>BAP:</b> RM200 seorang murid. <b>Rumah pertama:</b> pengecualian duti setem sehingga RM500,000'], ['Sebelum Aidilfitri', '<b>SARA MADANI RM100</b> untuk bukan penerima STR'], ['Mac hingga Mei', '<b>e-Filing</b> untuk pendapatan 2026, pelepasan individu masih RM9,000'], ['Jun', '<b>Gaji minimum RM2,000.</b> Syarikat dengan jualan bawah RM50 juta setahun dikecualikan'], ['Sebelum Merdeka', '<b>SARA MADANI RM100</b> kali kedua'], ['Tuntut pada 2028', '<b>Pelepasan cukai RM12,000</b> untuk pendapatan 2027. PCB bulanan mungkin turun lebih awal']])
+    + note('Tarikh bayaran STR Fasa 1 belum disahkan setakat 22 Disember 2026.') + foot('KWSP, KPM, RTM, Berita Harian'),
+  ria: head('RANGKA KWSP', 'RIA: tiga sasaran <mark>simpanan persaraan</mark>', 'Diukur pada umur 60, ikut gaya hidup yang korang mahu.')
+    + cards([['Asas (2026)', 'RM270,000', 'Keperluan minimum'], ['Mencukupi', 'RM650,000', 'Selesa dan munasabah'], ['Dipertingkatkan', 'RM1.3 juta', 'Lebih terjamin']])
+    + box('Sasaran Asas naik setiap tahun', rows([['2026', 'RM270,000'], ['2027', 'RM300,000'], ['2028', 'RM330,000'], ['2029', 'RM360,000'], ['2030', 'RM390,000']])) + foot('KWSP, Rangka Kerja RIA'),
+  'bnpl-belia': head('HUTANG BELIA', 'Belia berhutang BNPL <mark>RM2.4 bilion</mark>', 'Pengguna 30 tahun ke bawah, setakat 30 Jun 2026.')
+    + cards([['Transaksi separuh pertama 2026', '65.9 juta', 'bernilai RM5.4 bilion'], ['Purata satu transaksi', 'RM82', 'RM5.4 bilion ÷ 65.9 juta', 'y'], ['Tunggakan', 'RM96.8 juta', '4.0% daripada baki', 'pk']], 1)
+    + box('Kenapa senang terlepas pandang?', nums([['Setiap satu nampak kecil', 'Beberapa app BNPL serentak, jumlahnya tak nampak'], ['Belia buat hampir 38% transaksi BNPL', 'Dalam seluruh Malaysia'], ['Majoriti masih bayar ikut jadual', 'MOF kata tunggakan terkawal']]))
+    + box('Buat ini dulu', nums(['Senaraikan semua BNPL korang', 'Campur jumlah bayaran bulanan', 'Bayar ikut jadual, elak caj lewat'])) + note('Bayaran BNPL dah lebih 10% gaji bersih? Berhenti tambah dulu.') + foot('MOF, jawapan Dewan Rakyat (Okt 2026)'),
+  'bajet-2027': head('BELANJAWAN 2027', 'Bajet 2027: apa yang <mark>korang dapat?</mark>', 'RM459.8 bilion, dibentang 9 Oktober 2026.')
+    + cards([['Gaji minimum mulai Jun', 'RM2,000', 'naik RM300 sebulan', 'gr'], ['Pelepasan cukai individu', 'RM12,000', 'daripada RM9,000', 'y'], ['STR dan SARA', 'RM16 bilion', 'SARA sehingga RM150 sebulan', 'bl']], 1)
+    + box('Bantuan tunai', rows([['Dewasa bukan penerima STR', 'RM100, dua kali'], ['Penjawat awam yang layak', 'RM1,500'], ['Pesara dan veteran', 'RM750']]))
+    + box('Lain-lain', nums([['Rumah pertama', 'Duti setem dikecualikan penuh sehingga RM500,000'], ['PTPTN', 'Gaji sehingga RM2,500 boleh tangguh bayaran'], ['Elektrik', 'Had subsidi naik kepada 800kWh sebulan']])) + note('PMKS dengan jualan bawah RM50 juta setahun dikecualikan daripada gaji minimum baharu.') + foot('The Edge, SAYS, Bernama (9 Okt 2026)'),
+  'bajet-kkm': head('KKM DAN BAJET', 'Rumah ada, duit ada. <mark>Doktor mana?</mark>', 'Angka KKM sebelum Bajet 2027 dibentang.')
+    + cards([['Jumlah kuarters', '21,167', 'unit', 'bl'], ['Kosong tapi elok', '1,606', '7.6% daripada semua unit', 'gr'], ['Rosak', '2,725', '12.9% daripada semua unit', 'pk']])
+    + box('Berapa kos membaiki?', rows([['Dibaiki pada 2026', '760 unit'], ['Peruntukan', 'RM34 juta'], ['Lebih kurang seunit', 'RM44,700'], ['Baki, 2027 hingga 2030', '1,965 unit']]))
+    + box('Jawatan pula?', nums([['RM500 juta gaji jawatan kosong disekat'], ['18,641 jawatan baharu JPA tak terjejas']])) + note('Soalan yang tinggal: 1,606 unit kosong tu sebenarnya di mana?') + foot('KKM, Dewan Rakyat, CodeBlue (2026)'),
+  'myeg-jpj': head('ROADTAX DAN LESEN', 'Kenapa JPJ gantung <mark>MyEG?</mark>', 'Hasil kutipan kerajaan tak diserahkan, 19 Mei hingga 30 September 2026.')
+    + cards([['Belum diserahkan', 'RM314 juta', 'kutipan bagi pihak JPJ', 'pk'], ['Tempoh', '135 hari', 'lebih kurang RM2.3 juta sehari', 'y']])
+    + box('Apa yang berlaku', nums([['35 notis peringatan dan 4 sesi libat urus'], ['Cek RM231 juta bertarikh 30 September', 'Tak diproses bank atas arahan syarikat'], ['5 Oktober: perkhidmatan digantung']]))
+    + box('Nak renew roadtax?', nums(['App MyJPJ', 'Portal JPJ', 'Kaunter dan kiosk JPJ'])) + note('Hati-hati dengan link "renew roadtax" palsu di WhatsApp dan Facebook.') + foot('RTM, mStar, FMT (5 Okt 2026)'),
+  'doktor-pindah': head('KOS PINDAH KERJA', 'Baru kerja, dah perlu <mark>RM3,000</mark>', 'Isu duit di sebalik penempatan doktor ke Sabah dan Sarawak.')
+    + cards([['Lantikan tetap UD10', '4,255', 'berkuat kuasa 28 September 2026', 'gr'], ['Tinggalkan KKM', '3,494', 'antara 2019 dan 2023, termasuk 1,109 pakar', 'pk']])
+    + box('Contoh kos pindah', rows([['Gaji pokok permulaan UD10', 'RM3,840'], ['Gaji bersih (bujang, 25 tahun)', '≈ RM3,379'], ['Deposit sewa RM1,000 (2+1 bulan)', 'RM3,000']], ['Deposit daripada gaji bersih', '≈ 89%']))
+    + box('Dilaporkan doktor sendiri', rows([['Hospital Sri Aman, Sarawak', '6 / 20 lapor diri'], ['PKK Kudat, Sabah', '4 / 17 lapor diri']])) + note('Laporan doktor bukan angka rasmi KKM. Sewa ialah contoh, belum termasuk tiket dan barang.') + foot('KKM, CodeBlue, FMT, Kosmo, MMA, SPA'),
+  'gaji-graduan': head('GAJI GRADUAN', 'Graduan, gaji patut <mark>berapa?</mark>', 'Ini yang data DOSM tunjukkan.')
+    + cards([['Gaji median graduan 2024', 'RM4,521', 'semua graduan, termasuk berpengalaman', 'gr'], ['Graduan 24 tahun ke bawah', '66.0%', 'kerja di bawah kelayakan', 'pk']])
+    + box('Gaji median ikut jenis kerja', hbars([['Kerja mahir', 'RM5,723', 5723], ['Separuh mahir', 'RM2,550', 2550], ['Berkemahiran rendah', 'RM1,990', 1990], ['Gaji minimum semasa', 'RM1,700', 1700]], 5723))
+    + box('Yang betul-betul masuk akaun', table(['Bujang, 23 tahun', 'RM1,700', 'RM2,550'], [['KWSP 11%', 'RM187.00', 'RM280.50'], ['PERKESO + SIP', 'RM11.90', 'RM17.85'], ['Gaji bersih', 'RM1,501', 'RM2,252']])) + note('Umur 45 ke atas, kerja bawah kelayakan turun kepada 18.6%. Pengalaman memang membantu.') + foot('DOSM, Statistik Siswazah 2024'),
+  'minyak-subsidi': head('HARGA MINYAK', 'Korang bayar RM1.99. <mark>Siapa bayar baki?</mark>', 'Harga 1 hingga 7 Oktober 2026.')
+    + cards([['RON95 tanpa subsidi', 'RM4.52', 'seliter', 'pk'], ['Korang bayar', 'RM1.99', 'dengan BUDI95', 'gr'], ['Subsidi', 'RM2.53', 'setiap liter', 'y']])
+    + box('Nilai subsidi sebulan', rows([['Guna 160 liter sebulan', '≈ RM405'], ['Guna kuota penuh 300 liter', '≈ RM759']]))
+    + box('Kuota BUDI95 pernah berubah', rows([['30 September 2025', '300 liter'], ['1 April 2026', '200 liter'], ['1 September 2026', '300 liter']])) + note('Brent US$102.31 pada 2 Oktober. Bila minyak mahal lama, kuota boleh berubah.') + foot('Kementerian Kewangan, Paul Tan, The Vibes'),
+  'pak-man-telo': head('KISAH SKIM PONZI', 'Pak Man Telo: <mark>10% sebulan</mark>, ramai percaya', 'Osman Hamzah dari Taiping. Skim sekitar 1970-an hingga awal 1990-an.')
+    + cards([['Pelabur terlibat', '50,000', 'lebih kurang', 'bl'], ['Kerugian dianggar', 'RM90 juta', 'lebih', 'pk'], ['Tunai dirampas', 'RM1.7 juta', 'oleh BNM', 'y']], 1)
+    + box('Kira sikit', rows([['Pulangan 10% sebulan', '120% setahun'], ['Labur RM10,000', 'untung RM12,000 setahun']]))
+    + box('Tanda yang masih sama hari ini', nums(['Pulangan tinggi dan tetap', 'Kononnya tiada risiko', 'Pelabur awal dibayar lancar', 'Digalakkan bawa orang lain'])) + foot('laporan media, angka berbeza antara sumber'),
+  'gig-vs-gaji': head('GIG ATAU MAKAN GAJI', 'Dua-dua RM4,000, tapi <mark>tak sama nilai</mark>', 'Apa yang pekerja bergaji dapat automatik, pekerja gig kena urus sendiri.')
+    + box('Beza setahun', table(['', 'Bergaji', 'Gig'], [['KWSP majikan', 'RM5,760', 'RM0*'], ['Cuti sakit dan tahunan', '22 hari', 'Tiada'], ['Nilai 22 hari cuti', '~RM3,385', 'RM0'], ['PERKESO', 'Majikan bantu bayar', '1.25% setiap tugasan']]))
+    + cards([['Faedah majikan', 'RM760', 'lebih kurang, setiap bulan', 'gr'], ['Gig perlu dapat', 'RM4,760', 'sebulan untuk setaraf', 'y']]) + note('Itu pun sebelum tolak minyak dan servis kenderaan.') + foot('anggaran kadar minimum. *i-Saraan Plus: padanan sehingga RM600 setahun'),
+  'bajet27-fokus': head('SEBELUM BAJET 2027', '10 fokus kerajaan, <mark>untuk poket kita</mark>', 'Hala tuju daripada Kenyataan Pra-Bajet, sebelum angka sebenar diumumkan.')
+    + box('Kos sara hidup', nums(['Lindungi rakyat daripada tekanan kos', 'Perlindungan sosial, termasuk pekerja gig', 'Kecilkan jurang wilayah']))
+    + box('Pendapatan dan kerja', nums(['Kebajikan pekerja dan gaji munasabah', 'Usahawan tempatan, "Made by Malaysia"', 'Pelaburan dan kerja bernilai tinggi'], 4))
+    + box('Perkhidmatan awam', nums(['Pendidikan, kesihatan dan perkhidmatan asas', 'Belanja yang beri nilai terbaik', 'Tadbir urus dan penyampaian perkhidmatan', 'Keselamatan tenaga, makanan, iklim dan siber'], 7)) + foot('Kenyataan Pra-Bajet 2027, MOF (18 Ogos 2026)'),
+  'snowball-avalanche': head('BAYAR HUTANG', 'Snowball atau avalanche, <mark>mana lagi laju?</mark>', 'Bayar minimum semua hutang. Bezanya, duit lebih pergi ke mana.')
+    + cards([['Snowball', 'Baki paling kecil dulu', 'Menang awal, senang kekal semangat', 'bl'], ['Avalanche', 'Faedah paling tinggi dulu', 'Jimat faedah paling banyak', 'y']], 1)
+    + box('Contoh: hutang RM19,000, tambah RM300 sebulan', table(['', 'Snowball', 'Avalanche'], [['Semua hutang habis', '26 bulan', '26 bulan'], ['Jumlah faedah', 'RM2,301', 'RM2,165'], ['Hutang pertama habis', 'Bulan ke-6', 'Bulan ke-13']]))
+    + box('Kalau bayar minimum sahaja', rows([['Masa untuk habis', '44 bulan'], ['Jumlah faedah', 'RM3,855']])) + note('Bayaran tambahan lebih penting daripada kaedah. Pilih yang korang boleh teruskan.') + foot('kiraan Bajet MY (angka contoh)'),
+  'instalmen-0': head('BELI ANSURAN', 'Instalmen 0% <mark>tak semestinya percuma</mark>', 'Telefon RM3,000, bayar RM250 sebulan, tiada faedah. Betul ke?')
+    + box('Contoh andaian 12 bulan', rows([['Harga barang', 'RM3,000'], ['Yuran pemprosesan 3%', 'RM90']], ['Kadar sebenar setahun', '~5.8%']))
+    + box('Empat benda yang ramai terlepas', nums([['Yuran pemprosesan', 'Biasanya 2% hingga 8%, ikut tempoh'], ['Terlewat bayar', '0% boleh hilang, kadar kad kredit 15% hingga 18%'], ['Tetap dikira hutang', 'Makan ruang DSR dan gaji bulanan'], ['Harga terasa kecil', 'RM3,000 rasa macam "RM250 je"']])) + note('Tanya dulu: kalau kena bayar RM3,000 tunai hari ini, korang masih nak beli?') + foot('RinggitPlus, BNM, kiraan Bajet MY'),
+  'ekonomi-kukuh': head('SUDUT PANDANG', 'Ekonomi kukuh, tapi <mark>kenapa tak rasa?</mark>', 'Angka negara dan poket kita mengukur benda yang berbeza.')
+    + cards([['Pertumbuhan', '5.4%', 'suku pertama 2026', 'gr'], ['Pengangguran', '2.9%', 'terendah dalam sedekad', 'bl'], ['Inflasi', '1.6%', 'sederhana', 'y']])
+    + box('Kenapa tak rasa?', nums([['Inflasi rendah bukan harga turun', 'Harga masih naik, cuma lebih perlahan'], ['Inflasi ialah purata', 'Bakul belanja korang mungkin naik lebih laju'], ['Pertumbuhan tak diagih sama rata', 'Pelaburan dan eksport tak terus masuk gaji'], ['Ada kerja belum tentu gaji cukup', 'Kos setempat tak diambil kira'], ['Kita ingat harga, bukan peratus', 'Barang harian yang naik lebih terasa']])) + foot('MOF (suku pertama 2026), DOSM'),
+  'kos-beli-rumah': head('BELI RUMAH', 'Bukan <mark>deposit 10%</mark> je', 'Contoh rumah RM400,000 dengan pinjaman 90%.')
+    + box('Tunai yang perlu ada', rows([['Deposit 10%', 'RM40,000'], ['Duti setem pindah milik', 'RM7,000'], ['Duti setem pinjaman (0.5%)', 'RM1,800'], ['Yuran guaman SPA', 'RM5,400'], ['Yuran guaman pinjaman', 'RM4,860']], ['Jumlah', 'RM59,060']))
+    + cards([['Kos selain deposit', 'RM19,060', 'hampir 5% harga rumah', 'pk'], ['Pembeli rumah pertama', 'Jimat RM8,800', 'duti setem dikecualikan, rumah sehingga RM500,000', 'gr']], 1) + note('Belum termasuk penilaian, insurans dan bayaran lain peguam.') + foot('Akta Setem 1949, SRO 2023, i-MILIKI'),
+  'opr-kekal-275': head('OPR DAN PINJAMAN', 'OPR kekal <mark>2.75%</mark> sampai hujung 2026', 'Diputuskan pada mesyuarat terakhir tahun ini, 5 November 2026.')
+    + box('Apa maksudnya untuk korang?', nums([['Pinjaman rumah kadar terapung', 'Ansuran tak berubah disebabkan OPR'], ['Pinjaman peribadi dan sewa beli kereta', 'Kebanyakannya kadar tetap, tak terkesan terus'], ['Simpanan tetap (FD)', 'Cenderung stabil, ikut keputusan setiap bank']]))
+    + cards([['Kadar ini sejak', '9 Julai 2025', 'turun daripada 3.00%', 'bl'], ['Mesyuarat seterusnya', '21 Jan 2027', 'keputusan BNM', 'y']], 1) + note('Jangan buat keputusan besar ikut ramalan OPR. Tunggu pengumuman rasmi BNM.') + foot('Bank Negara Malaysia'),
+  'ringgit-lemah': head('RINGGIT', 'Ringgit lemah, <mark>poket kita macam mana?</mark>', 'Ringgit bergerak -1.2% sepanjang September 2026.')
+    + box('Jadi lebih mahal', nums(['Barang import dan gajet', 'Percutian luar negara', 'Yuran anak belajar di luar negara', 'Beli online dari luar negara']))
+    + box('Ada juga yang untung', nums(['Pengeksport dan pekerjanya', 'Pelancongan tempatan', 'Produk tempatan lebih kompetitif']))
+    + box('Apa boleh buat', nums(['Tukar mata wang sikit-sikit, bukan sekali gus', 'Tambah penampan dalam bajet luar negara', 'Kuatkan dana kecemasan'])) + note('Ada orang tawar skim forex? Semak dengan SC dan BNM dulu.') + foot('BNM, laporan pasaran September 2026'),
+  'b40-m40-t20': head('KUMPULAN PENDAPATAN', 'B40, M40, T20: <mark>korang yang mana?</mark>', 'Ikut pendapatan kasar sebulan satu isi rumah, bukan gaji seorang.')
+    + bar([[40, 'B40', 'bawah RM5,860', 'bl'], [40, 'M40', 'RM5,860 hingga RM12,680', 'gr'], [20, 'T20', 'atas RM12,680', 'y']])
+    + box('Had berbeza ikut negeri', table(['Negeri', 'B40 jika bawah', 'T20 jika atas'], [['Kuala Lumpur', 'RM9,630', 'RM17,030'], ['Selangor', 'RM9,570', 'RM16,040'], ['Johor', 'RM6,570', 'RM13,560'], ['Pulau Pinang', 'RM6,370', 'RM12,680'], ['Kelantan', 'RM3,520', 'RM7,000']])) + note('Tiada "T40". B40 + M40 + T20 = 100% isi rumah.') + foot('DOSM, Survei Pendapatan Isi Rumah 2024'),
+  'pendapatan-sampingan': head('CARI DUIT LEBIH', 'Side income: <mark>orang buat apa?</mark>', 'Enam yang popular di Malaysia sekarang.')
+    + box('Pilihan popular', nums([['E-hailing dan penghantaran', 'Grab, InDrive, foodpanda, Lalamove'], ['E-dagang dan dropship', 'Shopee, TikTok Shop, Lazada'], ['Kandungan dan affiliate', 'TikTok Shop Affiliate, live selling'], ['Kerja bebas', 'Reka bentuk, penulisan, laman web'], ['Tuisyen dalam talian', 'Akademik dan kemahiran'], ['Sewa aset', 'Airbnb, Socar, GoCar']]))
+    + box('Jangan lupa', nums([['Lapor pendapatan kepada LHDN'], ['Carum KWSP sendiri melalui i-Saraan'], ['Daftar PERKESO untuk pekerja sendiri']])) + foot('LHDN, KWSP i-Saraan, PERKESO'),
+  'simpanan-emas': head('SIMPAN EMAS', 'Nak simpan emas? <mark>Semak dulu</mark>', 'Empat cara di Malaysia, daripada jongkong hingga digital.')
+    + box('Pilihan yang ada', nums([['Emas fizikal', 'Kijang Emas (BNM/Maybank), Public Gold'], ['Akaun emas bank', 'Maybank Islamic Gold Account-i'], ['Program kumpul emas', 'Public Gold GAP, dari 1 gram'], ['Platform digital', 'Contoh Bursa Gold Dinar, semak lesen SC']]))
+    + box('Tanya sebelum melabur', nums(['Ada lesen SC atau BNM?', 'Emas sebenar, atau sekadar kontrak?', 'Disimpan di mana, siapa audit?'])) + note('Elak produk leveraj tinggi, 5 hingga 10 kali ganda.') + foot('BNM, Maybank, SC Malaysia'),
+  'quantum-metal': head('KAJIAN KES', 'Ada perkataan "emas" <mark>tak bermakna selamat</mark>', 'Kes Quantum Metal, dan apa yang pihak berkuasa kata.')
+    + box('Apa yang berlaku', nums([['24 Mac 2024', 'SC arah berhenti tawar saham QMEI kepada orang awam'], ['BNM keluarkan kenyataan', 'Syarikat tidak dilesenkan oleh BNM'], ['Petisyen penggulungan', 'Difailkan Kerajaan Malaysia, tunggakan cukai']]))
+    + cards([['Leveraj produk GAE', '5× hingga 10×', 'kerugian turut digandakan', 'pk'], ['Seksyen dilanggar', '212(5)', 'Akta Pasaran Modal dan Perkhidmatan 2007', 'y']], 1) + note('Sebelum labur, semak nama syarikat di laman SC dan BNM.') + foot('SC Malaysia, Bank Negara Malaysia'),
+  'scam-cinta': head('SCAM CINTA', 'Lima langkah <mark>sebelum duit hilang</mark>', 'Corak yang sama macam dalam kisah Kak Lina.')
+    + box('Macam mana ia berlaku', nums([['Cari sasaran', 'Media sosial atau app dating'], ['Perhatian melampau', 'Mesej dan pujian setiap hari'], ['Alasan tak boleh jumpa', 'Signal teruk, kerja luar negara'], ['Minta duit sikit', 'Kemudian minta lagi'], ['Suruh rahsiakan', 'Supaya tiada siapa sempat tegur']]))
+    + cards([['Kes, Januari hingga Mac 2026', '251', 'dilaporkan kepada polis', 'bl'], ['Jumlah kerugian', 'RM6.6 juta', 'lebih', 'pk']]) + note('Dah hantar duit? Hubungi bank dan NSRC di talian 997 segera.') + foot('PDRM melalui New Straits Times'),
+  'skim-piramid': head('SKIM PIRAMID', 'Untung dari jualan, <mark>atau dari rekrut?</mark>', 'Tanya satu soalan: duit untuk bayar saya datang dari mana?')
+    + cards([['Direct selling sah', 'Untung dari jualan', 'Produk dibeli pelanggan sebenar. Berlesen KPDN', 'gr'], ['Skim piramid', 'Untung dari rekrut', 'Perlu ahli baru sentiasa. Yang bawah rugi', 'pk']], 1)
+    + box('Setiap orang cari lima orang', rows([['Peringkat 1', '1 orang'], ['Peringkat 4', '125 orang'], ['Peringkat 9', 'lebih 390,000 orang'], ['Peringkat 13', 'lebih 244 juta orang']]))
+    + box('Tanda amaran', nums(['Yuran besar sebelum boleh "berniaga"', 'Latihan fokus rekrut, bukan jual', 'Didesak buat keputusan segera', 'Tiada lesen KPDN'])) + foot('Akta Jualan Langsung dan Skim Anti-Piramid 1993, KPDN'),
+  'e-wallet-bnpl': head('BAYAR DIGITAL', 'E-wallet duit korang. <mark>BNPL duit orang</mark>', 'BNPL ialah hutang, bukan diskaun.')
+    + cards([['E-wallet', 'Duit yang dah ada', 'Risiko: belanja tanpa rasa', 'gr'], ['BNPL', 'Duit yang belum ada', 'Risiko: caj lewat dan rekod kredit', 'pk']], 1)
+    + box('BNPL di Malaysia, separuh pertama 2026', rows([['Pengguna aktif', '9.2 juta'], ['Nilai transaksi', 'RM14.7 bilion'], ['Baki belum dibayar', 'RM6.6 bilion']]))
+    + box('Guna dengan bijak', nums(['Boleh bayar penuh sekarang kalau perlu?', 'Guna satu platform BNPL sahaja', 'Tetapkan had top-up bulanan', 'Kira BNPL sebagai hutang dalam bajet'])) + foot('Kementerian Kewangan (Okt 2026)'),
+  dsr: head('SEBELUM PINJAM', 'DSR: berapa gaji <mark>habis ke hutang?</mark>', 'Hutang bulanan ÷ pendapatan bersih bulanan × 100%.')
+    + cards([['Hutang sebulan', 'RM2,400', 'rumah, kereta, kad', 'pk'], ['Gaji bersih', 'RM6,000', 'sebulan', 'bl'], ['DSR', '40%', 'RM2,400 ÷ RM6,000', 'y']])
+    + bar([[30, '&lt; 30%', 'Selesa', 'gr'], [30, '30 hingga 60%', 'Berhati-hati', 'y'], [40, '&gt; 60%', 'Risiko tinggi', 'pk']]) + note('Rujukan am sahaja, bukan jaminan kelulusan. Setiap bank ada kiraan sendiri.') + foot('Bank Negara Malaysia, PIDM'),
+  emergency: head('DANA KECEMASAN', 'Berapa bulan <mark>korang boleh tahan?</mark>', 'Kalau gaji berhenti esok. Kira ikut perbelanjaan penting, bukan gaji.')
+    + cards([['Belanja penting', 'RM3,200', 'sebulan', 'bl'], ['Sasaran', '6 bulan', 'rujukan PIDM', 'y'], ['Dana kecemasan', 'RM19,200', 'RM3,200 × 6', 'gr']])
+    + box('Tak perlu terus enam bulan', steps([['0 bulan', 'Mula dari mana-mana jumlah'], ['3 bulan', 'Titik permulaan yang berguna'], ['6 bulan', 'Sasaran yang lebih selamat']])) + note('Gaji tak tetap atau ramai tanggungan? Sediakan lebih.') + foot('Bank Negara Malaysia, PIDM'),
+  ctos: head('REKOD KREDIT', 'CTOS atau CCRIS, <mark>apa bezanya?</mark>', 'Bank semak kedua-duanya sebelum luluskan pinjaman.')
+    + cards([['CCRIS, Bank Negara', 'Rekod, tiada skor', 'Hutang dan bayaran 12 bulan terakhir', 'bl'], ['CTOS, biro swasta', 'Skor 300 hingga 850', 'CCRIS, rekod mahkamah dan bil', 'y']], 1)
+    + bar([[35, 'Bawah 650', 'Risiko tinggi', 'pk'], [25, '650-699', 'Sederhana', 'y'], [40, '700-850', 'Risiko rendah', 'gr']])
+    + box('Apa yang pengaruhi skor', nums(['Bayar tepat masa', 'Jumlah hutang aktif', 'Kekerapan mohon kredit', 'Rekod undang-undang'])) + note('Skor tinggi tak jamin lulus kalau DSR terlalu tinggi.') + foot('Bank Negara Malaysia, CTOS'),
+  'kwsp-accounts': head('TIGA AKAUN KWSP', 'Duit KWSP korang <mark>pergi mana?</mark>', 'Caruman bulanan dibahagi tiga secara automatik sejak 11 Mei 2024.')
+    + bar([[75, '75%', 'Persaraan', 'bl'], [15, '15%', 'Sejahtera', 'gr'], [10, '10%', 'Fleksibel', 'y']])
+    + box('Boleh keluar bila?', steps([['Persaraan', 'Dikunci sehingga umur 55'], ['Sejahtera', 'Rumah, pendidikan, kesihatan, insurans dan haji. Ada syarat'], ['Fleksibel', 'Bila-bila masa']])) + note('Duit yang dikeluarkan tak lagi dapat dividen. Akaun Fleksibel bukan pengganti dana kecemasan.') + foot('KWSP, Penstrukturan Semula Akaun'),
+  asb: head('ASAS ASB', 'ASB: <mark>5.75 sen</mark> seunit untuk 2025', 'Dividen 5.20 sen campur bonus 0.55 sen.')
+    + cards([['Harga seunit', 'RM1.00', 'tetap', 'bl'], ['Agihan 2025', 'RM10.4 bilion', 'jumlah keseluruhan', 'gr'], ['Pemegang unit', '11.4 juta', 'orang', 'y']], 1)
+    + box('Pinjam untuk labur ASB?', hbars([['Kadar pinjaman bank (contoh)', '~4.5%', 4.5], ['Agihan ASB 2025', '5.75%', 5.75]], 7) ) + note('Beza itu tak dijamin. Ansuran tetap kena bayar walaupun dividen jatuh.') + foot('ASNB, PNB (Disember 2025)'),
+  '50-30-20': head('BAJET MUDAH', 'Gaji masuk, <mark>bahagi tiga</mark>', 'Peraturan 50/30/20 untuk pendapatan bersih korang.')
+    + bar([[50, '50%', 'Keperluan', 'bl'], [30, '30%', 'Kehendak', 'pk'], [20, '20%', 'Simpanan', 'gr']])
+    + box('Contoh gaji bersih RM4,000', rows([['Keperluan: sewa, makanan, utiliti', 'RM2,000'], ['Kehendak: makan luar, hiburan', 'RM1,200'], ['Simpanan dan hutang', 'RM800']]))
+    + box('Keperluan atau kehendak?', nums([['Keperluan', 'Kalau tak bayar, jadi masalah serius'], ['Kehendak', 'Buat hidup selesa, tapi boleh ditangguh']])) + note('Ini titik permulaan, bukan hukum tetap. Ubah ikut kos sara hidup korang.') + foot('Bank Negara Malaysia'),
+};
+
+function chromium() {
+  for (const m of ['playwright-core', 'playwright', '/opt/node-tools/node_modules/playwright-core']) {
+    try { return require(m).chromium; } catch (e) { /* try the next one */ }
+  }
+  throw new Error('playwright-core is not installed');
+}
+
+(async () => {
+  const want = process.argv.slice(2);
+  const unknown = want.filter((n) => !PAGES[n]);
+  if (unknown.length) throw new Error(`Unknown infographic: ${unknown.join(', ')}`);
+  const names = want.length ? want : Object.keys(PAGES);
+  const browser = await chromium().launch(process.env.CHROME_PATH ? { executablePath: process.env.CHROME_PATH } : {});
+  const style = css();
+  const queue = [...names];
+  const work = async () => {
+    for (let n; (n = queue.shift());) {
+      const page = await browser.newPage({ viewport: { width: 1000, height: 900 } });
+      await page.setContent(`<!doctype html><meta charset="utf-8"><style>${style}</style>${PAGES[n]}`);
+      await page.evaluate(() => document.fonts.ready);
+      const wide = await page.evaluate(() => [...document.querySelectorAll('body *')].filter((e) => e.scrollWidth > e.clientWidth + 2 && getComputedStyle(e).display !== 'inline').map((e) => e.textContent.slice(0, 40)));
+      if (wide.length) console.warn(`${n}: text too wide: ${wide.join(' | ')}`);
+      await page.screenshot({ path: path.join(ASSETS, `${n}-infographic.png`), fullPage: true });
+      await page.close();
+    }
+  };
+  await Promise.all([work(), work(), work(), work()]);
+  await browser.close();
+  console.log(`${names.length} infographic(s) written.`);
+})().catch((e) => { console.error(e.message); process.exit(1); });
