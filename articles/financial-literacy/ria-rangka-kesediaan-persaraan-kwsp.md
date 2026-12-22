@@ -4,7 +4,7 @@ slug: "ria-rangka-kesediaan-persaraan-kwsp"
 category: "Persaraan & Pelaburan"
 tags: ["KWSP", "RIA", "Persaraan", "EPF"]
 published: "2026-09-26"
-updated: "2026-09-26"
+updated: "2026-12-22"
 author: "Bajet MY"
 description: "Kenali Rangka Kerja Kesediaan Pendapatan Persaraan (RIA) KWSP yang berkuat kuasa 2026 — tiga sasaran simpanan baharu menggantikan sasaran Simpanan Asas tunggal yang lama."
 calculator: "kwsp"
@@ -25,13 +25,13 @@ Rangka kerja ini menggantikan sasaran "Simpanan Asas" RM240,000 yang lama (diper
 
 ## Tiga peringkat sasaran RIA
 
-| Peringkat | Sasaran (pada umur 55) | Menggambarkan |
+| Peringkat | Sasaran (pada umur 60) | Menggambarkan |
 |---|---:|---|
-| **Simpanan Asas** | RM290,000 (2026)* | Keperluan sara hidup minimum sahaja |
+| **Simpanan Asas** | RM270,000 (2026), RM300,000 (2027)* | Keperluan sara hidup minimum sahaja |
 | **Simpanan Mencukupi** | RM650,000 | Kehidupan yang selesa dan munasabah |
 | **Simpanan Dipertingkatkan** | RM1,300,000 | Keselesaan dan keselamatan kewangan lebih tinggi |
 
-*Sasaran Simpanan Asas dilaksanakan secara berperingkat — bermula RM290,000 pada 2026, meningkat kepada RM390,000 menjelang 2028.*
+*Sasaran Simpanan Asas dilaksanakan secara berperingkat — bermula RM270,000 pada 2026 dan naik RM30,000 setiap tahun sehingga RM390,000 pada 2030.*
 
 > **Nota:** Angka-angka ini akan disemak semula oleh KWSP setiap tiga tahun bermula 2029, untuk kekal relevan dengan perubahan kos sara hidup dan keadaan ekonomi.
 
@@ -55,7 +55,7 @@ Angka RIA ini adalah sasaran umum kebangsaan — ia tidak mengambil kira gaji, u
 
 ## Ringkasan
 
-RIA KWSP menggantikan sasaran Simpanan Asas tunggal dengan tiga peringkat — Asas (RM290,000 pada 2026, meningkat ke RM390,000 menjelang 2028), Mencukupi (RM650,000) dan Dipertingkatkan (RM1.3 juta) — untuk menggambarkan tahap kesediaan persaraan dengan lebih tepat. Guna kalkulator KWSP untuk melihat di mana unjuran simpanan peribadi anda berada berbanding sasaran-sasaran ini.
+RIA KWSP menggantikan sasaran Simpanan Asas tunggal dengan tiga peringkat — Asas (RM270,000 pada 2026, naik berperingkat ke RM390,000 pada 2030), Mencukupi (RM650,000) dan Dipertingkatkan (RM1.3 juta) — untuk menggambarkan tahap kesediaan persaraan dengan lebih tepat. Guna kalkulator KWSP untuk melihat di mana unjuran simpanan peribadi anda berada berbanding sasaran-sasaran ini.
 
 ## Sumber
 
