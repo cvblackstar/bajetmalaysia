@@ -20,6 +20,12 @@ Tapi tengok tarikhnya. Sekolah dibuka **4 Januari**, manakala agihan BAP bermula
 
 ![Infografik BAP 2027: kadar RM200, tarikh agihan dan susunan perbelanjaan sekolah](assets/bap-2027-infographic.png)
 
+## Apa itu BAP?
+
+**BAP ialah Bantuan Awal Persekolahan**, bantuan tunai daripada kerajaan untuk ringankan beban ibu bapa menyediakan keperluan sekolah anak, macam baju, kasut, beg dan alat tulis.
+
+Duit ini diberi sekali untuk setiap sesi persekolahan. Kalau korang ada dua orang anak yang layak, korang terima dua bahagian.
+
 ## Apa yang diumumkan
 
 Menurut kenyataan Kementerian Pendidikan (KPM) pada 16 Disember 2026:
