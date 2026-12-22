@@ -4,7 +4,7 @@ slug: "panduan-simpanan-emas-malaysia"
 category: "Simpanan & Pelaburan"
 tags: ["Emas", "Simpanan Emas", "Pelaburan", "Gold Investment"]
 published: "2026-09-28"
-updated: "2026-09-28"
+updated: "2026-12-22"
 author: "Bajet MY"
 description: "Panduan lengkap simpanan emas di Malaysia — jenis-jenis akaun emas, cara semak platform berlesen, dan perkara yang perlu dipertimbangkan sebelum mula melabur."
 calculator: "pelaburan"
@@ -27,23 +27,25 @@ Emas kekal salah satu bentuk simpanan paling popular di Malaysia — dilihat seb
 ## Jenis-jenis simpanan emas di Malaysia
 
 **1. Emas fizikal (jongkong & syiling)**
-Contoh: **Kijang Emas** — syiling emas 999.9 tulen ditempa oleh Bank Negara Malaysia, boleh dibeli melalui cawangan Maybank terpilih. Harga belian dan jualan balik ditentukan oleh harga pasaran emas antarabangsa semasa. Syarikat seperti **Public Gold** turut menjual jongkong/syiling fizikal dengan pilihan penghantaran atau simpanan vault.
+Contoh: **Kijang Emas** — syiling emas 999.9 tulen keluaran Bank Negara Malaysia dan diedarkan oleh Maybank. Harga belian dan jualan balik ditentukan oleh harga pasaran emas antarabangsa semasa. Syarikat seperti **Public Gold** turut menjual jongkong/syiling fizikal dengan pilihan penghantaran atau simpanan vault.
 
 **2. Akaun Simpanan Emas Bank**
-Contoh: **Maybank Islamic Gold Account-i (GIA)** — akaun jenis pasbuk yang membolehkan pelanggan beli/jual emas dalam gram tanpa perlu simpan fizikal sendiri. Sesuai untuk pelabur yang mahu pendedahan harga emas tanpa risiko keselamatan menyimpan barang fizikal di rumah.
+Contoh: **Maybank Islamic Gold Account-i (GIA)** — akaun pelaburan emas dalam gram tanpa perlu simpan fizikal sendiri. Minimum belian RM10, dan emas boleh ditebus secara fizikal di cawangan terpilih. Sesuai untuk pelabur yang mahu pendedahan harga emas tanpa risiko keselamatan menyimpan barang fizikal di rumah.
 
 **3. Program Akumulasi Emas (Gold Accumulation Programme)**
-Contoh: **Public Gold GAP Account** — membolehkan pembelian emas secara kecil-kecilan dari serendah 1 gram setiap kali, sesuai untuk pelabur yang mahu beli secara konsisten (*dollar-cost averaging*) berbanding sekali gus dalam jumlah besar.
+Contoh: **Public Gold GAP Account** — membolehkan pembelian emas secara kecil-kecilan, dan gram terkumpul dalam akaun. Semak minimum belian, caj dan syarat penebusan terkini dengan syarikat. Sesuai untuk pelabur yang mahu beli secara konsisten (*dollar-cost averaging*) berbanding sekali gus dalam jumlah besar.
 
 **4. Platform emas digital**
-Beberapa platform dilesenkan oleh Suruhanjaya Sekuriti Malaysia (SC) untuk urus niaga emas digital, seperti **Bursa Gold Dinar** (platform rasmi Bursa Malaysia). Penting: landskap platform digital ini berubah-ubah — contohnya **HelloGold**, platform emas digital patuh Syariah pertama Malaysia, telah menghentikan perkhidmatan B2C (pengguna individu) walaupun terus beroperasi B2B. Ini menunjukkan pentingnya semak status platform secara berkala, bukan sekadar sekali semasa mendaftar.
+Contoh: **Bursa Gold Dinar**, platform milik Bursa Malaysia yang dilancarkan pada Januari 2024. Boleh mula dari RM10, dan setiap 4.25 gram boleh ditebus sebagai syiling. Menurut Bursa, SC menyatakan "tiada bantahan" terhadap operasinya pada April 2023. Itu tidak sama dengan lesen penuh, jadi baca terma sebelum mula.
+
+Platform digital boleh tutup. **HelloGold**, platform simpanan emas patuh Syariah pertama di Malaysia, menghentikan perkhidmatan pengguna pada 2 Februari 2023. Pengguna diberi masa kira-kira seminggu sahaja untuk mengeluarkan duit dan emas. Ini menunjukkan pentingnya semak status platform secara berkala, bukan sekadar sekali semasa mendaftar.
 
 ## Cara semak platform gold savings adalah SAH
 
 Sebelum letak wang dalam mana-mana produk emas, semak:
 
-1. **Adakah ia dilesenkan oleh SC atau BNM?** — Semak senarai rasmi di laman web kedua-dua pihak berkuasa
-2. **Adakah ia menjual emas fizikal sebenar, atau sekadar "kontrak" emas?** — Model perniagaan yang berasaskan jualan emas fizikal sebenar (seperti Public Gold) berbeza risikonya berbanding produk yang hanya menawarkan pendedahan harga tanpa pemilikan sebenar
+1. **Siapa yang mengawal selia produk ini?** — Kalau produk itu didakwa sebagai "pelaburan" atau "diluluskan BNM", semak sendiri di Investment Checker SC dan laman BNM. Kedai yang jual emas fizikal tidak semestinya dikawal selia sebagai pelaburan
+2. **Adakah ia menjual emas fizikal sebenar, atau sekadar "kontrak" emas?** — Jualan emas fizikal berbeza risikonya berbanding produk yang hanya menawarkan pendedahan harga tanpa pemilikan sebenar
 3. **Bagaimana emas disimpan dan diaudit?** — Untuk platform simpanan vault, tanya siapa penyimpan sebenar dan adakah ia diaudit pihak ketiga bebas
 4. **Elak produk berleveraj tinggi** yang menjanjikan pendedahan 5×-10× ganda modal — ini menggandakan risiko kerugian, bukan sekadar keuntungan (rujuk kajian kes Quantum Metal untuk contoh sebenar risiko ini)
 
@@ -69,10 +71,12 @@ Sebelum letak wang dalam mana-mana produk emas, semak:
 
 ## Ringkasan
 
-Simpanan emas kekal pilihan sah dan popular di Malaysia — daripada Kijang Emas fizikal, akaun emas bank seperti Maybank GIA, sehingga program akumulasi seperti Public Gold GAP. Kunci untuk simpan emas dengan selamat: semak status lesen SC/BNM bagi setiap produk secara berasingan, faham struktur kos (spread, yuran simpanan), dan elak produk berleveraj tinggi yang menjanjikan pulangan luar biasa.
+Simpanan emas kekal pilihan sah dan popular di Malaysia — daripada Kijang Emas fizikal, akaun emas bank seperti Maybank GIA, sehingga program akumulasi seperti Public Gold GAP. Kunci untuk simpan emas dengan selamat: semak siapa yang mengawal selia setiap produk, faham struktur kos (spread, yuran simpanan), dan elak produk berleveraj tinggi yang menjanjikan pulangan luar biasa.
 
 ## Sumber
 
-- Bank Negara Malaysia — Kijang Emas Prices
-- Maybank Malaysia — Islamic Gold Account-i
-- Suruhanjaya Sekuriti Malaysia — senarai platform pelaburan emas berlesen
+- [Bank Negara Malaysia: Kijang Emas Gold Bullion Coin](https://www.bnm.gov.my/our-roles/currency/numismatics-bullion-and-auction/kijang-emas-gold-bullion-coin/)
+- [Maybank: Islamic Gold Account-i](https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/wealth/gold_silver/maybank-islamic-gold-account-i-bm.page)
+- [Bursa Malaysia: kenyataan Bursa Gold Dinar dan "no-objection" SC](https://bursa.listedcompany.com/news.html/id/2474195)
+- [The Edge: HelloGold to shutter operations in Malaysia and Thailand](https://theedgemalaysia.com/node/652997)
+- [SC Malaysia: Investment Checker](https://www.sc.com.my/investment-checker)

@@ -52,8 +52,8 @@
       "KWSP"
     ],
     "published": "2026-10-18",
-    "updated": "2026-10-18",
-    "description": "Ringkasan Bajet 2027 untuk rakyat: STR sehingga RM150 sebulan, SARA MADANI RM200, pengecualian duti setem rumah pertama, KWSP dan apa yang anda patut buat sekarang.",
+    "updated": "2026-12-22",
+    "description": "Ringkasan Bajet 2027 untuk rakyat: SARA sehingga RM150 sebulan untuk penerima STR, SARA MADANI RM200, pengecualian duti setem rumah pertama, KWSP dan apa yang anda patut buat sekarang.",
     "calculator": "kos-beli-rumah",
     "status": "published"
   },
@@ -127,7 +127,7 @@
       "Penipuan"
     ],
     "published": "2026-10-06",
-    "updated": "2026-10-06",
+    "updated": "2026-12-22",
     "description": "MyEG dan Zetrix AI gagal serahkan RM314 juta hasil kutipan JPJ dari Mei hingga September 2026. Apa yang berlaku, berapa besar jumlahnya sehari, dan cara renew roadtax atau lesen sekarang.",
     "status": "published"
   },
@@ -219,7 +219,7 @@
       "Cuti"
     ],
     "published": "2026-10-03",
-    "updated": "2026-10-03",
+    "updated": "2026-12-22",
     "description": "Pendapatan RM4,000 sebulan sebagai pekerja gig dan sebagai pekerja bergaji tidak sama nilainya. Perbandingan KWSP, cuti dan perlindungan, serta apa yang boleh dibuat oleh pekerja gig.",
     "calculator": "kwsp",
     "status": "published"
@@ -306,7 +306,7 @@
       "Rumah Pertama"
     ],
     "published": "2026-09-30",
-    "updated": "2026-09-30",
+    "updated": "2026-12-22",
     "description": "Selain deposit 10%, pembeli rumah perlu sediakan duti setem dan yuran guaman. Contoh pengiraan untuk rumah RM400,000, termasuk pengecualian pembeli rumah pertama.",
     "calculator": "kos-beli-rumah",
     "status": "published"
@@ -432,7 +432,7 @@
       "Freelance"
     ],
     "published": "2026-09-28",
-    "updated": "2026-09-28",
+    "updated": "2026-12-22",
     "description": "Jenis-jenis pendapatan sampingan popular di Malaysia — daripada e-hailing hingga jualan digital — serta perkara penting seperti cukai dan KWSP yang ramai terlepas pandang.",
     "calculator": "monthly-budget",
     "status": "published"
@@ -449,7 +449,7 @@
       "Gold Investment"
     ],
     "published": "2026-09-28",
-    "updated": "2026-09-28",
+    "updated": "2026-12-22",
     "description": "Panduan lengkap simpanan emas di Malaysia — jenis-jenis akaun emas, cara semak platform berlesen, dan perkara yang perlu dipertimbangkan sebelum mula melabur.",
     "calculator": "pelaburan",
     "status": "published"
@@ -467,7 +467,7 @@
       "Emas"
     ],
     "published": "2026-09-28",
-    "updated": "2026-09-28",
+    "updated": "2026-12-22",
     "description": "Kajian kes Quantum Metal — syarikat emas digital Malaysia yang menerima arahan berhenti daripada SC dan kenyataan jarak daripada BNM. Apa pengajaran untuk pelabur?",
     "calculator": "",
     "status": "published"
@@ -524,7 +524,7 @@
     "status": "published"
   },
   {
-    "title": "RIA KWSP 2026: Rangka Kerja Kesediaan Pendapatan Persaraan Baharu",
+    "title": "RIA KWSP 2026: Rangka Kerja Kecukupan Pendapatan Persaraan Baharu",
     "slug": "ria-rangka-kesediaan-persaraan-kwsp",
     "path": "articles/financial-literacy/ria-rangka-kesediaan-persaraan-kwsp.md",
     "category": "Persaraan & Pelaburan",
@@ -536,7 +536,7 @@
     ],
     "published": "2026-09-26",
     "updated": "2026-12-22",
-    "description": "Kenali Rangka Kerja Kesediaan Pendapatan Persaraan (RIA) KWSP yang berkuat kuasa 2026 — tiga sasaran simpanan baharu menggantikan sasaran Simpanan Asas tunggal yang lama.",
+    "description": "Kenali Rangka Kerja Kecukupan Pendapatan Persaraan (RIA) KWSP yang berkuat kuasa 2026 — tiga sasaran simpanan baharu menggantikan sasaran Simpanan Asas tunggal yang lama.",
     "calculator": "kwsp",
     "status": "published"
   },
@@ -552,7 +552,7 @@
       "Pinjaman Rumah"
     ],
     "published": "2026-09-22",
-    "updated": "2026-09-22",
+    "updated": "2026-12-22",
     "description": "Panduan memahami Debt Service Ratio (DSR), formula pengiraan dan batasannya dalam menilai kemampuan membayar hutang.",
     "calculator": "dsr",
     "status": "published"
@@ -745,7 +745,7 @@
       "DSR"
     ],
     "published": "2026-09-25",
-    "updated": "2026-09-25",
+    "updated": "2026-12-22",
     "description": "Faham beza CTOS dan CCRIS, apa yang mempengaruhi skor kredit anda, dan cara ia menjejaskan kelulusan pinjaman rumah, kereta atau peribadi.",
     "calculator": "dsr",
     "status": "published"
@@ -762,7 +762,7 @@
       "Persaraan"
     ],
     "published": "2026-09-25",
-    "updated": "2026-09-25",
+    "updated": "2026-12-22",
     "description": "Faham struktur tiga akaun KWSP — Persaraan, Sejahtera dan Fleksibel — termasuk peratusan caruman dan syarat pengeluaran setiap akaun.",
     "calculator": "kwsp",
     "status": "published"
@@ -779,7 +779,7 @@
       "Dividen"
     ],
     "published": "2026-09-25",
-    "updated": "2026-09-25",
+    "updated": "2026-12-22",
     "description": "Panduan asas melabur dalam ASB — cara ia berfungsi, dividen, pembiayaan ASB (ASB loan) dan risiko yang perlu difahami.",
     "calculator": "pelaburan",
     "status": "published"
