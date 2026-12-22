@@ -1,5 +1,44 @@
 [
   {
+    "title": "Pelepasan Cukai 2026: Apa Yang Sempat Dibuat Sebelum 31 Disember",
+    "slug": "pelepasan-cukai-2026-sebelum-31-disember",
+    "path": "articles/berita/pelepasan-cukai-2026-sebelum-31-disember.md",
+    "category": "Bajet & Simpanan",
+    "type": "berita",
+    "tags": ["Pelepasan Cukai", "LHDN", "SSPN", "PRS", "e-Filing"],
+    "published": "2026-12-22",
+    "updated": "2026-12-22",
+    "description": "Perbelanjaan mesti dibuat sebelum 31 Disember 2026 untuk dituntut tahun depan. Ini had LHDN, berapa cukai yang sebenarnya jimat, dan bila tak berbaloi.",
+    "calculator": "gaji-bersih",
+    "status": "published"
+  },
+  {
+    "title": "BAP 2027 Naik RM200, Tapi Duit Masuk Selepas Sekolah Dibuka",
+    "slug": "bap-2027-rm200-buka-sekolah",
+    "path": "articles/berita/bap-2027-rm200-buka-sekolah.md",
+    "category": "Kos Sara Hidup",
+    "type": "berita",
+    "tags": ["BAP 2027", "Persekolahan", "Bantuan", "Bajet Keluarga"],
+    "published": "2026-12-22",
+    "updated": "2026-12-22",
+    "description": "Bantuan Awal Persekolahan naik kepada RM200 seorang murid. Sekolah buka 4 Januari, tapi agihan bermula 10 dan 11 Januari. Ini cara rancang jurang seminggu tu.",
+    "calculator": "monthly-budget",
+    "status": "published"
+  },
+  {
+    "title": "2027: Apa Yang Berubah Pada Duit Korang, Ikut Bulan",
+    "slug": "2027-perubahan-duit-ikut-bulan",
+    "path": "articles/berita/2027-perubahan-duit-ikut-bulan.md",
+    "category": "Kos Sara Hidup",
+    "type": "berita",
+    "tags": ["2027", "Gaji Minimum", "KWSP", "Cukai", "PTPTN", "Bajet 2027"],
+    "published": "2026-12-22",
+    "updated": "2026-12-22",
+    "description": "Gaji minimum RM2,000 bermula Jun, bukan Januari. Ini garis masa 2027 untuk gaji, KWSP, cukai, PTPTN dan bantuan, termasuk yang tarikhnya masih belum pasti.",
+    "calculator": "kwsp",
+    "status": "published"
+  },
+  {
     "title": "Bajet 2027: Apa Yang Rakyat Dapat dan Apa Yang Anda Perlu Buat",
     "slug": "bajet-2027-apa-rakyat-dapat",
     "path": "articles/berita/bajet-2027-apa-rakyat-dapat.md",
@@ -496,7 +535,7 @@
       "EPF"
     ],
     "published": "2026-09-26",
-    "updated": "2026-09-26",
+    "updated": "2026-12-22",
     "description": "Kenali Rangka Kerja Kesediaan Pendapatan Persaraan (RIA) KWSP yang berkuat kuasa 2026 — tiga sasaran simpanan baharu menggantikan sasaran Simpanan Asas tunggal yang lama.",
     "calculator": "kwsp",
     "status": "published"
