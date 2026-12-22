@@ -2,7 +2,9 @@
 
 ## Publishing a new topic
 1. Article on the website (`articles/<category>/<slug>.md` + entry at top of `data/articles.json`, run `node scripts/build-articles.js` (writes the static page `artikel/<slug>.html`), `node scripts/build-sitemap.js`, then `node scripts/validate-site.js`), deploy via `main`. Share article links as `https://bajetmy.my/artikel/<slug>.html` so Facebook/WhatsApp previews show the article's own title and infographic. New root HTML pages also need `python3 scripts/inject-analytics.py` (adds GA4 + policy footer) plus a canonical link and og:/twitter: title/description tags in `<head>`.
-2. Facebook Page post: infographic + caption, then first comment with the article link (and relevant calculator link).
+2. Facebook Page post: **story-led**. Tell a short story (believable RM amounts, usually under RM1,000 for everyday characters), no advice list. Say it is "kisah rekaan" when the character is invented. Story graphic, then first comment with the article link (and relevant calculator link).
+   - The article carries the same story first, then the financial or scam advice, linked back to moments in the story.
+   - Schedule: one day post (12:15 to 1:15 PM) and one night post (8:00 to 10:15 PM), at a different minute each day. Extra posts only when needed.
 3. Instagram: **always carousel format** (multiple 1080×1080 slides), link-in-bio in caption.
 4. Threads: **multi-post thread (main post + chained replies)**, text-first — no infographic, no single long infodump.
 
