@@ -1,4 +1,4 @@
-// UI dikongsi semua halaman: mod gelap (tema kaca sahaja), navigasi bawah di telefon, pautan aktif dan sorotan kad.
+// UI dikongsi semua halaman: mod gelap, navigasi bawah di telefon, pautan aktif dan sorotan kad.
 // Dimuatkan dalam <head> tanpa defer supaya tema gelap digunakan sebelum halaman dilukis (elak kelipan).
 (function () {
   const script = document.currentScript;
@@ -9,7 +9,7 @@
   const write = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
 
   root.dataset.skin = skin;
-  if (skin !== "sticker") root.dataset.theme = read("bmyTheme", matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+  root.dataset.theme = read("bmyTheme", matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
 
   document.addEventListener("DOMContentLoaded", () => {
     const here = location.pathname.replace(/\/index\.html$/, "/");
@@ -18,10 +18,11 @@
     document.querySelectorAll(".main-nav a").forEach(a => {
       const target = new URL(a.getAttribute("href"), location.href);
       if (target.pathname.replace(/\/index\.html$/, "/") === here && !target.hash) a.setAttribute("aria-current", "page");
+      else if ((section === "kalkulator" && target.hash === "#kalkulator") || (section === "panduan" && /panduan\.html$/.test(target.pathname))) a.setAttribute("aria-current", "true");
     });
 
     const inner = document.querySelector(".site-header .header-inner");
-    if (inner && skin !== "sticker" && !document.querySelector(".theme-btn")) {
+    if (inner && !document.querySelector(".theme-btn")) {
       const btn = document.createElement("button");
       btn.type = "button"; btn.className = "theme-btn";
       const paint = () => { const dark = root.dataset.theme === "dark"; btn.textContent = dark ? "☀️" : "🌙"; btn.setAttribute("aria-label", dark ? "Tukar ke mod cerah" : "Tukar ke mod gelap"); };

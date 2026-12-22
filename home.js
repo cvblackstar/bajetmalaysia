@@ -50,6 +50,30 @@
   });
   paintRecent();
 
+  // Pemilih situasi: semua panel ada dalam HTML; JS tunjuk satu sahaja dan ingat pilihan terakhir
+  const tabs = [...document.querySelectorAll(".h-tabs [role=tab]")];
+  const pick = (tab, focus) => {
+    tabs.forEach(t => {
+      const on = t === tab;
+      t.setAttribute("aria-selected", on); t.tabIndex = on ? 0 : -1;
+      $(t.getAttribute("aria-controls")).hidden = !on;
+    });
+    if (focus) tab.focus();
+  };
+  if (tabs.length) {
+    pick(tabs.find(t => t.id === read("bmySituasi", "")) || tabs[0]);
+    tabs.forEach((tab, i) => {
+      tab.addEventListener("click", () => {
+        pick(tab); write("bmySituasi", tab.id);
+        if (typeof window.gtag === "function") window.gtag("event", "pick_situation", { situation: tab.id.replace("mula-tab-", "") });
+      });
+      tab.addEventListener("keydown", e => {
+        const step = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[e.key];
+        if (step) { e.preventDefault(); pick(tabs[(i + step + tabs.length) % tabs.length], true); }
+      });
+    });
+  }
+
   // Kalkulator mini: anggaran ringkas sebelum PCB (KWSP 11%, PERKESO 0.5% & SIP 0.2% atas gaji sehingga RM6,000)
   const gross = $("miniGross");
   const fmt = v => "RM" + v.toLocaleString("ms-MY", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
@@ -68,6 +92,7 @@
   fetch("data/articles.json", { cache: "no-cache" }).then(r => r.ok ? r.json() : []).then(all => {
     const published = all.filter(a => a.status === "published");
     published.forEach(a => index.push({ href: `artikel/${encodeURIComponent(a.slug)}.html`, ico: a.type === "berita" ? "📰" : a.type === "sudut-pandang" ? "💭" : "📘", title: a.title, text: `${a.description} ${a.category} ${(a.tags || []).join(" ")}`, kind: a.type === "berita" ? "Berita" : a.type === "sudut-pandang" ? "Sudut Pandang" : "Panduan" }));
+    if (published.length) $("homeCount").textContent = `${published.length} artikel`;
     const latest = [...published].sort((a, b) => String(b.published).localeCompare(String(a.published))).slice(0, 3);
     if (latest.length) $("homeNews").innerHTML = latest.map(a => `<a class="glow" href="artikel/${encodeURIComponent(a.slug)}.html"><span class="d">${a.type === "berita" ? "Berita" : a.type === "sudut-pandang" ? "Sudut Pandang" : "Panduan"} · ${fmtDate(a.published)}</span><b>${esc(a.title)}</b><span>${esc(a.description)}</span></a>`).join("");
     if (input.value) run();

@@ -34,6 +34,7 @@ function inline(value) {
   return esc(value)
     .replace(/!video\[([^\]]*)\]\(([^)\s]+)\)/g, '<figure class="article-figure"><video controls playsinline preload="metadata" src="$2"></video><figcaption>$1</figcaption></figure>')
     .replace(/!\[([^\]]*)\]\(([^)\s]+)\)/g, '<figure class="article-figure"><img src="$2" alt="$1" loading="lazy"><figcaption>$1</figcaption></figure>')
+    .replace(/\[([^\]]+)\]\((https:\/\/bajetmy\.my\/[^)\s]*)\)/g, '<a href="$2">$1</a>')
     .replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener noreferrer">$1</a>')
     .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
     .replace(/\*([^*]+)\*/g, '<em>$1</em>')
@@ -53,15 +54,36 @@ function renderMarkdown(markdown) {
       const headers = line.split('|').slice(1, -1).map(x => `<th>${inline(x.trim())}</th>`).join('');
       const rows = []; i += 2;
       while (i < lines.length && /^\|.*\|$/.test(lines[i])) { rows.push(`<tr>${lines[i].split('|').slice(1, -1).map(x => `<td>${inline(x.trim())}</td>`).join('')}</tr>`); i++; }
-      out.push(`<table><thead><tr>${headers}</tr></thead><tbody>${rows.join('')}</tbody></table>`); continue;
+      // Baris akhir ditanda jumlah hanya jika sel pertamanya ditebalkan dalam markdown.
+      if (rows.length && /^<tr><td><strong>/.test(rows[rows.length - 1])) rows[rows.length - 1] = rows[rows.length - 1].replace('<tr>', '<tr class="total">');
+      out.push(`<div class="table-wrap"><table${headers.split('<th>').length > 4 ? ' class="wide"' : ''}><thead><tr>${headers}</tr></thead><tbody>${rows.join('')}</tbody></table></div>`); continue;
     }
     if (/^[-*] /.test(line)) { const items = []; while (i < lines.length && /^[-*] /.test(lines[i])) { items.push(`<li>${inline(lines[i].slice(2))}</li>`); i++; } out.push(`<ul>${items.join('')}</ul>`); continue; }
     if (/^\d+\. /.test(line)) { const items = []; while (i < lines.length && /^\d+\. /.test(lines[i])) { items.push(`<li>${inline(lines[i].replace(/^\d+\. /, ''))}</li>`); i++; } out.push(`<ol>${items.join('')}</ol>`); continue; }
     const paragraph = [];
     while (i < lines.length && lines[i].trim() && !lines[i].startsWith('# ') && !lines[i].startsWith('## ') && !lines[i].startsWith('### ') && !lines[i].startsWith('> ') && !/^[-*] /.test(lines[i]) && !/^\d+\. /.test(lines[i]) && !/^\|.*\|$/.test(lines[i])) { paragraph.push(lines[i].trim()); i++; }
-    out.push(`<p>${inline(paragraph.join(' '))}</p>`);
+    const text = paragraph.join(' ');
+    if (/^!(video)?\[[^\]]*\]\([^)\s]+\)$/.test(text)) out.push(inline(text)); // gambar/video: <figure> tidak sah di dalam <p>
+    else out.push(`<p${/^\*\*[^*]+\*\*$/.test(text) && /[=÷×]/.test(text) ? ' class="formula"' : ''}>${inline(text)}</p>`);
   }
   return out.join('');
+}
+
+// Bahagian yang berulang dalam banyak artikel mendapat gaya sendiri: ringkasan, senarai tindakan dan sumber.
+function markSections(html) {
+  return html.split(/(?=<h2>)/).map(part => {
+    const heading = ((part.match(/^<h2>([\s\S]*?)<\/h2>/) || [])[1] || '').replace(/<[^>]+>/g, '').trim();
+    const cls = /^(ringkasan|ringkasnya|kesimpulan)$/i.test(heading) ? 'sec-summary'
+      : /^(sumber|sumber rasmi|rujukan|rujukan rasmi)$/i.test(heading) ? 'sec-sources'
+      : /(boleh|patut|perlu) (anda |korang )?buat/i.test(heading) ? 'sec-todo' : '';
+    return cls ? `<section class="${cls}">${part}</section>` : part;
+  }).join('');
+}
+
+const MONTHS = ['Jan', 'Feb', 'Mac', 'Apr', 'Mei', 'Jun', 'Jul', 'Ogo', 'Sep', 'Okt', 'Nov', 'Dis'];
+function formatDate(iso) {
+  const [year, month, day] = String(iso).split('-').map(Number);
+  return day ? `${day} ${MONTHS[month - 1]} ${year}` : String(iso);
 }
 
 function articleUrl(slug) {
@@ -113,9 +135,13 @@ function renderPage(template, meta, markdown, published = []) {
   const typeLabel = typeLabels[meta.type];
   const eyebrow = typeLabel ? `${typeLabel} · ${meta.category}` : meta.category;
   const related = relatedArticles(meta, published);
-  const relatedHtml = related.length ? `<nav class="article-related" aria-label="Artikel berkaitan"><h2>Artikel berkaitan</h2><ul>${related.map(other => `<li><a href="${OUT_DIR}/${encodeURIComponent(other.slug)}.html">${esc(other.title)}</a></li>`).join('')}</ul></nav>` : '';
+  const relatedHtml = related.length ? `<nav class="article-related" aria-label="Baca seterusnya"><h2>Baca seterusnya</h2><ul>${related.map(other => `<li><a href="${OUT_DIR}/${encodeURIComponent(other.slug)}.html"><small>${esc(typeLabels[other.type] || 'Panduan')} · ${esc(other.category)}</small><b>${esc(other.title)}</b></a></li>`).join('')}</ul></nav>` : '';
   const opinionNote = meta.type === 'sudut-pandang' ? '<blockquote>Sudut Pandang ialah tulisan renungan untuk membuka perbincangan, bukan nasihat kewangan peribadi. Keadaan setiap orang berbeza.</blockquote>' : '';
-  const article = `<div class="eyebrow">${esc(eyebrow)}</div><h1>${esc(meta.title)}</h1><div class="article-meta">Diterbitkan ${esc(meta.published)} · Dikemas kini ${esc(meta.updated)}</div><div class="article-content">${renderMarkdown(body)}${opinionNote}</div>${AD_UNIT}${calc ? `<div class="article-cta"><strong>🧮 Kira berdasarkan angka anda sendiri</strong><p>Gunakan kalkulator Bajet MY yang berkaitan dengan panduan ini.</p><a href="${calc.href}">${calc.label} →</a></div>` : ''}${relatedHtml}`;
+  const content = markSections(renderMarkdown(body));
+  const minutes = Math.max(1, Math.round(content.replace(/<[^>]+>/g, ' ').trim().split(/\s+/).length / 200));
+  const dates = `<time datetime="${esc(meta.published)}">${esc(formatDate(meta.published))}</time>${meta.updated && meta.updated !== meta.published ? `<span>Dikemas kini ${esc(formatDate(meta.updated))}</span>` : ''}`;
+  const ctaHtml = calc ? `<div class="article-cta"><strong>🧮 Kira berdasarkan angka anda sendiri</strong><p>Gunakan kalkulator Bajet MY yang berkaitan dengan panduan ini.</p><a href="${calc.href}">${calc.label} →</a></div>` : '';
+  const article = `<div class="eyebrow">${esc(eyebrow)}</div><h1>${esc(meta.title)}</h1><p class="article-lead">${esc(meta.description)}</p><div class="article-meta">${dates}<span class="read-time">${minutes} min baca</span></div><div class="article-content">${content}${opinionNote}</div>${ctaHtml}${AD_UNIT}${relatedHtml}`;
   const jsonLd = JSON.stringify({
     '@context': 'https://schema.org',
     '@type': meta.type === 'berita' ? 'NewsArticle' : meta.type === 'sudut-pandang' ? 'OpinionNewsArticle' : 'Article',
