@@ -106,6 +106,17 @@ if (exists(OUT_DIR)) {
   }
 }
 
+// 2b. Ensure the two Salasilah pages match their shared template.
+const salasilahNote = 'run node scripts/build-salasilah.js';
+try {
+  for (const page of require('./build-salasilah.js').buildSalasilahPages()) {
+    if (!exists(page.file)) fail(`${page.file}: missing (${salasilahNote})`);
+    else if (fs.readFileSync(path.join(root, page.file), 'utf8') !== page.html) fail(`${page.file}: out of date (${salasilahNote})`);
+  }
+} catch (error) {
+  fail(`scripts/build-salasilah.js: ${error.message}`);
+}
+
 // 3. Ensure every public page and published article is listed in sitemap.xml.
 const sitemap = exists('sitemap.xml') ? fs.readFileSync(path.join(root, 'sitemap.xml'), 'utf8') : '';
 const sitemapNote = 'run node scripts/build-sitemap.js';
