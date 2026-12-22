@@ -14,6 +14,9 @@ ADSENSE_CLIENT = "ca-pub-9164251614891507"
 ADSENSE_SNIPPET = f'''<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={ADSENSE_CLIENT}"
      crossorigin="anonymous"></script>'''
 
+# No ads on pages without real content (AdSense policy) or on the unrelated Salasilah app pages.
+NO_ADS = {'404.html', 'article.html', 'salasilah.html', 'salasilah-en.html'}
+
 POLICY_FOOTER = '''<p class="footer-policies"><a href="tentang-kami.html#hubungi-kami">Hubungi Kami</a><a href="disclaimer.html">Penafian</a><a href="privacy.html">Privasi</a><a href="affiliate-disclosure.html">Pendedahan Affiliate</a></p>'''
 
 html_files = sorted(Path('.').glob('*.html'))
@@ -31,7 +34,7 @@ for path in html_files:
         idx = lower.index(marker)
         text = text[:idx] + SNIPPET + '\n' + text[idx:]
 
-    if ADSENSE_CLIENT not in text:
+    if path.name not in NO_ADS and ADSENSE_CLIENT not in text:
         idx = text.lower().index('</head>')
         text = text[:idx] + ADSENSE_SNIPPET + '\n' + text[idx:]
 
@@ -47,8 +50,12 @@ untagged = [str(path) for path in html_files if MEASUREMENT_ID not in path.read_
 if untagged:
     raise SystemExit("GA4 injection validation failed for: " + ", ".join(untagged))
 
-unads = [str(path) for path in html_files if ADSENSE_CLIENT not in path.read_text(encoding='utf-8')]
+unads = [str(path) for path in html_files if path.name not in NO_ADS and ADSENSE_CLIENT not in path.read_text(encoding='utf-8')]
 if unads:
     raise SystemExit("AdSense injection validation failed for: " + ", ".join(unads))
+
+stray = [name for name in sorted(NO_ADS) if Path(name).exists() and ADSENSE_CLIENT in Path(name).read_text(encoding='utf-8')]
+if stray:
+    raise SystemExit("AdSense code found on ad-free pages: " + ", ".join(stray))
 
 print(f"GA4 tagging validated for {len(html_files)} HTML pages using {MEASUREMENT_ID}.")
