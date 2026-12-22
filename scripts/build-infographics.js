@@ -153,6 +153,24 @@ const PAGES = {
     + bar([[50, '50%', 'Keperluan', 'bl'], [30, '30%', 'Kehendak', 'pk'], [20, '20%', 'Simpanan', 'gr']])
     + box('Contoh gaji bersih RM4,000', rows([['Keperluan: sewa, makanan, utiliti', 'RM2,000'], ['Kehendak: makan luar, hiburan', 'RM1,200'], ['Simpanan dan hutang', 'RM800']]))
     + box('Keperluan atau kehendak?', nums([['Keperluan', 'Kalau tak bayar, jadi masalah serius'], ['Kehendak', 'Buat hidup selesa, tapi boleh ditangguh']])) + note('Ini titik permulaan, bukan hukum tetap. Ubah ikut kos sara hidup korang.') + foot('Bank Negara Malaysia'),
+  pidm: head('SIMPANAN BANK', 'Kaunter sama, <mark>perlindungan lain</mark>', 'PIDM melindungi jenis produk, bukan semua yang dijual di bank.')
+    + cards([['Had perlindungan', 'RM250,000', 'setiap orang, setiap bank ahli', 'y'], ['Kos dan pendaftaran', 'Percuma', 'automatik, tak perlu daftar', 'gr']], 1)
+    + box('Dilindungi', nums(['Akaun simpanan dan semasa', 'Deposit tetap (FD)', 'Deposit Islam, had berasingan']))
+    + box('Tidak dilindungi', nums(['Unit trust, saham dan akaun pelaburan', 'Akaun emas dan perak', 'Bitcoin dan kripto lain'])) + note('Tanya dulu: ini deposit atau pelaburan?') + foot('PIDM'),
+  'ke-mana-gaji': head('SEMAK PENYATA', 'Gaji RM2,560, <mark>tinggal RM40</mark>', 'Contoh Aiman, orang bujang yang ada kereta.')
+    + bar([[74, 'RM1,900', 'Wajib', 'bl'], [24, 'RM620', 'Tak perasan', 'pk']])
+    + box('RM620 yang hilang', table(['', 'Bulan lepas', 'Bulan ni'], [['Food delivery', 'RM312', 'RM90'], ['Langganan app', 'RM68', 'RM28'], ['Top-up e-wallet', 'RM240', 'RM120'], ['Jumlah', 'RM620', 'RM238']]))
+    + box('Tiga langkah, satu malam', nums(['Muat turun penyata bank dan e-wallet', 'Tanda dua warna: wajib dan boleh kawal', 'Jumlahkan yang boleh kawal'])) + note('Simpan pada hari gaji masuk, bukan hujung bulan.') + foot('contoh kiraan Bajet MY'),
+  'faham-hutang': head('SEBELUM PINJAM', '5% boleh lebih mahal <mark>daripada 8%</mark>', 'Dua tawaran untuk pinjaman RM5,000.')
+    + box('Bandingkan betul-betul', table(['', 'Tawaran A', 'Tawaran B'], [['Kadar diiklankan', '5% flat', '8% baki berkurangan'], ['Tempoh', '5 tahun', '3 tahun'], ['Ansuran sebulan', 'RM104', 'RM157'], ['Jumlah dibayar', 'RM6,250', 'RM5,641'], ['Kadar sebenar', '~9.2%', '8%']]))
+    + cards([['Tawaran A lebih mahal', 'RM609', 'walaupun ansuran lebih rendah', 'pk'], ['Mulai 1 Januari 2027', 'Tiada kadar flat', 'untuk pembiayaan peribadi baharu', 'gr']], 1) + note('Tanya kadar efektif setahun, dan jumlah semua sampai habis bayar.') + foot('BNM, kiraan contoh Bajet MY'),
+  'semak-scam': head('SEBELUM HANTAR DUIT', 'Tiada dalam senarai amaran <mark>belum tentu selamat</mark>', 'Scammer boleh guna nama baru, atau pinjam nama syarikat sebenar.')
+    + box('Tiga semakan', nums([['Semak lesen', 'Investment Checker, Suruhanjaya Sekuriti'], ['Hubungi syarikat sendiri', 'Guna nombor di laman rasmi, bukan dalam mesej'], ['Semak akaun penerima', 'Semak Mule PDRM. Akaun peribadi? Berhenti']]))
+    + cards([['Kes pada 2025', '66,204', 'naik 87%', 'bl'], ['Kerugian 2025', 'RM2.97 bilion', 'scam dalam talian', 'pk']], 1)
+    + note('Dah terlanjur? Telefon 997 segera, 24 jam setiap hari.') + foot('SC Malaysia, PDRM, NSRC'),
+  'mula-awal': head('PERSARAAN', 'RM100 boleh <mark>kalahkan RM200</mark>', 'Dua-dua simpan sampai umur 60, andaian pulangan 5% setahun.')
+    + box('Siapa dapat lebih?', table(['', 'Dina', 'Kak Mas'], [['Mula umur', '25', '40'], ['Simpan sebulan', 'RM100', 'RM200'], ['Duit sendiri', 'RM42,000', 'RM48,000'], ['Pada umur 60', '~RM113,600', '~RM82,200']]))
+    + box('Simpanan Asas KWSP pada umur 60', rows([['2026', 'RM270,000'], ['2027', 'RM300,000'], ['2030', 'RM390,000']])) + note('RM390,000 selama 20 tahun bersamaan RM1,625 sebulan.') + foot('KWSP (RIA), kiraan contoh Bajet MY'),
 };
 
 function chromium() {

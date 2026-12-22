@@ -107,7 +107,9 @@ function pageTitle(title) {
 }
 
 // Pilih sehingga 3 artikel lain: kategori sama dahulu, kemudian paling banyak tag dikongsi, kemudian terbaru.
-// AdSense display unit "Adver1"; adsbygoogle.js itself is loaded in <head> by scripts/inject-analytics.py.
+// AdSense display unit "Adver1"; adsbygoogle.js itself is added to <head> below, not in the template,
+// because article.html on its own is an empty page that must not show ads or be indexed.
+const AD_SCRIPT = '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9164251614891507" crossorigin="anonymous"></script>';
 const AD_UNIT = '<div class="article-ad" aria-label="Iklan"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-9164251614891507" data-ad-slot="9152811060" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({});</script></div>';
 
 function relatedArticles(meta, published) {
@@ -167,12 +169,13 @@ function renderPage(template, meta, markdown, published = []) {
   let html = template;
   html = replaceOnce(html, /<title id="pageTitle">[^<]*<\/title>/, `<title>${esc(title)}</title>`, 'title');
   html = replaceOnce(html, /<meta id="pageDescription" name="description" content="[^"]*">/, `<meta name="description" content="${esc(meta.description)}">`, 'description');
+  html = replaceOnce(html, /<meta name="robots" content="noindex, follow">\n/, '', 'robots');
   html = replaceOnce(html, /<!-- Template for scripts\/build-articles\.js[\s\S]*?-->/, head, 'template comment');
   html = replaceOnce(html, /<meta id="ogTitle" property="og:title" content="[^"]*">/, `<meta property="og:title" content="${esc(title)}">`, 'og:title');
   html = replaceOnce(html, /<meta id="ogDescription" property="og:description" content="[^"]*">/, `<meta property="og:description" content="${esc(meta.description)}">`, 'og:description');
   html = replaceOnce(html, /<meta property="og:image" content="[^"]*">/, `<meta property="og:image" content="${imageUrl}">`, 'og:image');
   html = replaceOnce(html, /<meta name="twitter:image" content="[^"]*">/, `<meta name="twitter:image" content="${imageUrl}">`, 'twitter:image');
-  html = replaceOnce(html, /<\/head>/, `<script type="application/ld+json">${jsonLd}</script>\n</head>`, '</head>');
+  html = replaceOnce(html, /<\/head>/, `<script type="application/ld+json">${jsonLd}</script>\n${AD_SCRIPT}\n</head>`, '</head>');
   html = replaceOnce(html, /<script src="article\.js[^"]*"[^>]*><\/script>\n?/, '', 'article.js script');
   html = relocate(html);
   // Kandungan disisip selepas relocate() supaya pautan dalam artikel juga diselaraskan tepat sekali.

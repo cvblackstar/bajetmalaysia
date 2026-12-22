@@ -628,7 +628,7 @@
     "status": "published"
   },
   {
-    "title": "Urus Duit dan Bina Simpanan Kecemasan",
+    "title": "Ke Mana Gaji Pergi? Kisah Aiman dan Dua Highlighter",
     "slug": "urus-duit-dan-simpanan-kecemasan",
     "path": "articles/financial-literacy/urus-duit-dan-simpanan-kecemasan.md",
     "category": "Bajet & Simpanan",
@@ -639,13 +639,13 @@
       "Financial Literacy"
     ],
     "published": "2026-09-23",
-    "updated": "2026-09-23",
-    "description": "Asas pengurusan wang yang membantu rakyat Malaysia membina simpanan dan menghadapi kejutan kewangan.",
+    "updated": "2026-12-22",
+    "description": "Gaji RM2,900, tapi 24 hari bulan tinggal RM40. Kisah Aiman cari ke mana duit dia pergi, dan cara korang buat semakan yang sama dalam satu malam.",
     "calculator": "monthly-budget",
     "status": "published"
   },
   {
-    "title": "Faham Hutang Sebelum Meminjam",
+    "title": "Pinjaman 5% Lebih Mahal Daripada 8%? Kisah Bumbung Kamal",
     "slug": "faham-hutang-sebelum-meminjam",
     "path": "articles/financial-literacy/faham-hutang-sebelum-meminjam.md",
     "category": "Hutang & Pinjaman",
@@ -656,13 +656,13 @@
       "Financial Literacy"
     ],
     "published": "2026-09-23",
-    "updated": "2026-09-23",
-    "description": "Perkara asas yang perlu difahami sebelum mengambil pinjaman supaya kos dan kemampuan bayaran balik lebih jelas.",
+    "updated": "2026-12-22",
+    "description": "Dua tawaran pinjaman RM5,000. Yang 5% rupanya lebih mahal RM609. Cara baca kadar flat dan kadar efektif, dan apa yang berubah mulai 1 Januari 2027.",
     "calculator": "dsr",
     "status": "published"
   },
   {
-    "title": "Elak Scam: Semak Dahulu Sebelum Hantar Duit",
+    "title": "Dah Semak, Masih Kena Scam: Di Mana Silap Faizal?",
     "slug": "elak-scam-dan-semak-entiti",
     "path": "articles/financial-literacy/elak-scam-dan-semak-entiti.md",
     "category": "Keselamatan Kewangan",
@@ -673,13 +673,13 @@
       "Financial Literacy"
     ],
     "published": "2026-09-23",
-    "updated": "2026-09-23",
-    "description": "Panduan ringkas untuk menyemak tawaran kewangan dan mengenal pasti tanda amaran sebelum menyerahkan wang atau maklumat peribadi.",
+    "updated": "2026-12-22",
+    "description": "Faizal semak senarai amaran dulu sebelum labur RM300. Dia tetap kena. Tiga semakan yang betul, dan apa nak buat kalau dah terlanjur hantar duit.",
     "calculator": "",
     "status": "published"
   },
   {
-    "title": "Tahu Di Mana Duit Anda Dilindungi",
+    "title": "Duit Dalam Bank, Semuanya Dilindungi PIDM? Kisah Kak Ton",
     "slug": "tahu-perlindungan-duit-anda",
     "path": "articles/financial-literacy/tahu-perlindungan-duit-anda.md",
     "category": "Keselamatan Kewangan",
@@ -690,13 +690,13 @@
       "Financial Literacy"
     ],
     "published": "2026-09-23",
-    "updated": "2026-09-23",
-    "description": "Fahami beza antara deposit bank, pelaburan dan produk kewangan lain serta jenis perlindungan yang berkaitan.",
+    "updated": "2026-12-22",
+    "description": "Kak Ton nampak pelekat PIDM di pintu bank dan sangka semua di dalamnya selamat. Apa yang dilindungi, apa yang tak, dan macam mana had RM250,000 dikira.",
     "calculator": "",
     "status": "published"
   },
   {
-    "title": "Rancang Persaraan dan Pelaburan Lebih Awal",
+    "title": "RM100 Sebulan Boleh Kalahkan RM200? Kisah Dina dan Kak Mas",
     "slug": "rancang-persaraan-dan-pelaburan",
     "path": "articles/financial-literacy/rancang-persaraan-dan-pelaburan.md",
     "category": "Persaraan & Pelaburan",
@@ -707,8 +707,8 @@
       "Financial Literacy"
     ],
     "published": "2026-09-23",
-    "updated": "2026-09-23",
-    "description": "Asas merancang persaraan dan memahami beza antara simpanan dengan pelaburan supaya matlamat kewangan lebih jelas.",
+    "updated": "2026-12-22",
+    "description": "Dina simpan RM100 dari umur 25. Kak Mas simpan RM200 dari umur 40. Siapa dapat lebih pada umur 60, dan berapa sebenarnya yang cukup untuk bersara.",
     "calculator": "kwsp",
     "status": "published"
   },

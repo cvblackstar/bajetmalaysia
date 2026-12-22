@@ -1,39 +1,103 @@
 ---
-title: "Tahu Di Mana Duit Anda Dilindungi"
+title: "Duit Dalam Bank, Semuanya Dilindungi PIDM? Kisah Kak Ton"
 slug: "tahu-perlindungan-duit-anda"
 category: "Keselamatan Kewangan"
 tags: ["PIDM", "Deposit", "Perlindungan", "Financial Literacy"]
 published: "2026-09-23"
-updated: "2026-09-23"
+updated: "2026-12-22"
 author: "Bajet MY"
-description: "Fahami beza antara deposit bank, pelaburan dan produk kewangan lain serta jenis perlindungan yang berkaitan."
+description: "Kak Ton nampak pelekat PIDM di pintu bank dan sangka semua di dalamnya selamat. Apa yang dilindungi, apa yang tak, dan macam mana had RM250,000 dikira."
 calculator: ""
 status: "published"
 ---
 
-# Tahu Di Mana Duit Anda Dilindungi
+# Duit Dalam Bank, Semuanya Dilindungi PIDM? Kisah Kak Ton
 
-Tidak semua produk kewangan mempunyai perlindungan yang sama. Sebelum meletakkan wang, fahami dahulu **produk apa yang anda pegang dan siapa yang mengawalnya**.
+Kak Ton jual kuih depan sekolah. Untung bersih dia lebih kurang RM1,900 sebulan. Lepas tolak sewa, makan dan belanja anak, tinggal RM200. Empat tahun dia simpan sikit-sikit, sampai ada RM9,600 dalam akaun simpanan.
 
-## Contoh paling mudah: PIDM
+Satu pagi dia pergi bank nak update buku. Pegawai kaunter tanya, "Kak pernah dengar pasal unit trust? Pulangan boleh jadi lagi tinggi daripada simpanan biasa."
 
-PIDM menyediakan perlindungan automatik untuk deposit yang layak di bank ahli. Hadnya ialah **RM250,000 bagi setiap pendeposit di setiap bank ahli**.
+Kak Ton tunjuk pelekat PIDM di pintu bank. "Yang ni pun selamat juga kan? Sama bank."
 
-Deposit yang layak termasuk akaun simpanan, akaun semasa, deposit tetap dan akaun deposit Islam. Perlindungan ini percuma dan tidak memerlukan pendaftaran.
+Pegawai tu diam sekejap. Dia boleh je angguk.
 
-Namun, **bukan semua produk kewangan ialah deposit yang dilindungi PIDM**. Pelaburan dan produk lain perlu dinilai berdasarkan jenis produk serta perlindungan yang berkenaan.
+"Yang ni tak sama, Kak. Duit dalam akaun simpanan, PIDM lindung. Unit trust ni pelaburan. Boleh naik, boleh turun. Kalau turun, PIDM tak ganti."
 
-Sumber rasmi: [PIDM — Sistem Insurans Deposit](https://www.pidm.gov.my/my/general/faqs/deposit-insurance-system)
+"Tapi beli kat kaunter yang sama."
 
-## Kenapa ini penting?
+"Kaunter sama. Barang lain."
 
-Tanpa memahami jenis perlindungan, seseorang mungkin menyangka semua wang yang disimpan melalui institusi kewangan mempunyai jaminan yang sama. Memahami perlindungan membantu anda membuat keputusan berdasarkan risiko sebenar.
+Kak Ton fikir lama. Akhirnya dia biarkan RM8,000 dalam akaun simpanan. RM1,600 je dia cuba labur. Kalau turun pun, dia masih boleh tidur.
 
-## Ringkasnya
+> **Nota:** Kisah ini rekaan. Had dan jenis perlindungan di bawah daripada PIDM.
 
-> **Sebelum simpan atau labur, tanya: produk apa ini, siapa yang mengawalnya, dan apakah perlindungan yang saya dapat?**
+![Infografik: apa yang PIDM lindungi dan tidak lindungi, had RM250,000 setiap bank](assets/pidm-infographic.png)
 
-### Sumber rasmi
+## Apa yang PIDM lindungi?
 
-- [PIDM — Sistem Insurans Deposit](https://www.pidm.gov.my/my/general/faqs/deposit-insurance-system)
-- [PIDM — Perlindungan Konsumer Kewangan](https://www.pidm.gov.my/my/general/about-pidm/perlindungan-kewangan-konsumer-kewangan)
+PIDM ialah agensi kerajaan yang melindungi deposit kalau bank ahli gagal. Perlindungan ni **automatik dan percuma**. Korang tak perlu daftar apa-apa.
+
+Hadnya **RM250,000 untuk setiap pendeposit, di setiap bank ahli**. Jumlah tu termasuk duit asal dan faedah atau keuntungan.
+
+Yang jadi masalah ialah apa yang Kak Ton hampir salah faham. PIDM melindungi **jenis produk**, bukan semua benda yang dijual di dalam bank.
+
+| Produk | Dilindungi PIDM? |
+|---|---|
+| Akaun simpanan dan akaun semasa | Ya |
+| Deposit tetap (FD) | Ya |
+| Deposit Islam | Ya, had berasingan |
+| Unit trust dan saham | Tidak |
+| Akaun pelaburan | Tidak |
+| Akaun pelaburan emas atau perak | Tidak |
+| Bitcoin dan kripto lain | Tidak |
+
+"Tidak dilindungi PIDM" bukan bermaksud produk tu scam. Maksudnya, risiko rugi tu korang sendiri yang tanggung.
+
+## Macam mana had RM250,000 dikira?
+
+Untuk kebanyakan orang, had ni lebih daripada cukup. Tapi kalau baru dapat duit jual rumah atau pampasan, cara simpan jadi penting.
+
+Contoh: korang ada **RM300,000**.
+
+| Cara simpan | Dilindungi | Tidak dilindungi |
+|---|---:|---:|
+| Semua dalam satu bank, akaun konvensional | RM250,000 | RM50,000 |
+| RM150,000 di Bank A, RM150,000 di Bank B | RM300,000 | RM0 |
+| RM150,000 konvensional, RM150,000 Islam di bank ahli yang sama | RM300,000 | RM0 |
+
+Beberapa perkara yang ramai tak tahu:
+
+- **Cawangan berlainan dikira sekali.** Simpan di cawangan Klang dan cawangan Ipoh bank yang sama tetap satu had.
+- **Akaun bersama ada had sendiri**, RM250,000 untuk akaun tu, asalkan nama setiap pemegang direkodkan oleh bank.
+- **Akaun mata wang asing** di bank yang sama dicampur dengan akaun ringgit.
+
+## Macam mana dengan koperasi, KWSP, Tabung Haji dan ASB?
+
+Koperasi bukan ahli PIDM, jadi simpanan di koperasi tak dapat perlindungan ni. KWSP, Tabung Haji dan ASB pula bukan akaun deposit bank. Setiap satu ada undang-undang dan cara kerja sendiri, jadi jangan anggap ia sama dengan akaun simpanan. Kami bandingkan ketiga-tiganya dalam [KWSP, ASNB dan Tabung Haji berbanding akaun simpanan bank](https://bajetmy.my/artikel/kwsp-asnb-tabung-haji-vs-akaun-simpanan-bank.html).
+
+## Insurans dan takaful pun ada perlindungan
+
+Kalau syarikat insurans atau takaful ahli PIDM gagal, kebanyakan manfaat dilindungi sehingga **RM500,000**. Manfaat perubatan dilindungi sepenuhnya. Tapi bahagian pelaburan dalam polisi berkaitan pelaburan tak termasuk bila polisi matang atau diserahkan.
+
+## Empat soalan sebelum tandatangan
+
+Pegawai yang Kak Ton jumpa tu jujur. Tak semua orang bernasib baik macam tu, jadi tanya sendiri:
+
+1. **Ini deposit atau pelaburan?** Minta jawapan yang jelas, bukan "lebih kurang sama".
+2. **Produk ni dilindungi PIDM?** Kalau ya, ia patut tertulis dalam dokumen produk.
+3. **Kalau nilai jatuh, siapa yang tanggung?**
+4. **Kalau saya perlukan duit bulan depan, boleh keluar tanpa rugi?**
+
+Duit kecemasan elok kekal dalam deposit yang dilindungi. Duit yang nak dilabur pula patut duit yang korang sanggup tengok turun naik, macam RM1,600 Kak Ton.
+
+## Ringkasan
+
+- PIDM melindungi deposit sehingga RM250,000 bagi setiap orang di setiap bank ahli.
+- Unit trust, saham, akaun emas dan kripto tak dilindungi, walaupun dibeli di bank.
+- Simpanan melebihi RM250,000 boleh diagihkan antara bank, atau antara akaun konvensional dan Islam.
+
+## Sumber
+
+- [PIDM: Soalan lazim Sistem Insurans Deposit](https://www.pidm.gov.my/my/general/faqs/deposit-insurance-system)
+- [PIDM: Apa yang dilindungi dan tidak dilindungi](https://www.pidm.gov.my/general/how-we-protect-you/dis)
+- [PIDM: Soalan lazim perlindungan takaful dan insurans](https://www.pidm.gov.my/general/faqs/takaful-insurance-benefits-protection-system)
