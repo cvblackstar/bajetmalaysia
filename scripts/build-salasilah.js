@@ -40,7 +40,7 @@ function plainText(html) {
 }
 
 function structuredData(html, { lang, file }) {
-  const url = `https://bajetmy.my/${file}`;
+  const url = `https://bajetmy.my/${file.replace(/\.html$/, '')}`;
   const faq = [...html.matchAll(/<details class="glass"><summary>(.*?)<\/summary>\s*<p>(.*?)<\/p>\s*<\/details>/gs)];
   if (!faq.length) throw new Error('salasilah.html.tmpl: no FAQ found');
   const data = {
