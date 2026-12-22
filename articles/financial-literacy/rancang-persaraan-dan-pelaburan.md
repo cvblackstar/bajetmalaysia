@@ -13,29 +13,53 @@ status: "published"
 
 # RM100 Sebulan Boleh Kalahkan RM200? Kisah Dina dan Kak Mas
 
-Waktu rehat, Dina tunjuk phone dia pada Kak Mas.
+"RM100 je sebulan. Macam tak ada apa kan?"
 
-"Saya baru set carum sendiri KWSP. RM100 sebulan. Macam tak ada apa kan?"
+Waktu rehat. Dina tunjuk phone dia pada Kak Mas. Dia baru set carum sendiri KWSP, setiap bulan.
 
-Dina 25 tahun. Gaji RM2,600, bersih lebih kurang RM2,300. Lepas sewa bilik, makan, motor dan duit untuk mak, tinggal RM180. RM100 tu lebih separuh daripada baki dia.
+Dina 25 tahun. Gaji bersih RM2,300. Sewa bilik RM550. Makan RM650. Motor dan minyak RM330. Bagi mak RM300. Bil telefon dan barang diri RM290.
+
+Tinggal RM180. Jadi RM100 tu lebih separuh baki dia.
 
 Kak Mas gelak kecil. Dia 40 tahun, dah 16 tahun kerja di pejabat yang sama.
 
-"Masa umur awak, Kak Mas cakap nak tunggu gaji naik dulu."
+"Masa umur awak, Kak Mas pun nak simpan. Tapi Kak Mas cakap, tunggu gaji naik dulu."
 
 "Lepas tu?"
 
 "Gaji naik. Kereta pun naik. Anak pun naik."
 
-Petang tu Kak Mas buka app KWSP sendiri. Dia set RM200 sebulan. Dua kali ganda Dina. Mesti boleh kejar, fikir dia.
+Dua-dua gelak. Tapi petang tu Kak Mas asyik teringat.
 
-Lepas tu dia buka kalkulator.
+Malam, lepas anak tidur, dia buka app KWSP. Lepas tolak rumah, kereta dan belanja dua anak, baki dia RM260 sebulan. Dia set RM200. Dua kali ganda Dina.
 
-Dia tengok nombor tu, tutup, buka balik.
+"Mesti boleh kejar."
 
-Esoknya ada secawan teh tarik atas meja Dina, dengan sticky note.
+Lepas tu dia buka kalkulator. Dua-dua simpan sampai umur 60. Pulangan 5% setahun.
 
-"Jangan berhenti."
+Dina, lebih kurang RM113,600.
+
+Dia, lebih kurang RM82,200.
+
+Dia kira sekali lagi. Sama juga.
+
+Dina bukan simpan lagi banyak. Dina cuma mula 15 tahun lagi awal.
+
+Kak Mas hampir nak batalkan. Lepas tu dia fikir, kalau tunggu lagi, tahun depan dia 41.
+
+Dia biarkan RM200 tu jalan.
+
+Esok pagi, ada secawan teh tarik atas meja Dina. Dengan sticky note.
+
+"Jangan berhenti. Walaupun gaji dah naik."
+
+Dina pergi cari Kak Mas di pantri. "Kenapa tiba-tiba ni?"
+
+"Malam tadi Kak Mas pun mula. RM200. Kalah juga dengan awak."
+
+Petang tu, ada sticky note di meja Kak Mas pula.
+
+"Kak Mas pun jangan berhenti."
 
 > **Nota:** Kisah ini rekaan. Kiraan contoh oleh Bajet MY.
 
