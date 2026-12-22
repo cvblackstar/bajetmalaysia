@@ -243,7 +243,7 @@
     "status": "published"
   },
   {
-    "title": "Snowball vs Avalanche: Cara Mana Paling Laju Habiskan Hutang?",
+    "title": "Bayar Hutang Mana Dulu? Kisah Farid dan Aina",
     "slug": "snowball-vs-avalanche-bayar-hutang",
     "path": "articles/debt/snowball-vs-avalanche-bayar-hutang.md",
     "category": "Hutang & Pinjaman",
@@ -254,13 +254,13 @@
       "Kad Kredit"
     ],
     "published": "2026-10-01",
-    "updated": "2026-10-01",
-    "description": "Dua kaedah popular untuk habiskan banyak hutang: snowball dan avalanche. Contoh kiraan sebenar, apa bezanya, dan kenapa jumlah bayaran tambahan lebih penting daripada kaedah.",
+    "updated": "2026-12-22",
+    "description": "Farid nak bayar hutang faedah paling tinggi, Aina nak yang paling kecil. Bezanya RM42 je. Kisah mereka, dan cara pilih antara snowball dan avalanche.",
     "calculator": "bayar-hutang",
     "status": "published"
   },
   {
-    "title": "Instalmen 0%: Kenapa Rasa Percuma, Tapi Sebenarnya Tak",
+    "title": "Instalmen 0%: Kisah Haziq dan Lima Barang “Je”",
     "slug": "instalmen-0-peratus-bukan-percuma",
     "path": "articles/debt/instalmen-0-peratus-bukan-percuma.md",
     "category": "Hutang & Pinjaman",
@@ -271,8 +271,8 @@
       "Yuran Pemprosesan"
     ],
     "published": "2026-10-01",
-    "updated": "2026-10-01",
-    "description": "Instalmen 0% nampak macam beli tanpa kos. Tapi ada yuran pemprosesan, risiko kadar faedah biasa bila terlewat bayar, dan satu kesan psikologi yang lebih besar.",
+    "updated": "2026-12-22",
+    "description": "Phone RM6,000, tapi RM167 sebulan je. Lepas lima barang 0% Installment, Haziq tak mampu bayar tayar RM180. Kisahnya, dan kos instalmen 0% yang jarang disebut.",
     "calculator": "bayar-hutang",
     "status": "published"
   },
