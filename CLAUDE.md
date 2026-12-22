@@ -8,6 +8,10 @@
 3. Instagram: **always carousel format** (multiple 1080×1080 slides), link-in-bio in caption.
 4. Threads: **multi-post thread (main post + chained replies)**, text-first — no infographic, no single long infodump.
 
+## Website infographics
+- One shared sticker style (cream background, bold black outlines, yellow highlight). Content lives in `scripts/build-infographics.js`; add an entry there and run `node scripts/build-infographics.js <name>` to write `assets/<name>-infographic.png`.
+- Keep it to the few numbers that matter, one source line, no emoji. Every number must match the article.
+
 ## Tone
 - Casual Bahasa Malaysia ("korang", "senang je"), plain and practical.
 - Minimal emoji — avoid emoji-bullet lists; use numbers/dashes instead.
