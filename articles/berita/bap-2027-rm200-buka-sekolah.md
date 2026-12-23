@@ -5,7 +5,7 @@ category: "Kos Sara Hidup"
 type: "berita"
 tags: ["BAP 2027", "Persekolahan", "Bantuan", "Bajet Keluarga"]
 published: "2026-12-22"
-updated: "2026-12-22"
+updated: "2026-12-23"
 author: "Bajet MY"
 description: "Bantuan Awal Persekolahan naik kepada RM200 seorang murid. Sekolah buka 4 Januari, tapi agihan bermula 10 dan 11 Januari. Ini cara rancang jurang seminggu tu."
 calculator: "monthly-budget"
@@ -13,6 +13,56 @@ status: "published"
 ---
 
 # BAP 2027 Naik RM200, Tapi Duit Masuk Selepas Sekolah Dibuka
+
+"Kasut Damia muat lagi, ibu."
+
+Damia cakap laju sangat. Mira pandang Zul.
+
+Sekolah buka 4 Januari. Malam tadi, lepas anak-anak masuk bilik, mereka berdua kira barang sekolah di meja dapur. Damia naik Tahun 5. Irfan Tahun 2.
+
+Baju RM200. Kasut RM120. Beg RM120. Baju sukan RM80. Buku dan alat tulis RM90.
+
+RM610.
+
+Gaji bersih Zul RM2,650. Mira ambil upah jahit, dapat RM600. Sewa RM800. Makan dan barang dapur RM950. Kereta dan motor RM620. Minyak dan bil RM400. Bagi mak RM150.
+
+Tinggal RM330.
+
+"Kan ada BAP?" tanya Mira. BAP tu bantuan sekolah, RM200 seorang anak.
+
+"Ada. RM400. Tapi paling awal 11 hari bulan. Sekolah dah buka seminggu."
+
+Mereka ingat anak-anak dah tidur.
+
+Jadi pagi tu, Mira suruh Damia pakai juga kasut lama dia. Dia tekan hujung kasut dengan ibu jari. Tak ada ruang langsung.
+
+"Sakit tak?"
+
+"Sikit." Damia tunduk. "Damia dengar ibu dengan ayah kira duit semalam."
+
+Dapur tu senyap.
+
+Zul duduk atas lantai, sebelah Damia. "Kasut Damia, ayah dah kira paling awal. Yang tu memang ada duit."
+
+Malam tu mereka tulis semula senarai, bahagi dua.
+
+Beli sekarang: kasut, baju sepasang seorang, buku dan alat tulis. RM310.
+
+Lepas dapat BAP: beg, baju lagi sepasang, baju sukan. RM300. Ada lebih RM100.
+
+Zul tampal senarai tu di peti ais.
+
+Esok pagi, masa nak keluar kerja, dia nampak ada tulisan baru di bawah sekali. Pensel. Tulisan Damia.
+
+"Kasut ayah."
+
+Zul pandang kasut kerja dia. Tapak depan dah ternganga. Dah dua bulan dia gam sendiri.
+
+Dia ingat tak ada siapa perasan.
+
+> **Nota:** Kisah ini rekaan. Harga barang sekadar contoh, dan tarikh serta kadar BAP daripada KPM.
+
+## Kenapa Zul kena bahagi dua?
 
 Berita baik untuk ibu bapa: **Bantuan Awal Persekolahan (BAP) naik daripada RM150 kepada RM200** seorang murid untuk sesi 2027.
 
@@ -66,18 +116,19 @@ Baju sekolah helai kedua dan ketiga, baju sukan, beg baru kalau yang lama masih 
 
 Buku tambahan, kelas tuisyen dan barang ikut trend. Tunggu cikgu beritahu apa yang betul-betul diperlukan.
 
-## Contoh untuk dua orang anak
+## Kiraan Zul dan Mira untuk dua orang anak
 
-Katakan jumlah barang sekolah korang RM700. Angka ini contoh sahaja, tukar ikut harga di tempat korang.
+Harga ini contoh sahaja, tukar ikut harga di tempat korang.
 
-| Bila | Jumlah |
-|---|---|
-| Sebelum sekolah buka | RM350 |
-| Selepas dapat BAP | RM350 |
-| Tolak BAP dua orang anak | RM400 |
-| **Duit sendiri keseluruhan** | **RM300** |
+| Bila | Apa | Jumlah |
+|---|---|---:|
+| Sebelum sekolah buka | Kasut RM120, baju RM100, buku dan alat tulis RM90 | RM310 |
+| Selepas dapat BAP | Beg RM120, baju RM100, baju sukan RM80 | RM300 |
+| Jumlah semua | | RM610 |
+| Tolak BAP dua orang anak | | RM400 |
+| **Duit sendiri keseluruhan** | | **RM210** |
 
-Yang penting di sini bukan jumlahnya, tapi masanya. Korang perlukan RM350 dahulu, bukan RM700.
+Yang penting di sini bukan jumlahnya, tapi masanya. Mereka ada RM330 bulan ni. RM610 memang tak lepas, tapi RM310 lepas. Bila BAP masuk, RM400 tu cukup untuk baki RM300, dan ada lebih RM100. Cukup untuk kasut ayah.
 
 ## Apa korang boleh buat sekarang
 
