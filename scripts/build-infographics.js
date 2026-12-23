@@ -164,6 +164,10 @@ const PAGES = {
   'faham-hutang': head('SEBELUM PINJAM', '5% boleh lebih mahal <mark>daripada 8%</mark>', 'Dua tawaran untuk pinjaman RM10,000, dua-dua lima tahun.')
     + box('Bandingkan betul-betul', table(['', 'Tawaran A', 'Tawaran B'], [['Kadar diiklankan', '5% flat', '8% baki berkurangan'], ['Tempoh', '5 tahun', '5 tahun'], ['Ansuran sebulan', 'RM208', 'RM203'], ['Jumlah dibayar', 'RM12,500', 'RM12,166'], ['Kadar sebenar', '~9.2%', '8%']]))
     + cards([['Tawaran A lebih mahal', 'RM334', 'walaupun kadar nampak lebih rendah', 'pk'], ['Mulai 1 Januari 2027', 'Tiada kadar flat', 'untuk pembiayaan peribadi baharu', 'gr']], 1) + note('Tanya kadar efektif setahun, dan jumlah semua sampai habis bayar.') + foot('BNM, kiraan contoh Bajet MY'),
+  'guna-nama': head('SEBELUM BAGI NAMA', 'Nama korang, <mark>hutang korang</mark>', 'Walaupun orang lain yang pandu kereta tu.')
+    + box('Kereta dilelong, hutang belum tentu habis', rows([['Baki pinjaman', 'RM80,000'], ['Kos tarik dan lelong', 'RM2,000'], ['Kereta dijual lelong', '- RM65,000']], ['Masih kena bayar', 'RM17,000']))
+    + box('Dah terlanjur bagi nama?', nums([['Semak dengan bank setiap bulan', 'Jangan tunggu dia beritahu'], ['Dia bayar korang, korang bayar bank', 'Baru nampak bila dia lambat'], ['Telefon bank awal', 'Sebaik saja satu bayaran tertinggal'], ['Pergi AKPK', 'Khidmat kaunseling percuma']]))
+    + note('Kalau dia berhenti bayar esok, korang mampu bayar semuanya sendiri?') + foot('SAYS, NCCC. Angka lelong ialah contoh'),
   'fail-apk': head('KAD JEMPUTAN PALSU', 'Kad kahwin <mark>tak perlu install</mark>', 'Fail .apk ialah aplikasi, walaupun nombor yang hantar tu korang kenal.')
     + cards([['Kad sebenar', '.jpg .png', 'gambar, terus nampak', 'gr'], ['Bukan kad', '.apk', 'minta korang install', 'pk']], 1)
     + box('Dah terlanjur install?', nums([['Mod pesawat', 'Pastikan WiFi pun tertutup'], ['Telefon bank', 'Guna telefon lain, minta sekat akaun'], ['Telefon 997', 'NSRC, 24 jam setiap hari'], ['Beritahu semua kenalan', 'Jangan buka fail daripada nombor korang'], ['Factory reset paling akhir', 'Selepas laporan dibuat, bukan sebelum']]))
