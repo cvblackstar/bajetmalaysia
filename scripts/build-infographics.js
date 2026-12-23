@@ -164,6 +164,10 @@ const PAGES = {
   'faham-hutang': head('SEBELUM PINJAM', '5% boleh lebih mahal <mark>daripada 8%</mark>', 'Dua tawaran untuk pinjaman RM10,000, dua-dua lima tahun.')
     + box('Bandingkan betul-betul', table(['', 'Tawaran A', 'Tawaran B'], [['Kadar diiklankan', '5% flat', '8% baki berkurangan'], ['Tempoh', '5 tahun', '5 tahun'], ['Ansuran sebulan', 'RM208', 'RM203'], ['Jumlah dibayar', 'RM12,500', 'RM12,166'], ['Kadar sebenar', '~9.2%', '8%']]))
     + cards([['Tawaran A lebih mahal', 'RM334', 'walaupun kadar nampak lebih rendah', 'pk'], ['Mulai 1 Januari 2027', 'Tiada kadar flat', 'untuk pembiayaan peribadi baharu', 'gr']], 1) + note('Tanya kadar efektif setahun, dan jumlah semua sampai habis bayar.') + foot('BNM, kiraan contoh Bajet MY'),
+  'fail-apk': head('KAD JEMPUTAN PALSU', 'Kad kahwin <mark>tak perlu install</mark>', 'Fail .apk ialah aplikasi, walaupun nombor yang hantar tu korang kenal.')
+    + cards([['Kad sebenar', '.jpg .png', 'gambar, terus nampak', 'gr'], ['Bukan kad', '.apk', 'minta korang install', 'pk']], 1)
+    + box('Dah terlanjur install?', nums([['Mod pesawat', 'Pastikan WiFi pun tertutup'], ['Telefon bank', 'Guna telefon lain, minta sekat akaun'], ['Telefon 997', 'NSRC, 24 jam setiap hari'], ['Beritahu semua kenalan', 'Jangan buka fail daripada nombor korang'], ['Factory reset paling akhir', 'Selepas laporan dibuat, bukan sebelum']]))
+    + note('Kalau telefon tanya nak benarkan ke tak, berhenti dan tanya orang dulu.') + foot('Polis Selangor, NSRC, Polis Singapura'),
   'semak-scam': head('SEBELUM HANTAR DUIT', 'Tiada dalam senarai amaran <mark>belum tentu selamat</mark>', 'Scammer boleh guna nama baru, atau pinjam nama syarikat sebenar.')
     + box('Tiga semakan', nums([['Semak lesen', 'Investment Checker, Suruhanjaya Sekuriti'], ['Hubungi syarikat sendiri', 'Guna nombor di laman rasmi, bukan dalam mesej'], ['Semak akaun penerima', 'Semak Mule PDRM. Akaun peribadi? Berhenti']]))
     + cards([['Kes pada 2025', '66,204', 'naik 87%', 'bl'], ['Kerugian 2025', 'RM2.97 bilion', 'scam dalam talian', 'pk']], 1)
