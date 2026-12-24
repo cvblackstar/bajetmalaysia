@@ -448,18 +448,19 @@ KR.kafeScene = (function () {
   function clear() { Object.keys(people).forEach(drop); }
 
   function portrait(id, g) {                         // head and shoulders of a worker or a regular
-    var p = staff[id], who = S.regular(id);
+    var p = staff[id], who = id.look ? id : S.regular(id);
     if (who) p = KR.models.make(who.seed, 'common', who.look);
     p.position.set(0, 0, 0); p.rotation.y = 0.12; p.visible = true; g.add(p); KR.models.animate(p, false, 0.01); g.updateMatrixWorld(true);
   }
-  // One model on a clear background, as a data URL (used by tools/kafe_icons.cjs to draw the icons).
+  // One model on a clear background, as a data URL (used by tools/kafe_icons.cjs and
+  // bandar_icons.cjs). id = a dish, ingredient, equipment, worker or regular, or { look, seed } for anyone else.
   function icon(id) {
     var r = new T.WebGLRenderer({ antialias: true, alpha: true, preserveDrawingBuffer: true }), s = new T.Scene(), g = new T.Group(), c = new T.OrthographicCamera(-1, 1, 1, -1, 0.1, 50);
     r.setSize(256, 256); s.add(new T.HemisphereLight(0xffffff, 0xd9b48a, 1.9)); var d = new T.DirectionalLight(0xffffff, 1.9); d.position.set(-2, 5, 4); s.add(d);
     s.add(g);
     if (DISH[id] || RAW[id]) (DISH[id] || RAW[id])(g);
     else { portrait(id, g); }
-    var b = staff[id] || S.regular(id) ? new T.Box3(new T.Vector3(-0.66, 0.84, -0.4), new T.Vector3(0.66, 2.16, 0.4)) : new T.Box3().setFromObject(g), m = b.getCenter(new T.Vector3()), q = b.getSize(new T.Vector3()), R = Math.max(q.x, q.z * 0.8 + q.y * 0.55, q.y) * 0.56;
+    var b = staff[id] || id.look || S.regular(id) ? new T.Box3(new T.Vector3(-0.66, 0.84, -0.4), new T.Vector3(0.66, 2.16, 0.4)) : new T.Box3().setFromObject(g), m = b.getCenter(new T.Vector3()), q = b.getSize(new T.Vector3()), R = Math.max(q.x, q.z * 0.8 + q.y * 0.55, q.y) * 0.56;
     Object.assign(c, { left: -R, right: R, top: R, bottom: -R }); c.position.set(m.x + 1, m.y + 3.4, m.z + 4); c.lookAt(m); c.updateProjectionMatrix();
     r.render(s, c); var url = r.domElement.toDataURL('image/webp', 0.9); r.dispose(); return url;
   }

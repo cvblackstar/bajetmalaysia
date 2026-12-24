@@ -34,15 +34,16 @@ KR.regions = (function () {
     function card(n, icon, name, desc, state, foot) {
       return '<div class="region ' + state + '"><div class="rnum">' + n + '</div><div class="uicon">' + icon + '</div><div class="rbody"><h4>' + t(name) + '</h4><p>' + desc + '</p></div><div class="rfoot">' + foot + '</div></div>';
     }
+    function pic(p) { return '<img class="sprite sticker" alt="" src="stickers/' + p + '.webp">'; }
     var hereTag = '<strong class="pos">' + t('Korang di sini') + '</strong>';
     box.innerHTML = '<h2>' + t('Peta perniagaan') + '</h2>' +
-      card(1, KR.art.upgrade('rak'), 'Kedai Runcit', t('Kedai pertama di taman.'), 'open',
+      card(1, pic('bandar/kedai'), 'Kedai Runcit', t('Kedai pertama di taman.'), 'open',
         here === 'kedai' ? hereTag : '<a class="btn primary" href="index.html">' + t('Pergi') + '</a>') +
-      card(2, '<img class="sprite sticker" alt="" src="stickers/kafe/kopio.webp">', 'Kafe', t('Jual makanan dan minuman. Pelanggan duduk makan.'), open || ready ? 'open' : 'locked',
+      card(2, pic('bandar/kafe'), 'Kafe', t('Jual makanan dan minuman. Pelanggan duduk makan.'), open || ready ? 'open' : 'locked',
         here === 'kafe' ? hereTag : open ? '<a class="btn primary" href="kafe.html">' + t('Pergi') + '</a>'
           : ready ? '<button class="btn primary" id="openKafeBtn"' + (canOpen(shop) ? '' : ' disabled') + '>' + t('Buka RM{p}', { p: p.toLocaleString('en-MY') }) + '</button>'
           : '<small>' + t('Buka bila duit dan simpanan cukup RM{v}.', { v: KR.config.expandAt.toLocaleString('en-MY') }) + '</small>') +
-      card(3, KR.art.upgrade('ssm'), 'Bandar', t('Jadi CEO dan urus banyak francais.'), city ? 'open' : 'locked',
+      card(3, pic('bandar/pusat'), 'Bandar', t('Jadi CEO dan urus banyak francais.'), city ? 'open' : 'locked',
         here === 'bandar' ? hereTag : city ? '<a class="btn primary" href="bandar.html">' + t('Pergi') + '</a>' : '<small>' + t('Buka bila semua sasaran kafe tercapai.') + '</small>') +
       (ready ? '<p class="hint">' + t('Kos ini termasuk ubah suai kafe RM{a}{m}. Kafe mula dengan modal sendiri RM{c}, dan baki duit kekal di kedai runcit.', {
         a: K.openCost.toLocaleString('en-MY'), m: p > K.openCost ? t(' dan Pengurus Kedai untuk jaga kedai runcit') : '', c: K.startCash.toLocaleString('en-MY') }) + '</p>' : '') +

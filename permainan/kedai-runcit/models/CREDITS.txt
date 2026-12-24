@@ -10,6 +10,9 @@ Cars: sedan, taxi, suv, truck, delivery, truck-flat, ambulance, box. Packed into
 Cafe (models/env/kafe_furniture.glb, kafe_food.glb): Kenney (www.kenney.nl) "Furniture Pack" and "Food Kit", CC0 1.0 public domain.
 Packed with tools/pack_obj.mjs and tools/pack_kenney.mjs. Local dishes (nasi lemak, teh tarik and others) are built in js/kafe/scene.js.
 The cafe's icons (stickers/kafe/) are pictures of these models and of the characters above, drawn by tools/kafe_icons.cjs.
+City (models/env/bandar_*.glb): Kenney (www.kenney.nl) "City Kit Commercial 2.1", "City Kit Suburban 2.0", "Train Kit", "Coaster Kit" and "Watercraft Kit", CC0 1.0 public domain.
+Packed with tools/pack_kenney.mjs. The university, factories, Ferris wheel, station and franchise shops are built in js/bandar/scene.js.
+The city's icons and manager portraits (stickers/bandar/) are pictures of these models, drawn by tools/bandar_icons.cjs.
 
 Fonts (fonts/)
 - Nunito, Copyright 2014 The Nunito Project Authors, SIL Open Font License 1.1 (fonts/OFL-Nunito.txt)
