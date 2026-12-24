@@ -164,6 +164,21 @@ const PAGES = {
   'faham-hutang': head('SEBELUM PINJAM', '5% boleh lebih mahal <mark>daripada 8%</mark>', 'Dua tawaran untuk pinjaman RM10,000, dua-dua lima tahun.')
     + box('Bandingkan betul-betul', table(['', 'Tawaran A', 'Tawaran B'], [['Kadar diiklankan', '5% flat', '8% baki berkurangan'], ['Tempoh', '5 tahun', '5 tahun'], ['Ansuran sebulan', 'RM208', 'RM203'], ['Jumlah dibayar', 'RM12,500', 'RM12,166'], ['Kadar sebenar', '~9.2%', '8%']]))
     + cards([['Tawaran A lebih mahal', 'RM334', 'walaupun kadar nampak lebih rendah', 'pk'], ['Mulai 1 Januari 2027', 'Tiada kadar flat', 'untuk pembiayaan peribadi baharu', 'gr']], 1) + note('Tanya kadar efektif setahun, dan jumlah semua sampai habis bayar.') + foot('BNM, kiraan contoh Bajet MY'),
+  'jumpa-duit': head('JUMPA DUIT TERCICIR', 'Boleh <mark>simpan</mark> ke?', 'Kutip untuk pulangkan, tak salah. Guna macam duit sendiri, boleh jadi kesalahan.')
+    + box('Buat ini dulu', nums([['Kira dengan seorang saksi', 'Catat jumlah, tempat dan masa'], ['Tanya orang sekitar', 'Jangan sebut jumlahnya. Biar tuannya yang beritahu'], ['Semak CCTV cepat-cepat', 'Rakaman lama boleh terpadam'], ['Tuannya tak dijumpai?', 'Serahkan di balai polis, dan minta salinan laporan']]))
+    + note('Kalau disabitkan: penjara enam bulan hingga lima tahun, sebatan, dan boleh didenda.') + foot('Kanun Keseksaan, Seksyen 403'),
+  'tunai-di-rumah': head('SIMPAN DI MANA?', 'Duit <mark>di rumah</mark> atau di bank?', 'Tunai di rumah cepat dicapai. Tapi kalau rumah terbakar, semuanya boleh hilang.')
+    + box('Kalau jadi ini', table(['', 'Di rumah', 'Di bank'], [['Kebakaran atau banjir', 'Boleh hilang', 'Selamat'], ['Rumah dipecah masuk', 'Boleh hilang', 'Selamat'], ['Bank gagal', 'Tak terjejas', 'Dilindungi hingga RM250,000']]))
+    + box('Contoh bahagikan RM20,000', rows([['Tunai di rumah, seminggu belanja', 'RM600'], ['Akaun simpanan, untuk kecemasan', 'RM6,600'], ['Simpanan tetap, untuk anak belajar', 'RM12,800']], ['Jumlah', 'RM20,000']))
+    + note('Duit dah terbakar? Jangan buang. Bawa ke bank dulu.') + foot('PIDM, New Straits Times. Contoh untuk belanja RM2,400 sebulan'),
+  'resit-palsu': head('UNTUK PENIAGA', 'Resit ada. <mark>Duit ada ke?</mark>', 'Resit di telefon pelanggan cuma gambar, dan gambar boleh diedit.')
+    + box('Mana satu bukti duit dah masuk?', rows([['Resit di telefon pelanggan', 'Bukan bukti'], ['Notifikasi "request for money"', 'Bukan bayaran'], ['Bunyi soundbox kedai', 'Bukti'], ['Rekod dalam akaun kedai', 'Bukti']]))
+    + box('Berapa kena jual untuk tampung rugi?', rows([['Rugi', 'RM780'], ['Untung kasar (contoh)', '10%']], ['Kena jual', 'RM7,800']))
+    + note('Duit masuk dulu, baru barang keluar.') + foot('The Vibes, RinggitPlus'),
+  'simpan-beli-rumah': head('SIMPAN SIKIT-SIKIT', 'Berapa lama nak kumpul <mark>RM72,500?</mark>', 'Harga rumah Kak Salmah. Belum masuk faedah atau dividen.')
+    + cards([['RM200 sebulan', '30 tahun', 'dan 3 bulan'], ['RM300 sebulan', '20 tahun', 'dan 2 bulan'], ['RM500 sebulan', '12 tahun', 'dan 1 bulan'], ['RM1,000 sebulan', '6 tahun', 'dan 1 bulan']])
+    + box('Tak mampu RM500? Naikkan setiap tahun', rows([['Tahun 1', 'RM100 sebulan'], ['Tahun 2', 'RM150 sebulan'], ['Tahun 3', 'RM200 sebulan'], ['Tahun 4', 'RM250 sebulan'], ['Tahun 5', 'RM300 sebulan']], ['Lepas 5 tahun', 'RM12,000']))
+    + foot('The Star, kiraan sendiri'),
   'semak-tuan-rumah': head('SEBELUM BAYAR DEPOSIT SEWA', 'Dia <mark>memang tuan rumah</mark> ke?', 'Orang yang boleh buka pintu rumah tak semestinya pemilik. Semak empat benda ni dulu.')
     + box('Semak sebelum bayar', nums([['Nama pada geran atau bil cukai taksiran', 'Mesti sama dengan nama pada MyKad dia'], ['Nombor REN, kalau dia ejen', 'Cari di laman LPPEH, status mesti aktif'], ['Nama pada akaun bank', 'Sama dengan pemilik atau agensi, dan semak di Semak Mule'], ['Rumah dan perjanjian', 'Tengok rumah dan tandatangan dulu, baru bayar']]))
     + note('Dia marah atau suruh cepat bayar? Jangan bayar.') + foot('The Star, Utusan Malaysia, PDRM'),

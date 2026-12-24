@@ -1,5 +1,53 @@
 [
   {
+    "title": "Jumpa RM980 Depan Kedai: Boleh Simpan Ke? Kisah Uncle Lim",
+    "slug": "jumpa-duit-tercicir-boleh-simpan",
+    "path": "articles/financial-literacy/jumpa-duit-tercicir-boleh-simpan.md",
+    "category": "Keselamatan Kewangan",
+    "tags": ["Duit Tercicir", "Undang-undang", "Peniaga Kecil", "Kisah Benar"],
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "description": "Uncle Lim jumpa RM980 depan kedai dia dan cari tuannya guna CCTV. Apa undang-undang kata kalau korang jumpa duit, dan apa nak buat kalau korang yang hilang.",
+    "calculator": "",
+    "status": "published"
+  },
+  {
+    "title": "RM20,000 Hangus Dalam Kebakaran: Berapa Tunai Patut Ada di Rumah?",
+    "slug": "simpan-duit-tunai-di-rumah",
+    "path": "articles/savings/simpan-duit-tunai-di-rumah.md",
+    "category": "Bajet & Simpanan",
+    "tags": ["Simpanan", "Tunai", "Dana Kecemasan", "PIDM", "Kisah Benar"],
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "description": "Abang Azman simpan RM20,000 di rumah lebih 10 tahun, dan semuanya hangus. Berapa tunai yang patut ada di rumah, dan apa nak buat dengan duit yang terbakar.",
+    "calculator": "emergency-fund",
+    "status": "published"
+  },
+  {
+    "title": "Resit Kata Berjaya, RM780 Tak Masuk: Cara Peniaga Semak Bayaran",
+    "slug": "resit-palsu-peniaga-semak-duit-masuk",
+    "path": "articles/financial-literacy/resit-palsu-peniaga-semak-duit-masuk.md",
+    "category": "Keselamatan Kewangan",
+    "tags": ["Resit Palsu", "DuitNow QR", "Peniaga Kecil", "Scam", "Kisah Benar"],
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "description": "Shima tengok resit transfer RM780 dan lepaskan barang. Duit tu tak pernah masuk. Apa maksud \"request for money\", dan cara peniaga pastikan bayaran betul-betul diterima.",
+    "calculator": "",
+    "status": "published"
+  },
+  {
+    "title": "Mula Simpan Umur 19, Beli Rumah Tunai: Kisah Kak Salmah",
+    "slug": "simpan-rm500-sebulan-beli-rumah",
+    "path": "articles/property/simpan-rm500-sebulan-beli-rumah.md",
+    "category": "Rumah & Hartanah",
+    "tags": ["Beli Rumah", "Simpanan", "Rumah Mampu Milik", "OKU", "Kisah Benar"],
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "description": "Kak Salmah simpan sekurang-kurangnya RM500 sebulan dan beli rumah RM72,500 secara tunai. Berapa lama kalau korang simpan RM200, RM300 atau RM500 sebulan?",
+    "calculator": "kos-beli-rumah",
+    "status": "published"
+  },
+  {
     "title": "Dah Bayar Deposit, Rupanya Bukan Tuan Rumah: Kisah Kak Norma",
     "slug": "semak-tuan-rumah-sebelum-bayar-deposit",
     "path": "articles/property/semak-tuan-rumah-sebelum-bayar-deposit.md",
