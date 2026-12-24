@@ -58,21 +58,31 @@
       <div class="weather card" id="weather"></div>
       <div class="forecast card" id="forecast"></div>
     </div>
+    <div id="news" class="news"></div>
     <div class="tabs" role="tablist">
       <button class="tab active" data-tab="menu" data-i18n>Menu &amp; Harga</button>
       <button class="tab" data-tab="bahan" data-i18n>Bahan</button>
-      <button class="tab" data-tab="meja" data-i18n>Meja</button>
+      <button class="tab" data-tab="naik" data-i18n>Naik Taraf</button>
+      <button class="tab" data-tab="tetap" data-i18n>Pelanggan</button>
       <button class="tab" data-tab="rekod" data-i18n>Rekod</button>
     </div>
     <div class="tab-panel" id="tab-menu">
       <p class="hint" data-i18n>Pilih hidangan untuk hari ini dan tetapkan harga. Lebih mahal dari harga biasa, lebih ramai yang menolak.</p>
+      <p class="hint"><strong id="menuCount"></strong></p>
+      <div id="combo" class="combo card"></div>
       <div id="dishes" class="products"></div>
     </div>
     <div class="tab-panel hidden" id="tab-bahan">
       <p class="hint" data-i18n>Beli bahan untuk hari ini. Satu hidangan guna satu bahagian setiap bahan.</p>
       <div id="ingredients" class="products"></div>
     </div>
-    <div class="tab-panel hidden" id="tab-meja"><div id="tablePanel"></div></div>
+    <div class="tab-panel hidden" id="tab-naik">
+      <h3 class="sub-title" data-i18n>Pekerja</h3>
+      <div id="staffPanel" class="upgrades"></div>
+      <h3 class="sub-title" data-i18n>Peralatan dan keselesaan</h3>
+      <div id="gearPanel" class="upgrades"></div>
+    </div>
+    <div class="tab-panel hidden" id="tab-tetap"><div id="regulars" class="card"></div></div>
     <div class="tab-panel hidden" id="tab-rekod">
       <div id="records" class="card"></div>
       <div class="settings">
@@ -90,6 +100,11 @@
 
   <section id="dayView" class="phase hidden">
     <div class="scene is3d" id="scene"><div class="clock" id="clock">8:00 pagi</div><div id="walkers"></div></div>
+    <div class="helpbar">
+      <button class="btn small" id="bantuBtn" type="button"></button>
+      <button class="btn small" id="kuihBtn" type="button"></button>
+      <span class="live-note" id="liveNote" role="status"></span>
+    </div>
     <div class="live">
       <div class="stat"><span data-i18n>Pelanggan</span><strong id="liveCust">0</strong></div>
       <div class="stat"><span data-i18n>Menunggu</span><strong id="liveWait">0</strong></div>
@@ -112,9 +127,11 @@
       <li data-i18n>Pilih menu dan harga.</li>
       <li data-i18n>Beli bahan. Roti dan ayam cepat rosak.</li>
       <li data-i18n>Buka kafe. Tukang masak buat satu hidangan pada satu masa, jadi hidangan yang lama dimasak buat orang menunggu.</li>
+      <li data-i18n>Simpan duit untuk peralatan dan pekerja. Hidangan baru yang lebih untung akan terbuka.</li>
     </ol>
     <button class="btn primary" id="introBtn" data-i18n>Jom mula</button>
   </div></div>
+  <div class="modal hidden" id="wonModal"><div class="modal-box" id="wonBox"></div></div>
   <div class="modal hidden" id="closedModal"><div class="modal-box">
     <h2 data-i18n>Kafe belum dibuka</h2>
     <p id="closedText"></p>

@@ -6,7 +6,7 @@ const { chromium } = require('playwright'), fs = require('fs'), path = require('
   const b = await chromium.launch({ args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader'] }), p = await b.newPage();
   await p.goto(process.argv[2]);
   await p.evaluate(() => KR.kafeScene.load());
-  const ids = await p.evaluate(() => KR.kafeConfig.dishes.concat(KR.kafeConfig.ingredients).map((x) => x.id).concat('meja'));
+  const ids = await p.evaluate(() => { const C = KR.kafeConfig; return [].concat(C.dishes, C.ingredients, C.staff, C.regulars, C.gear).map((x) => x.id).concat('meja', 'aisbox'); });
   for (const id of ids) fs.writeFileSync(path.join(out, id + '.webp'), Buffer.from((await p.evaluate((i) => KR.kafeScene.icon(i), id)).split(',')[1], 'base64'));
   console.log('wrote', ids.length, 'icons'); await b.close();
 })();

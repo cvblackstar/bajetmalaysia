@@ -9,7 +9,7 @@ Food: soda-bottle, loaf, chinese, egg, popsicle, candy-bar, soda-can, bag, bottl
 Cars: sedan, taxi, suv, truck, delivery, truck-flat, ambulance, box. Packed into one file per kit (each model a named node) with tools/pack_kenney.mjs (glTF-Transform: dedup, weld, quantize).
 Cafe (models/env/kafe_furniture.glb, kafe_food.glb): Kenney (www.kenney.nl) "Furniture Pack" and "Food Kit", CC0 1.0 public domain.
 Packed with tools/pack_obj.mjs and tools/pack_kenney.mjs. Local dishes (nasi lemak, teh tarik and others) are built in js/kafe/scene.js.
-The cafe's icons (stickers/kafe/) are pictures of these models, drawn by tools/kafe_icons.cjs.
+The cafe's icons (stickers/kafe/) are pictures of these models and of the characters above, drawn by tools/kafe_icons.cjs.
 
 Fonts (fonts/)
 - Nunito, Copyright 2014 The Nunito Project Authors, SIL Open Font License 1.1 (fonts/OFL-Nunito.txt)

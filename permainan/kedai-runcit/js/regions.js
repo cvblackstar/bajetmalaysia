@@ -5,6 +5,9 @@ window.KR = window.KR || {};
 KR.regions = (function () {
   var t = KR.i18n.t, K = KR.kafeConfig;
   function kafeOpen() { return !!KR.platform.storage.load(K.saveKey); }
+  // The city (region 3) opens once the cafe has reached its goals. It has its own save, made on the first visit.
+  var CITY = 'kedaiRuncit.bandar.v1';
+  function cityOpen(kafe) { var k = kafe || KR.platform.storage.load(K.saveKey); return !!(k && k.won) || !!KR.platform.storage.load(CITY); }
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return '&#' + c.charCodeAt(0) + ';'; }); }
 
   // What opening the cafe costs this player: the renovation, plus a manager if the shop has none yet.
@@ -23,8 +26,9 @@ KR.regions = (function () {
     return KR.platform.storage.save(K.saveKey, KR.kafeSim.fresh());
   }
 
-  // here = 'kedai' or 'kafe'; shop = the grocery shop's state when we're there
-  function map(here, shop) {
+  // here = 'kedai', 'kafe' or 'bandar'; state = that place's save
+  function map(here, state) {
+    var shop = here === 'kedai' ? state : null, city = cityOpen(here === 'kafe' ? state : null);
     var box = document.getElementById('mapBox'), open = kafeOpen();
     var ready = shop && !open && shop.celebrated, p = ready ? price(shop) : 0;
     function card(n, icon, name, desc, state, foot) {
@@ -38,7 +42,8 @@ KR.regions = (function () {
         here === 'kafe' ? hereTag : open ? '<a class="btn primary" href="kafe.html">' + t('Pergi') + '</a>'
           : ready ? '<button class="btn primary" id="openKafeBtn"' + (canOpen(shop) ? '' : ' disabled') + '>' + t('Buka RM{p}', { p: p.toLocaleString('en-MY') }) + '</button>'
           : '<small>' + t('Buka bila duit dan simpanan cukup RM{v}.', { v: KR.config.expandAt.toLocaleString('en-MY') }) + '</small>') +
-      card(3, KR.art.upgrade('ssm'), 'Bandar', t('Jadi CEO dan urus banyak francais.'), 'locked', '<small>' + t('Akan datang') + '</small>') +
+      card(3, KR.art.upgrade('ssm'), 'Bandar', t('Jadi CEO dan urus banyak francais.'), city ? 'open' : 'locked',
+        here === 'bandar' ? hereTag : city ? '<a class="btn primary" href="bandar.html">' + t('Pergi') + '</a>' : '<small>' + t('Buka bila semua sasaran kafe tercapai.') + '</small>') +
       (ready ? '<p class="hint">' + t('Kos ini termasuk ubah suai kafe RM{a}{m}. Kafe mula dengan modal sendiri RM{c}, dan baki duit kekal di kedai runcit.', {
         a: K.openCost.toLocaleString('en-MY'), m: p > K.openCost ? t(' dan Pengurus Kedai untuk jaga kedai runcit') : '', c: K.startCash.toLocaleString('en-MY') }) + '</p>' : '') +
       '<p class="hint">' + t('Setiap tempat ada simpanan sendiri. Hari hanya berjalan di tempat yang korang sedang main.') + '</p>' +
@@ -47,5 +52,5 @@ KR.regions = (function () {
   }
   function close() { document.getElementById('mapModal').classList.add('hidden'); }
 
-  return { kafeOpen: kafeOpen, price: price, canOpen: canOpen, openKafe: openKafe, map: map, close: close, esc: esc };
+  return { kafeOpen: kafeOpen, cityOpen: cityOpen, CITY: CITY, price: price, canOpen: canOpen, openKafe: openKafe, map: map, close: close, esc: esc };
 })();

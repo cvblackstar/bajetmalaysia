@@ -435,3 +435,14 @@ a.btn { display: inline-block; text-decoration: none; text-align: center; }
 .notice { background: #fff1cc; border-radius: 10px; padding: 9px 12px; font-weight: 700; margin: 10px 0 0; }
 @media (max-width: 520px) { .kgoals { grid-template-columns: 1fr; } .region { grid-template-columns: 26px 1fr; } .region .uicon { display: none; } .region .rfoot { grid-column: 2; text-align: left; max-width: none; } .kafe .open-bar { gap: 8px; padding: 10px; } .kafe .open-bar .btn { padding: 10px 12px; font-size: 14px; } .kafe .open-bar strong { font-size: 15px; } .kafe .product .controls { grid-column: 1 / 4; gap: 6px; } .kafe .product .picon { grid-row: auto; align-self: start; } .kafe .controls .btn.small { padding: 5px 8px; } }
 .kafe .report-row { gap: 10px; } .kafe .report-row span:last-child { text-align: right; } .kafe .report-row small { white-space: nowrap; }
+.news { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 8px; margin-top: 10px; }
+.news .letter { margin: 0; } .news .row { display: flex; gap: 6px; margin-top: 8px; }
+.letter.offer { border-left-color: #b06ce0; background: #fcf7ff; } .letter.goalcard { border-left-color: var(--green); background: #f3faf5; }
+.news .btn.primary.small { width: auto; }
+.combo { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; justify-content: space-between; margin-bottom: 8px; padding: 10px 12px; }
+.combo.hidden { display: none; } .combo p { margin: 2px 0 0; font-size: 13px; color: var(--muted); } .combo p b { color: var(--green-d); }
+.combo-pick { display: flex; flex-wrap: wrap; gap: 6px; } .combo select { font: inherit; font-size: 13px; padding: 5px 8px; border: 1px solid var(--line); border-radius: 8px; background: #fff; max-width: 150px; }
+.product.shut { opacity: .7; }
+.kafe .regular { grid-template-columns: 44px 1fr auto; } .kafe .regular .ic { width: 42px; height: 42px; } .kafe #regulars h3 { margin: 0; }
+.helpbar { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-top: 8px; } .live-note { font-size: 13px; font-weight: 700; color: var(--green-d); }
+.upgrade .btn.small { align-self: flex-start; }
