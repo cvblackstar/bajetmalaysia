@@ -218,6 +218,7 @@ KR.kafeSim = (function () {
   //   enter > queue > order > (toseat > wait | pickup) > eat > leave, or away (walked past, line too long)
   function begin(s) {
     var T = s.today, r = rng(T.seed), list = [];
+    T.actions = T.actions || [];
     C.bands.forEach(function (b) {
       var n = b.rate * (b.to - b.from) * traffic(s, b.id, T.weather), count = Math.floor(n) + (r() < n % 1 ? 1 : 0);
       for (var i = 0; i < count; i++) list.push({ at: (b.from + r() * (b.to - b.from) - C.openHour) * 60, band: b.id });
