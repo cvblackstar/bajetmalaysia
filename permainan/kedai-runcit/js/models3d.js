@@ -57,9 +57,10 @@ KR.models = (function () {
     };
   }
 
-  function load(THREE) {
+  // names: only load these models (the cafe uses fewer); leave out for all of them.
+  function load(THREE, names) {
     T = THREE;
-    var names = [].concat(TIERS.common, TIERS.rare, TIERS.unique);
+    names = names || [].concat(TIERS.common, TIERS.rare, TIERS.unique);
     return Promise.all([import('../vendor/GLTFLoader.js'), import('../vendor/SkeletonUtils.js')]).then(function (mods) {
       SU = mods[1];
       var loader = new mods[0].GLTFLoader();

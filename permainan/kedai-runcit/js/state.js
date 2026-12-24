@@ -33,6 +33,7 @@ KR.state = (function () {
       today: null,         // a day in progress (see sim.openDay)
       managerOn: true,     // the store manager runs the day (once hired)
       celebrated: false,   // the RM7,500 celebration has been shown
+      branch: 0,           // RM put into opening the cafe (region 2)
       events: [],          // events so far: { id, from, to, seen } (see sim events)
       rolledDay: 0,        // the day today's events were rolled (so a reload doesn't roll again)
       seenIntro: false

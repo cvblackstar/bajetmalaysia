@@ -434,14 +434,14 @@ KR.ui = (function () {
     $('reportModal').classList.remove('hidden');
   }
 
-  // Cash + bank reached RM7,500: celebrate, and offer a second branch (coming in a later update).
+  // Cash + bank reached RM7,500: celebrate, and offer the cafe (region 2, see regions.js).
   function celebrate(s) {
     $('reportBox').innerHTML =
       '<h2>' + t('Tahniah, tauke!') + '</h2>' +
       '<div class="big-stars">' + starsHtml(3) + '</div>' +
       '<p>' + t('Duit dan simpanan korang dah capai {v} pada hari {d}. Kedai runcit kecil ni dah jadi perniagaan sebenar!', { v: rm0(s.cash + S.bank(s).balance), d: s.day }) + '</p>' +
-      '<p class="hint">' + t('Langkah seterusnya: buka cawangan baru di jalan yang lebih sibuk, dengan barang jualan baru. Pengurus Kedai boleh jaga kedai ini untuk korang.') + '</p>' +
-      '<button class="btn primary wide" id="expandBtn" disabled>' + t('Buka cawangan baru (akan datang)') + '</button>' +
+      '<p class="hint">' + t(KR.regions.kafeOpen() ? 'Setiap tempat ada simpanan sendiri. Hari hanya berjalan di tempat yang korang sedang main.' : 'Langkah seterusnya: buka kafe sendiri. Pengurus Kedai akan jaga kedai runcit ini untuk korang.') + '</p>' +
+      (KR.regions.kafeOpen() ? '' : '<button class="btn primary wide" id="expandBtn">' + t('Buka kafe') + '</button><p class="hint">' + t('Buka kemudian dari butang Peta di atas pun boleh.') + '</p>') +
       '<button class="btn wide" id="celebrateOk">' + t('Teruskan berniaga') + '</button>';
     $('reportModal').classList.remove('hidden');
   }
