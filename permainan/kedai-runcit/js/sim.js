@@ -555,7 +555,7 @@ KR.sim = (function () {
   function shopValue(s) {
     var stock = C.products.reduce(function (t, p) { return t + s.stock[p.id] * baseCost(s, p); }, 0);
     var ups = ownedLevels(s).reduce(function (t, l) { return t + l.price; }, 0);
-    return round2(s.cash + stock + ups + bank(s).balance);
+    return round2(s.cash + stock + ups + bank(s).balance + (s.branch || 0));     // branch = paid to open the cafe
   }
 
   function starsFor(value) {

@@ -255,5 +255,8 @@ KR.i18n = (function () {
 
   function set(l) { lang = l === 'en' ? 'en' : 'ms'; KR.platform.storage.save(KEY, lang); apply(); }
 
-  return { t: t, apply: apply, set: set, lang: function () { return lang; } };
+    // Other regions bring their own translations.
+  function add(map) { Object.assign(EN, map); }
+
+  return { t: t, add: add, apply: apply, set: set, lang: function () { return lang; } };
 })();

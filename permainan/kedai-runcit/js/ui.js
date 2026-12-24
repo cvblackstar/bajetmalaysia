@@ -309,7 +309,7 @@ KR.ui = (function () {
         '<div class="big-num' + (B.balance < 0 ? ' neg' : '') + '">' + rm(B.balance) + '</div>' +
         (B.balance < 0 ? '<p class="hint">' + t('Korang mula dengan pinjaman bank {v} tanpa faedah. Simpan duit di sini untuk bayar balik. Simpanan mula dapat pulangan bila baki lebih dari RM0.', { v: rm0(C.startLoan) }) + '</p>' : '') +
         '<p class="hint">' + t('Pulangan {p}% sehari atas baki dalam bank, dibayar setiap malam. Jumlah dapat setakat ini: {e}.', { p: +(rate * 100).toFixed(2), e: rm(B.earned || 0) }) + '</p>' +
-        (B.balance ? '<p class="hint">' + t('Malam ini dijangka dapat {v}.', { v: rm(S.round2(B.balance * rate)) }) + '</p>' : '') +
+        (B.balance > 0 ? '<p class="hint">' + t('Malam ini dijangka dapat {v}.', { v: rm(S.round2(B.balance * rate)) }) + '</p>' : '') +
       '</div></div>' +
       '<div class="card"><h4>' + t(B.balance < 0 ? 'Bayar balik / simpan' : 'Simpan') + ' <small>' + t('(duit boleh simpan: {v})', { v: rm(free) }) + '</small></h4><div class="bank-btns">' + btns('in', free) + '</div>' +
       '<h4>' + t('Keluarkan') + '</h4><div class="bank-btns">' + btns('out', Math.max(0, B.balance)) + '</div>' +
@@ -434,14 +434,14 @@ KR.ui = (function () {
     $('reportModal').classList.remove('hidden');
   }
 
-  // Cash + bank reached RM7,500: celebrate, and offer a second branch (coming in a later update).
+  // Cash + bank reached RM7,500: celebrate, and offer the cafe (region 2, see regions.js).
   function celebrate(s) {
     $('reportBox').innerHTML =
       '<h2>' + t('Tahniah, tauke!') + '</h2>' +
       '<div class="big-stars">' + starsHtml(3) + '</div>' +
       '<p>' + t('Duit dan simpanan korang dah capai {v} pada hari {d}. Kedai runcit kecil ni dah jadi perniagaan sebenar!', { v: rm0(s.cash + S.bank(s).balance), d: s.day }) + '</p>' +
-      '<p class="hint">' + t('Langkah seterusnya: buka cawangan baru di jalan yang lebih sibuk, dengan barang jualan baru. Pengurus Kedai boleh jaga kedai ini untuk korang.') + '</p>' +
-      '<button class="btn primary wide" id="expandBtn" disabled>' + t('Buka cawangan baru (akan datang)') + '</button>' +
+      '<p class="hint">' + t(KR.regions.kafeOpen() ? 'Setiap tempat ada simpanan sendiri. Hari hanya berjalan di tempat yang korang sedang main.' : 'Langkah seterusnya: buka kafe sendiri. Pengurus Kedai akan jaga kedai runcit ini untuk korang.') + '</p>' +
+      (KR.regions.kafeOpen() ? '' : '<button class="btn primary wide" id="expandBtn">' + t('Buka kafe') + '</button><p class="hint">' + t('Buka kemudian dari butang Peta di atas pun boleh.') + '</p>') +
       '<button class="btn wide" id="celebrateOk">' + t('Teruskan berniaga') + '</button>';
     $('reportModal').classList.remove('hidden');
   }

@@ -335,6 +335,12 @@
 
   $('reportBox').addEventListener('click', function (e) {
     if (e.target.id === 'restartBtn' || e.target.id === 'newSeasonBtn') return restart();
+    if (e.target.id === 'expandBtn') {
+      state.celebrated = true; save();
+      $('reportModal').classList.add('hidden');
+      showPlanQuiet();
+      return KR.regions.map('kedai', state);
+    }
     if (e.target.id === 'celebrateOk') {
       state.celebrated = true; save();
       $('reportModal').classList.add('hidden');
@@ -371,6 +377,16 @@
     showPlanQuiet();
     UI.seasonEnd(state, best, isNew);
   }
+
+  // ---------- Map: switch between the shop and the cafe ----------
+  $('mapBtn').addEventListener('click', function () {
+    if ($('plan').classList.contains('hidden')) return;     // not in the middle of a day
+    clearTimeout(managerTimer); SFX.click(); KR.regions.map('kedai', state);
+  });
+  $('mapBox').addEventListener('click', function (e) {
+    if (e.target.id === 'mapClose') { KR.regions.close(); managerMorning(); }
+    if (e.target.id === 'openKafeBtn' && KR.regions.openKafe(state)) { SFX.kaching(); window.location.href = 'kafe.html'; }
+  });
 
   $('introBtn').addEventListener('click', function () {
     state.seenIntro = true; save();

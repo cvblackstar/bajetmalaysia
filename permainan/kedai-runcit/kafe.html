@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kafe | Kedai Runcit Tycoon | Bajet MY</title>
+<meta name="description" content="Kawasan kedua Kedai Runcit Tycoon: buka kafe, pilih menu dan layan pelanggan.">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://bajetmy.my/permainan/kedai-runcit/">
+<link rel="icon" href="../../favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" sizes="180x180" href="../../assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bajet MY">
+<meta property="og:locale" content="ms_MY">
+<meta property="og:url" content="https://bajetmy.my/permainan/kedai-runcit/">
+<meta property="og:title" content="Kedai Runcit Tycoon: Permainan Kedai 3D Percuma | Bajet MY">
+<meta property="og:description" content="Buka kedai runcit sendiri di taman. Beli stok, tetapkan harga dan besarkan kedai dalam 84 hari.">
+<meta property="og:image" content="https://bajetmy.my/assets/og-kedai-runcit.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Kedai Runcit Tycoon: Permainan Kedai 3D Percuma | Bajet MY">
+<meta name="twitter:description" content="Buka kedai runcit sendiri di taman. Beli stok, tetapkan harga dan besarkan kedai dalam 84 hari.">
+<meta name="twitter:image" content="https://bajetmy.my/assets/og-kedai-runcit.jpg">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SKRD4Q889Y"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-SKRD4Q889Y');
+</script>
+<link rel="preload" href="fonts/nunito-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/fredoka-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{ "imports": { "three": "./vendor/three.module.min.js" } }</script>
+</head>
+<body class="kafe">
+<div class="game" id="game">
+
+  <header class="topbar">
+    <div class="shop-title">
+      <span class="eyebrow" id="dayLabel"></span>
+      <strong id="shopName">Kafe Bajet</strong>
+      <button class="mute" id="muteBtn" type="button">Bunyi: buka</button>
+      <button class="mute" id="langBtn" type="button" title="Bahasa / Language">BM | EN</button>
+      <button class="mute" id="mapBtn" type="button" data-i18n>Peta</button>
+      <a class="mute home-link" href="../../permainan.html" title="Kembali ke Bajet MY">← Bajet MY</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><span data-i18n>Duit</span><strong id="cash">RM0</strong></div>
+      <div class="stat"><span data-i18n>Reputasi</span><strong id="rep">50</strong><div class="bar"><i id="repBar"></i></div></div>
+      <div class="stat"><span data-i18n>Meja</span><strong id="cap"></strong></div>
+    </div>
+  </header>
+
+  <section id="plan" class="phase">
+    <div class="goal card" id="goal"></div>
+    <div class="today-row">
+      <div class="weather card" id="weather"></div>
+      <div class="forecast card" id="forecast"></div>
+    </div>
+    <div id="news" class="news"></div>
+    <div class="tabs" role="tablist">
+      <button class="tab active" data-tab="menu" data-i18n>Menu &amp; Harga</button>
+      <button class="tab" data-tab="bahan" data-i18n>Bahan</button>
+      <button class="tab" data-tab="naik" data-i18n>Naik Taraf</button>
+      <button class="tab" data-tab="tetap" data-i18n>Pelanggan</button>
+      <button class="tab" data-tab="rekod" data-i18n>Rekod</button>
+    </div>
+    <div class="tab-panel" id="tab-menu">
+      <p class="hint" data-i18n>Pilih hidangan untuk hari ini dan tetapkan harga. Lebih mahal dari harga biasa, lebih ramai yang menolak.</p>
+      <p class="hint"><strong id="menuCount"></strong></p>
+      <div id="combo" class="combo card"></div>
+      <div id="dishes" class="products"></div>
+    </div>
+    <div class="tab-panel hidden" id="tab-bahan">
+      <p class="hint" data-i18n>Beli bahan untuk hari ini. Satu hidangan guna satu bahagian setiap bahan.</p>
+      <div id="ingredients" class="products"></div>
+    </div>
+    <div class="tab-panel hidden" id="tab-naik">
+      <h3 class="sub-title" data-i18n>Pekerja</h3>
+      <div id="staffPanel" class="upgrades"></div>
+      <h3 class="sub-title" data-i18n>Peralatan dan keselesaan</h3>
+      <div id="gearPanel" class="upgrades"></div>
+    </div>
+    <div class="tab-panel hidden" id="tab-tetap"><div id="regulars" class="card"></div></div>
+    <div class="tab-panel hidden" id="tab-rekod">
+      <div id="records" class="card"></div>
+      <div class="settings">
+        <label><span data-i18n>Nama kafe</span> <input id="nameInput" maxlength="24"></label>
+        <button class="btn ghost" id="resetBtn" data-i18n>Mula semula kafe</button>
+      </div>
+    </div>
+    <p class="notice hidden" id="notice" role="status"></p>
+    <div class="open-bar">
+      <div><span data-i18n>Kos bahan</span><strong id="orderCost">RM0.00</strong></div>
+      <button class="btn small" id="suggestBtn" type="button" data-i18n>Isi ikut cadangan</button>
+      <button class="btn primary" id="openBtn" data-i18n disabled>Memuatkan kafe...</button>
+    </div>
+  </section>
+
+  <section id="dayView" class="phase hidden">
+    <div class="scene is3d" id="scene"><div class="clock" id="clock">8:00 pagi</div><div id="walkers"></div></div>
+    <div class="helpbar">
+      <button class="btn small" id="bantuBtn" type="button"></button>
+      <button class="btn small" id="kuihBtn" type="button"></button>
+      <span class="live-note" id="liveNote" role="status"></span>
+    </div>
+    <div class="live">
+      <div class="stat"><span data-i18n>Pelanggan</span><strong id="liveCust">0</strong></div>
+      <div class="stat"><span data-i18n>Menunggu</span><strong id="liveWait">0</strong></div>
+      <div class="stat"><span data-i18n>Jualan</span><strong id="liveSales">RM0.00</strong></div>
+      <div class="speed">
+        <button class="btn small" data-speed="1">x1</button>
+        <button class="btn small" data-speed="2">x2</button>
+        <button class="btn small" data-speed="4">x4</button>
+        <button class="btn small" data-speed="8">x8</button>
+        <button class="btn small" id="skipBtn" data-i18n>Langkau</button>
+      </div>
+    </div>
+  </section>
+
+  <div class="modal hidden" id="reportModal"><div class="modal-box" id="reportBox"></div></div>
+  <div class="modal hidden" id="introModal"><div class="modal-box">
+    <h2 data-i18n>Selamat datang ke kafe!</h2>
+    <p id="introText"></p>
+    <ol>
+      <li data-i18n>Pilih menu dan harga.</li>
+      <li data-i18n>Beli bahan. Roti dan ayam cepat rosak.</li>
+      <li data-i18n>Buka kafe. Tukang masak buat satu hidangan pada satu masa, jadi hidangan yang lama dimasak buat orang menunggu.</li>
+      <li data-i18n>Simpan duit untuk peralatan dan pekerja. Hidangan baru yang lebih untung akan terbuka.</li>
+    </ol>
+    <button class="btn primary" id="introBtn" data-i18n>Jom mula</button>
+  </div></div>
+  <div class="modal hidden" id="wonModal"><div class="modal-box" id="wonBox"></div></div>
+  <div class="modal hidden" id="closedModal"><div class="modal-box">
+    <h2 data-i18n>Kafe belum dibuka</h2>
+    <p id="closedText"></p>
+    <a class="btn primary linkbtn" href="index.html" data-i18n>Ke kedai runcit</a>
+  </div></div>
+  <div class="modal hidden" id="mapModal"><div class="modal-box" id="mapBox"></div></div>
+  <div class="modal hidden" id="noGfxModal"><div class="modal-box">
+    <h2 data-i18n>Peranti tidak memenuhi keperluan</h2>
+    <p data-i18n>Permainan ini perlukan grafik 3D (WebGL), tapi pelayar atau peranti ini tak dapat membukanya.</p>
+    <ul>
+      <li data-i18n>Cuba buka dengan Chrome, Edge, Firefox atau Safari versi terbaru.</li>
+      <li data-i18n>Pastikan "hardware acceleration" dihidupkan dalam tetapan pelayar.</li>
+      <li data-i18n>Kemas kini pelayar atau sistem operasi peranti.</li>
+    </ul>
+    <button class="btn primary" id="noGfxRetry" data-i18n>Cuba lagi</button>
+  </div></div>
+</div>
+
+<script src="js/config.js"></script>
+<script src="js/platform.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/art.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/characters3d.js"></script>
+<script src="js/models3d.js"></script>
+<script src="js/kafe/config.js"></script>
+<script src="js/kafe/sim.js"></script>
+<script src="js/kafe/en.js"></script>
+<script src="js/regions.js"></script>
+<script src="js/kafe/scene.js"></script>
+<script src="js/kafe/app.js"></script>
+</body>
+</html>
