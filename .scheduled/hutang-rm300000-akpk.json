@@ -1,0 +1,24 @@
+{
+  "publishAt": "2027-01-01T09:00:00+08:00",
+  "assets": [
+    "akpk-infographic.png"
+  ],
+  "article": {
+    "title": "Hutang RM300,000: Macam Mana AKPK Susun Semula Bayaran",
+    "slug": "hutang-rm300000-akpk",
+    "path": "articles/debt/hutang-rm300000-akpk.md",
+    "category": "Hutang & Pinjaman",
+    "tags": [
+      "AKPK",
+      "Kad Kredit",
+      "Pinjaman Peribadi",
+      "Hutang",
+      "Kisah Benar"
+    ],
+    "published": "2027-01-01",
+    "updated": "2027-01-01",
+    "description": "Bayaran bulanan Fariq turun daripada hampir RM10,000 kepada RM2,800. Apa yang AKPK buat, apa yang kena dikorbankan, dan bila patut minta bantuan.",
+    "calculator": "bayar-hutang",
+    "status": "published"
+  }
+}

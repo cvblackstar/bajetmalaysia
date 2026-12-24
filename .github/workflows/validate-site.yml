@@ -20,3 +20,10 @@ jobs:
 
       - name: Validate articles and local links
         run: node scripts/validate-site.js
+
+      - name: Test that scheduled articles will publish cleanly
+        run: |
+          node scripts/publish-scheduled.js --now=2100-01-01T00:00:00Z
+          node scripts/build-articles.js
+          node scripts/build-sitemap.js
+          node scripts/validate-site.js

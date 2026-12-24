@@ -179,6 +179,24 @@ const PAGES = {
     + cards([['RM200 sebulan', '30 tahun', 'dan 3 bulan'], ['RM300 sebulan', '20 tahun', 'dan 2 bulan'], ['RM500 sebulan', '12 tahun', 'dan 1 bulan'], ['RM1,000 sebulan', '6 tahun', 'dan 1 bulan']])
     + box('Tak mampu RM500? Naikkan setiap tahun', rows([['Tahun 1', 'RM100 sebulan'], ['Tahun 2', 'RM150 sebulan'], ['Tahun 3', 'RM200 sebulan'], ['Tahun 4', 'RM250 sebulan'], ['Tahun 5', 'RM300 sebulan']], ['Lepas 5 tahun', 'RM12,000']))
     + foot('The Star, kiraan sendiri'),
+  'lindungi-mak-ayah': head('JAGA DUIT MAK AYAH', 'Dia tergesa-gesa. <mark>Kenapa?</mark>', 'Satu tanda tak semestinya scam. Dua atau tiga serentak, telefon keluarga dulu.')
+    + box('Empat tanda bahaya', nums([['Nak keluarkan duit hari tu juga', 'Walaupun simpanan tetap belum matang'], ['Tak boleh terangkan sebab', 'Jawapannya tak jelas bila ditanya'], ['Nak pecahkan duit ke beberapa akaun', 'Lebih-lebih lagi di bank yang lain'], ['Asyik balas mesej, nampak takut', 'Mungkin ada orang bagi arahan']]))
+    + box('Sediakan minggu ni', rows([['Nombor keluarga untuk bank telefon', 'Dua orang'], ['Simpanan besar', 'Kunci'], ['Had pindahan harian', 'Rendahkan']]))
+    + note('Duit dah terkeluar? Telefon 997 segera. Talian ni buka 24 jam.') + foot('The Star, ABM'),
+  'masuk-kolej': head('ANAK DAPAT TAWARAN', 'Berapa duit perlu ada <mark>minggu pertama?</mark>', 'Contoh untuk seorang pelajar yang tinggal di asrama. Angka korang mungkin lain.')
+    + box('Contoh kos', rows([['Yuran pendaftaran', 'RM1,000'], ['Laptop terpakai', 'RM1,500'], ['Barang bilik dan baju', 'RM300'], ['Tambang', 'RM200'], ['Belanja bulan pertama', 'RM500']], ['Jumlah', 'RM3,500']))
+    + box('Semak dulu sebelum jual barang', nums([['Wang pendahuluan PTPTN, RM1,500', 'Universiti awam dan politeknik, keluarga penerima STR'], ['Program Sulung', 'Anak pertama masuk universiti awam, keluarga B40 atau eKasih'], ['Zakat dan yayasan negeri', 'Mohon sebaik saja dapat surat tawaran']]))
+    + note('Tak cukup duit? Jangan tolak tawaran. Daftar dulu, lepas tu minta bantuan universiti.') + foot('The Star, RTM, Kosmo!'),
+  akpk: head('KISAH FARIQ', 'Bayaran turun jadi <mark>RM2,800</mark> sebulan', 'Hutang RM300,000 disusun semula melalui AKPK. Hutang tu tak dihapuskan.')
+    + box('Bayaran sebulan', hbars([['Sebelum', 'hampir RM10,000', 10000], ['Selepas, untuk 10 tahun', 'RM2,800', 2800]], 10000))
+    + box('Apa yang kena korbankan', rows([['Kad kredit', 'Tak boleh guna'], ['Pinjaman kereta atau rumah baru', 'Tak boleh mohon'], ['Rekod CCRIS', 'Terkesan']]))
+    + box('Siapa boleh mohon?', nums(['Belum diisytihar muflis', 'Masih ada baki gaji lepas belanja asas', 'Jumlah hutang tak lebih RM5 juta', 'Tindakan mahkamah belum peringkat akhir']))
+    + note('Khidmat AKPK percuma. Jangan bayar sesiapa untuk uruskan permohonan.') + foot('SAYS, AKPK, RinggitPlus'),
+  'akaun-keldai': head('AKAUN KELDAI', 'Upah RM30. <mark>Nama korang</mark> yang kena.', 'Scammer guna akaun orang lain supaya nama dia tak dijejak.')
+    + box('Macam mana ia jadi', nums([['Korang serahkan akaun', 'Untuk upah, sewa, atau syarat pinjaman'], ['Duit mangsa masuk ke akaun tu', 'Terus dipindahkan ke tempat lain'], ['Mangsa buat laporan polis', 'Nombor akaun yang dia ada ialah akaun korang']]))
+    + box('Hukuman kalau serahkan akaun', rows([['Penjara', '1 hingga 7 tahun'], ['Denda', 'RM10,000 hingga RM100,000']]))
+    + box('Dah terbagi?', nums(['Telefon bank, minta sekat akaun', 'Buat laporan polis, bawa chat dan iklan', 'Jangan sentuh duit yang masuk']))
+    + note('Mahkamah boleh kenakan penjara, denda, atau kedua-duanya.') + foot('Berita Harian, Low &amp; Partners (Seksyen 424B)'),
   'semak-tuan-rumah': head('SEBELUM BAYAR DEPOSIT SEWA', 'Dia <mark>memang tuan rumah</mark> ke?', 'Orang yang boleh buka pintu rumah tak semestinya pemilik. Semak empat benda ni dulu.')
     + box('Semak sebelum bayar', nums([['Nama pada geran atau bil cukai taksiran', 'Mesti sama dengan nama pada MyKad dia'], ['Nombor REN, kalau dia ejen', 'Cari di laman LPPEH, status mesti aktif'], ['Nama pada akaun bank', 'Sama dengan pemilik atau agensi, dan semak di Semak Mule'], ['Rumah dan perjanjian', 'Tengok rumah dan tandatangan dulu, baru bayar']]))
     + note('Dia marah atau suruh cepat bayar? Jangan bayar.') + foot('The Star, Utusan Malaysia, PDRM'),

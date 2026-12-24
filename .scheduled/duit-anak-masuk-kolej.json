@@ -1,0 +1,24 @@
+{
+  "publishAt": "2026-12-31T17:00:00+08:00",
+  "assets": [
+    "masuk-kolej-infographic.png"
+  ],
+  "article": {
+    "title": "Jual Motor RM1,000 Untuk Anak Masuk Kolej: Semak Bantuan Ni Dulu",
+    "slug": "duit-anak-masuk-kolej",
+    "path": "articles/savings/duit-anak-masuk-kolej.md",
+    "category": "Bajet & Simpanan",
+    "tags": [
+      "Pendidikan",
+      "PTPTN",
+      "Bantuan Pelajar",
+      "Simpanan",
+      "Kisah Benar"
+    ],
+    "published": "2026-12-31",
+    "updated": "2026-12-31",
+    "description": "Pak Halim jual motor hadiah arwah isteri supaya anak dapat masuk kolej. Berapa duit perlu ada pada minggu pertama, dan bantuan apa yang patut disemak dulu.",
+    "calculator": "monthly-budget",
+    "status": "published"
+  }
+}
