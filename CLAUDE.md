@@ -2,6 +2,7 @@
 
 ## Publishing a new topic
 1. Article on the website (`articles/<category>/<slug>.md` + entry at top of `data/articles.json`, run `node scripts/build-articles.js` (writes the static page `artikel/<slug>.html`), `node scripts/build-sitemap.js`, then `node scripts/validate-site.js`), deploy via `main`. Share article links as `https://bajetmy.my/artikel/<slug>.html` so Facebook/WhatsApp previews show the article's own title and infographic. New root HTML pages also need `python3 scripts/inject-analytics.py` (adds GA4 + policy footer) plus a canonical link and og:/twitter: title/description tags in `<head>`.
+   - To publish later: put `<slug>.json` (`publishAt` in +08:00, `assets`, `article`), `<slug>.md` and the infographic in `.scheduled/` instead. `.github/workflows/publish-scheduled.yml` publishes them at about 9 AM and 5 PM Malaysia time. Fetch `main` before editing, because that workflow commits to it.
 2. Facebook Page post: **story-led**. Tell a short story (believable RM amounts, usually under RM1,000 for everyday characters), no advice list. Say it is "kisah rekaan" when the character is invented. Story graphic, then first comment with the article link (and relevant calculator link).
    - No hashtags, and no "Bajet MY" in the caption or story graphic. Keep it natural.
    - Spouses speak to each other as saya/awak, never aku.
