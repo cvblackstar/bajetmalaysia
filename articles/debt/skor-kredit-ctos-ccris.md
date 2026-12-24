@@ -4,7 +4,7 @@ slug: "skor-kredit-ctos-ccris"
 category: "Hutang & Pinjaman"
 tags: ["CTOS", "CCRIS", "Skor Kredit", "Pinjaman", "DSR"]
 published: "2026-09-25"
-updated: "2026-09-25"
+updated: "2026-12-22"
 author: "Bajet MY"
 description: "Faham beza CTOS dan CCRIS, apa yang mempengaruhi skor kredit anda, dan cara ia menjejaskan kelulusan pinjaman rumah, kereta atau peribadi."
 calculator: "dsr"
@@ -13,7 +13,7 @@ status: "published"
 
 # CTOS & CCRIS: Skor Kredit dan Kesannya Kepada Pinjaman Anda
 
-Ramai yang keliru antara CTOS dan CCRIS, atau menganggap kedua-duanya perkara yang sama. Sebenarnya ia dua sistem berbeza — dan bank menyemak **kedua-duanya** sebelum meluluskan pinjaman rumah, kereta atau peribadi anda.
+Ramai yang keliru antara CTOS dan CCRIS, atau menganggap kedua-duanya perkara yang sama. Sebenarnya ia dua sistem berbeza — dan bank lazimnya menyemak CCRIS serta boleh merujuk skor CTOS sebelum meluluskan pinjaman rumah, kereta atau peribadi anda.
 
 ![Infografik CTOS vs CCRIS: rekod fakta BNM berbanding skor 300-850 biro swasta](assets/ctos-infographic.png)
 
@@ -34,18 +34,21 @@ Bank menggunakan CCRIS untuk melihat **sejarah bayaran sebenar** anda merentasi 
 
 CTOS ialah agensi pelaporan kredit swasta terbesar di Malaysia, beroperasi di bawah Credit Reporting Agencies Act 2010. Berbeza daripada CCRIS, CTOS:
 
-- Mengambil data daripada CCRIS
+- Mengambil data daripada CCRIS, termasuk rekod bayaran bank
 - Menambah rekod undang-undang (saman, penghakiman, kebankrapan)
 - Menambah rekod bil telco dan utiliti
 - Menggabungkan semuanya menjadi **satu skor 3-digit antara 300 hingga 850**
 
 | Julat Skor CTOS | Kategori | Kesan Kepada Pinjaman |
 |---|---|---|
-| 700 – 850 | Risiko rendah | Peluang kelulusan lebih tinggi |
-| 650 – 699 | Risiko sederhana | Mungkin diluluskan, tetapi dengan syarat lebih ketat |
-| Bawah 650 | Risiko tinggi | Kemungkinan ditolak atau kadar faedah lebih tinggi |
+| 744 – 850 | Cemerlang | Peluang kelulusan paling baik |
+| 718 – 743 | Sangat baik | Peluang kelulusan tinggi |
+| 697 – 717 | Baik | Dilihat sebagai pelanggan yang baik |
+| 651 – 696 | Sederhana | Mungkin lulus, tetapi pilihan atau syarat boleh lebih terhad |
+| 529 – 650 | Rendah | Lebih sukar diluluskan |
+| 300 – 528 | Lemah | Kemungkinan ditolak lebih tinggi |
 
-> **Nota:** Julat ini adalah rujukan am industri. Setiap bank mempunyai kriteria penilaian dalaman sendiri dan tidak semestinya menolak permohonan hanya kerana satu angka skor.
+> **Nota:** Julat ini ialah pembahagian yang digunakan oleh CTOS sendiri. CTOS menganggap 697 ke atas sebagai skor yang baik, tetapi setiap bank mempunyai kriteria penilaian dalaman sendiri dan tidak semestinya menolak permohonan hanya kerana satu angka skor.
 
 ## Apa yang menjejaskan skor kredit anda?
 
@@ -67,7 +70,7 @@ Jika anda merancang memohon pinjaman besar seperti rumah, semak DSR anda dahulu 
 
 ## Bagaimana menyemak skor kredit anda?
 
-- **CCRIS**: boleh disemak secara percuma melalui portal e-CCRIS Bank Negara Malaysia
+- **CCRIS**: boleh disemak secara percuma melalui portal eCCRIS Bank Negara Malaysia (eccris.bnm.gov.my)
 - **CTOS**: laporan asas boleh disemak melalui laman rasmi CTOS, dengan caj untuk laporan terperinci
 
 Semak rekod anda sebelum memohon pinjaman besar supaya sebarang kesilapan atau maklumat lapuk boleh diperbetulkan awal.
@@ -84,11 +87,14 @@ Semak rekod anda sebelum memohon pinjaman besar supaya sebarang kesilapan atau m
 
 ## Ringkasan
 
-CCRIS ialah rekod fakta rasmi BNM tentang hutang dan bayaran anda, manakala CTOS ialah skor 3-digit (300-850) yang dikira oleh biro kredit swasta berdasarkan CCRIS dan rekod tambahan lain. Bank menilai kedua-duanya bersama DSR sebelum meluluskan sebarang pinjaman.
+CCRIS ialah rekod fakta rasmi BNM tentang hutang dan bayaran anda, manakala CTOS ialah skor 3-digit (300-850) yang dikira oleh biro kredit swasta berdasarkan CCRIS dan rekod tambahan lain. Bank boleh menilai kedua-duanya bersama DSR sebelum meluluskan sebarang pinjaman.
 
 Jaga rekod bayaran anda, semak laporan kredit secara berkala, dan fahami DSR anda sebelum memohon pinjaman besar.
 
 ## Sumber
 
-- Bank Negara Malaysia — CCRIS
-- CTOS — Credit Reporting Agencies Act 2010
+- [Bank Negara Malaysia: CCRIS Report](https://www.bnm.gov.my/financial-consumers/ccris-report/)
+- [The Star: Bank Negara launches free eCCRIS platform (rekod 12 bulan, bukan senarai hitam)](https://www.thestar.com.my/business/business-news/2018/01/19/bank-negara-launches-free-central-credit-info-platform-for-public)
+- [CTOS: What actually is a good credit score?](https://ctoscredit.com.my/learn/what-actually-is-a-good-credit-score)
+- [CTOS: State of Consumer Credit 2022 (enam julat skor)](https://ctoscredit.com.my/wp-content/uploads/2023/02/CTOS-State-of-Consumer-Credit-2022-Malaysia.pdf)
+- [CIMB: CCRIS dan CTOS, siapa simpan rekod apa](https://www.cimb.com.my/en/personal/life-goals/credit-and-debt/credit-score-explained-how-to-check-and-improve-your-credit-score-in-malaysia.html)

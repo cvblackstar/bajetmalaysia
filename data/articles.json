@@ -1,5 +1,80 @@
 [
   {
+    "title": "Dah Bayar Deposit, Rupanya Bukan Tuan Rumah: Kisah Kak Norma",
+    "slug": "semak-tuan-rumah-sebelum-bayar-deposit",
+    "path": "articles/property/semak-tuan-rumah-sebelum-bayar-deposit.md",
+    "category": "Rumah & Hartanah",
+    "tags": ["Sewa Rumah", "Deposit Sewa", "Scam", "Tuan Rumah"],
+    "published": "2026-12-23",
+    "updated": "2026-12-23",
+    "description": "Kak Norma pergi kutip sewa, rupanya keluarga lain dah tinggal di rumah dia. Kisah benar, dan cara semak tuan rumah sebenar sebelum korang bayar deposit.",
+    "calculator": "",
+    "status": "published"
+  },
+  {
+    "title": "Kereta Abang Ipar, Nama Rizal: Kenapa Dia Yang Kena Bayar?",
+    "slug": "guna-nama-pinjaman-kereta-keluarga",
+    "path": "articles/debt/guna-nama-pinjaman-kereta-keluarga.md",
+    "category": "Hutang & Pinjaman",
+    "tags": ["Pinjaman Kereta", "Penjamin", "Hutang Keluarga", "CCRIS"],
+    "published": "2026-12-23",
+    "updated": "2026-12-23",
+    "description": "Rizal bagi nama dia untuk pinjaman kereta abang ipar. Kereta dilelong, dia masih kena bayar belasan ribu. Kisah benar, dan apa patut buat sebelum bagi nama korang.",
+    "calculator": "dsr",
+    "status": "published"
+  },
+  {
+    "title": "Kad Kahwin Fail APK: Tekan Sekali, Hana Hilang RM980",
+    "slug": "fail-apk-kad-kahwin-scam",
+    "path": "articles/financial-literacy/fail-apk-kad-kahwin-scam.md",
+    "category": "Keselamatan Kewangan",
+    "tags": ["Scam", "APK", "Malware", "Keselamatan Kewangan"],
+    "published": "2026-12-23",
+    "updated": "2026-12-23",
+    "description": "Mak Long hantar kad kahwin dalam WhatsApp. Esok pagi, RM980 Hana hilang. Cara kenal fail APK, dan apa nak buat dalam 10 minit pertama kalau dah terlanjur install.",
+    "calculator": "",
+    "status": "published"
+  },
+  {
+    "title": "Pelepasan Cukai 2026: Apa Yang Sempat Dibuat Sebelum 31 Disember",
+    "slug": "pelepasan-cukai-2026-sebelum-31-disember",
+    "path": "articles/berita/pelepasan-cukai-2026-sebelum-31-disember.md",
+    "category": "Bajet & Simpanan",
+    "type": "berita",
+    "tags": ["Pelepasan Cukai", "LHDN", "SSPN", "PRS", "e-Filing"],
+    "published": "2026-12-22",
+    "updated": "2026-12-22",
+    "description": "Perbelanjaan mesti dibuat sebelum 31 Disember 2026 untuk dituntut tahun depan. Ini had LHDN, berapa cukai yang sebenarnya jimat, dan bila tak berbaloi.",
+    "calculator": "gaji-bersih",
+    "status": "published"
+  },
+  {
+    "title": "BAP 2027 Naik RM200, Tapi Duit Masuk Selepas Sekolah Dibuka",
+    "slug": "bap-2027-rm200-buka-sekolah",
+    "path": "articles/berita/bap-2027-rm200-buka-sekolah.md",
+    "category": "Kos Sara Hidup",
+    "type": "berita",
+    "tags": ["BAP 2027", "Persekolahan", "Bantuan", "Bajet Keluarga"],
+    "published": "2026-12-22",
+    "updated": "2026-12-23",
+    "description": "Bantuan Awal Persekolahan naik kepada RM200 seorang murid. Sekolah buka 4 Januari, tapi agihan bermula 10 dan 11 Januari. Ini cara rancang jurang seminggu tu.",
+    "calculator": "monthly-budget",
+    "status": "published"
+  },
+  {
+    "title": "2027: Apa Yang Berubah Pada Duit Korang, Ikut Bulan",
+    "slug": "2027-perubahan-duit-ikut-bulan",
+    "path": "articles/berita/2027-perubahan-duit-ikut-bulan.md",
+    "category": "Kos Sara Hidup",
+    "type": "berita",
+    "tags": ["2027", "Gaji Minimum", "KWSP", "Cukai", "PTPTN", "Bajet 2027"],
+    "published": "2026-12-22",
+    "updated": "2026-12-22",
+    "description": "Gaji minimum RM2,000 bermula Jun, bukan Januari. Ini garis masa 2027 untuk gaji, KWSP, cukai, PTPTN dan bantuan, termasuk yang tarikhnya masih belum pasti.",
+    "calculator": "kwsp",
+    "status": "published"
+  },
+  {
     "title": "Bajet 2027: Apa Yang Rakyat Dapat dan Apa Yang Anda Perlu Buat",
     "slug": "bajet-2027-apa-rakyat-dapat",
     "path": "articles/berita/bajet-2027-apa-rakyat-dapat.md",
@@ -13,8 +88,8 @@
       "KWSP"
     ],
     "published": "2026-10-18",
-    "updated": "2026-10-18",
-    "description": "Ringkasan Bajet 2027 untuk rakyat: STR sehingga RM150 sebulan, SARA MADANI RM200, pengecualian duti setem rumah pertama, KWSP dan apa yang anda patut buat sekarang.",
+    "updated": "2026-12-22",
+    "description": "Ringkasan Bajet 2027 untuk rakyat: SARA sehingga RM150 sebulan untuk penerima STR, SARA MADANI RM200, pengecualian duti setem rumah pertama, KWSP dan apa yang anda patut buat sekarang.",
     "calculator": "kos-beli-rumah",
     "status": "published"
   },
@@ -88,7 +163,7 @@
       "Penipuan"
     ],
     "published": "2026-10-06",
-    "updated": "2026-10-06",
+    "updated": "2026-12-22",
     "description": "MyEG dan Zetrix AI gagal serahkan RM314 juta hasil kutipan JPJ dari Mei hingga September 2026. Apa yang berlaku, berapa besar jumlahnya sehari, dan cara renew roadtax atau lesen sekarang.",
     "status": "published"
   },
@@ -180,7 +255,7 @@
       "Cuti"
     ],
     "published": "2026-10-03",
-    "updated": "2026-10-03",
+    "updated": "2026-12-22",
     "description": "Pendapatan RM4,000 sebulan sebagai pekerja gig dan sebagai pekerja bergaji tidak sama nilainya. Perbandingan KWSP, cuti dan perlindungan, serta apa yang boleh dibuat oleh pekerja gig.",
     "calculator": "kwsp",
     "status": "published"
@@ -204,7 +279,7 @@
     "status": "published"
   },
   {
-    "title": "Snowball vs Avalanche: Cara Mana Paling Laju Habiskan Hutang?",
+    "title": "Bayar Hutang Mana Dulu? Kisah Farid dan Aina",
     "slug": "snowball-vs-avalanche-bayar-hutang",
     "path": "articles/debt/snowball-vs-avalanche-bayar-hutang.md",
     "category": "Hutang & Pinjaman",
@@ -215,13 +290,13 @@
       "Kad Kredit"
     ],
     "published": "2026-10-01",
-    "updated": "2026-10-01",
-    "description": "Dua kaedah popular untuk habiskan banyak hutang: snowball dan avalanche. Contoh kiraan sebenar, apa bezanya, dan kenapa jumlah bayaran tambahan lebih penting daripada kaedah.",
+    "updated": "2026-12-22",
+    "description": "Farid nak bayar hutang faedah paling tinggi, Aina nak yang paling kecil. Bezanya RM42 je. Kisah mereka, dan cara pilih antara snowball dan avalanche.",
     "calculator": "bayar-hutang",
     "status": "published"
   },
   {
-    "title": "Instalmen 0%: Kenapa Rasa Percuma, Tapi Sebenarnya Tak",
+    "title": "Instalmen 0%: Kisah Haziq dan Lima Barang “Je”",
     "slug": "instalmen-0-peratus-bukan-percuma",
     "path": "articles/debt/instalmen-0-peratus-bukan-percuma.md",
     "category": "Hutang & Pinjaman",
@@ -232,8 +307,8 @@
       "Yuran Pemprosesan"
     ],
     "published": "2026-10-01",
-    "updated": "2026-10-01",
-    "description": "Instalmen 0% nampak macam beli tanpa kos. Tapi ada yuran pemprosesan, risiko kadar faedah biasa bila terlewat bayar, dan satu kesan psikologi yang lebih besar.",
+    "updated": "2026-12-22",
+    "description": "Phone RM6,000, tapi RM167 sebulan je. Lepas lima barang 0% Installment, Haziq tak mampu bayar tayar RM180. Kisahnya, dan kos instalmen 0% yang jarang disebut.",
     "calculator": "bayar-hutang",
     "status": "published"
   },
@@ -267,7 +342,7 @@
       "Rumah Pertama"
     ],
     "published": "2026-09-30",
-    "updated": "2026-09-30",
+    "updated": "2026-12-22",
     "description": "Selain deposit 10%, pembeli rumah perlu sediakan duti setem dan yuran guaman. Contoh pengiraan untuk rumah RM400,000, termasuk pengecualian pembeli rumah pertama.",
     "calculator": "kos-beli-rumah",
     "status": "published"
@@ -285,7 +360,7 @@
       "Simpanan"
     ],
     "published": "2026-09-30",
-    "updated": "2026-09-30",
+    "updated": "2026-12-22",
     "description": "Bank Negara mengekalkan OPR pada 2.75% sepanjang 2026. Apa kesannya pada ansuran pinjaman, simpanan tetap, dan apa nak tengok pada keputusan 5 November.",
     "calculator": "dsr",
     "status": "published"
@@ -364,7 +439,7 @@
     "status": "published"
   },
   {
-    "title": "B40, M40, T20: Apa Maksudnya Dan Anda Dalam Kumpulan Mana?",
+    "title": "B40, M40, T20: Kenapa Adik T20, Tapi Along B40?",
     "slug": "maksud-b40-m40-t20",
     "path": "articles/financial-literacy/maksud-b40-m40-t20.md",
     "category": "Bajet & Simpanan",
@@ -376,8 +451,8 @@
       "DOSM"
     ],
     "published": "2026-09-29",
-    "updated": "2026-09-29",
-    "description": "Penjelasan mudah tentang B40, M40 dan T20 — cara ia dikira, kenapa had berbeza ikut negeri, dan kenapa kumpulan anda penting untuk bantuan kerajaan.",
+    "updated": "2026-12-22",
+    "description": "Gaji Along lagi besar, tapi Adik yang T20. Kisah dua beradik, dan cara sebenar B40, M40 dan T20 dikira ikut isi rumah dan negeri.",
     "calculator": "kumpulan-pendapatan",
     "status": "published"
   },
@@ -393,7 +468,7 @@
       "Freelance"
     ],
     "published": "2026-09-28",
-    "updated": "2026-09-28",
+    "updated": "2026-12-22",
     "description": "Jenis-jenis pendapatan sampingan popular di Malaysia — daripada e-hailing hingga jualan digital — serta perkara penting seperti cukai dan KWSP yang ramai terlepas pandang.",
     "calculator": "monthly-budget",
     "status": "published"
@@ -410,7 +485,7 @@
       "Gold Investment"
     ],
     "published": "2026-09-28",
-    "updated": "2026-09-28",
+    "updated": "2026-12-22",
     "description": "Panduan lengkap simpanan emas di Malaysia — jenis-jenis akaun emas, cara semak platform berlesen, dan perkara yang perlu dipertimbangkan sebelum mula melabur.",
     "calculator": "pelaburan",
     "status": "published"
@@ -428,13 +503,13 @@
       "Emas"
     ],
     "published": "2026-09-28",
-    "updated": "2026-09-28",
+    "updated": "2026-12-22",
     "description": "Kajian kes Quantum Metal — syarikat emas digital Malaysia yang menerima arahan berhenti daripada SC dan kenyataan jarak daripada BNM. Apa pengajaran untuk pelabur?",
     "calculator": "",
     "status": "published"
   },
   {
-    "title": "Scam Cinta: Bila Kasih Sayang Direka Untuk Kosongkan Akaun Bank Anda",
+    "title": "Scam Cinta: Kisah Kak Lina dan Tanda Yang Dia Terlepas Pandang",
     "slug": "scam-cinta-romance-scam-online",
     "path": "articles/financial-literacy/scam-cinta-romance-scam-online.md",
     "category": "Keselamatan Kewangan",
@@ -445,8 +520,8 @@
       "Keselamatan Kewangan"
     ],
     "published": "2026-09-27",
-    "updated": "2026-09-27",
-    "description": "Kenali cara scam cinta (romance scam) beroperasi sepenuhnya secara online — daripada kenalan di media sosial sehingga permintaan wang — dan cara melindungi diri.",
+    "updated": "2026-12-22",
+    "description": "Adam ucap selamat pagi setiap hari. Enam minggu kemudian, dia minta RM300. Ini kisah Kak Lina, tanda scam yang tersembunyi di dalamnya, dan apa korang patut buat.",
     "calculator": "",
     "status": "published"
   },
@@ -462,7 +537,7 @@
       "Get Rich Quick"
     ],
     "published": "2026-09-27",
-    "updated": "2026-09-27",
+    "updated": "2026-12-22",
     "description": "Kenali perbezaan antara perniagaan direct selling yang sah dengan skim piramid — di mana pendapatan sebenar datang dari rekrut ahli baru, bukan jualan produk.",
     "calculator": "",
     "status": "published"
@@ -479,13 +554,13 @@
       "Hutang"
     ],
     "published": "2026-09-27",
-    "updated": "2026-09-27",
+    "updated": "2026-12-22",
     "description": "E-wallet dan Buy Now Pay Later (BNPL) makin popular di Malaysia. Faham cara ia berfungsi, risiko sebenar dan cara guna dengan bijak tanpa terjebak hutang.",
     "calculator": "monthly-budget",
     "status": "published"
   },
   {
-    "title": "RIA KWSP 2026: Rangka Kerja Kesediaan Pendapatan Persaraan Baharu",
+    "title": "RIA KWSP 2026: Rangka Kerja Kecukupan Pendapatan Persaraan Baharu",
     "slug": "ria-rangka-kesediaan-persaraan-kwsp",
     "path": "articles/financial-literacy/ria-rangka-kesediaan-persaraan-kwsp.md",
     "category": "Persaraan & Pelaburan",
@@ -496,8 +571,8 @@
       "EPF"
     ],
     "published": "2026-09-26",
-    "updated": "2026-09-26",
-    "description": "Kenali Rangka Kerja Kesediaan Pendapatan Persaraan (RIA) KWSP yang berkuat kuasa 2026 — tiga sasaran simpanan baharu menggantikan sasaran Simpanan Asas tunggal yang lama.",
+    "updated": "2026-12-22",
+    "description": "Kenali Rangka Kerja Kecukupan Pendapatan Persaraan (RIA) KWSP yang berkuat kuasa 2026 — tiga sasaran simpanan baharu menggantikan sasaran Simpanan Asas tunggal yang lama.",
     "calculator": "kwsp",
     "status": "published"
   },
@@ -513,13 +588,13 @@
       "Pinjaman Rumah"
     ],
     "published": "2026-09-22",
-    "updated": "2026-09-22",
+    "updated": "2026-12-22",
     "description": "Panduan memahami Debt Service Ratio (DSR), formula pengiraan dan batasannya dalam menilai kemampuan membayar hutang.",
     "calculator": "dsr",
     "status": "published"
   },
   {
-    "title": "Emergency Fund: Berapa Banyak Simpanan Kecemasan Yang Anda Perlukan?",
+    "title": "Berapa Simpanan Kecemasan Korang Perlu? Kisah Duit “Nanti” Nurul",
     "slug": "emergency-fund-malaysia",
     "path": "articles/budgeting/emergency-fund-malaysia.md",
     "category": "Bajet & Simpanan",
@@ -530,8 +605,8 @@
       "Financial Safety Net"
     ],
     "published": "2026-09-22",
-    "updated": "2026-09-22",
-    "description": "Panduan membina emergency fund berdasarkan perbelanjaan, komitmen dan keadaan kewangan anda.",
+    "updated": "2026-12-22",
+    "description": "Hafiz selalu usik Nurul sebab simpan RM150 sebulan untuk “nanti”. Bulan ke-14, nanti pun sampai. Kisah mereka, dan cara kira simpanan kecemasan korang.",
     "calculator": "emergency-fund",
     "status": "published"
   },
@@ -547,7 +622,7 @@
       "Ekonomi"
     ],
     "published": "2026-09-23",
-    "updated": "2026-09-23",
+    "updated": "2026-12-22",
     "description": "Panduan ringkas tentang bagaimana Bank Negara Malaysia melalui Monetary Policy Committee (MPC) menentukan OPR.",
     "calculator": "",
     "status": "published"
@@ -589,7 +664,7 @@
     "status": "published"
   },
   {
-    "title": "Urus Duit dan Bina Simpanan Kecemasan",
+    "title": "Ke Mana Gaji Pergi? Kisah Aiman dan Dua Highlighter",
     "slug": "urus-duit-dan-simpanan-kecemasan",
     "path": "articles/financial-literacy/urus-duit-dan-simpanan-kecemasan.md",
     "category": "Bajet & Simpanan",
@@ -600,13 +675,13 @@
       "Financial Literacy"
     ],
     "published": "2026-09-23",
-    "updated": "2026-09-23",
-    "description": "Asas pengurusan wang yang membantu rakyat Malaysia membina simpanan dan menghadapi kejutan kewangan.",
+    "updated": "2026-12-22",
+    "description": "Gaji RM2,900, tapi 24 hari bulan tinggal RM40. Kisah Aiman cari ke mana duit dia pergi, dan cara korang buat semakan yang sama dalam satu malam.",
     "calculator": "monthly-budget",
     "status": "published"
   },
   {
-    "title": "Faham Hutang Sebelum Meminjam",
+    "title": "Pinjaman 5% Lebih Mahal Daripada 8%? Kisah Dapur Mak Kamal",
     "slug": "faham-hutang-sebelum-meminjam",
     "path": "articles/financial-literacy/faham-hutang-sebelum-meminjam.md",
     "category": "Hutang & Pinjaman",
@@ -617,13 +692,13 @@
       "Financial Literacy"
     ],
     "published": "2026-09-23",
-    "updated": "2026-09-23",
-    "description": "Perkara asas yang perlu difahami sebelum mengambil pinjaman supaya kos dan kemampuan bayaran balik lebih jelas.",
+    "updated": "2026-12-22",
+    "description": "Dua tawaran pinjaman RM10,000, dua-dua lima tahun. Yang 5% rupanya lebih mahal RM334. Cara baca kadar flat dan kadar efektif, dan apa yang berubah mulai 1 Januari 2027.",
     "calculator": "dsr",
     "status": "published"
   },
   {
-    "title": "Elak Scam: Semak Dahulu Sebelum Hantar Duit",
+    "title": "Dah Semak, Masih Kena Scam: Di Mana Silap Faizal?",
     "slug": "elak-scam-dan-semak-entiti",
     "path": "articles/financial-literacy/elak-scam-dan-semak-entiti.md",
     "category": "Keselamatan Kewangan",
@@ -634,13 +709,13 @@
       "Financial Literacy"
     ],
     "published": "2026-09-23",
-    "updated": "2026-09-23",
-    "description": "Panduan ringkas untuk menyemak tawaran kewangan dan mengenal pasti tanda amaran sebelum menyerahkan wang atau maklumat peribadi.",
+    "updated": "2026-12-22",
+    "description": "Faizal semak senarai amaran dulu sebelum labur RM300. Dia tetap kena. Tiga semakan yang betul, dan apa nak buat kalau dah terlanjur hantar duit.",
     "calculator": "",
     "status": "published"
   },
   {
-    "title": "Tahu Di Mana Duit Anda Dilindungi",
+    "title": "Duit Dalam Bank, Semuanya Dilindungi PIDM? Kisah Kak Ton",
     "slug": "tahu-perlindungan-duit-anda",
     "path": "articles/financial-literacy/tahu-perlindungan-duit-anda.md",
     "category": "Keselamatan Kewangan",
@@ -651,13 +726,13 @@
       "Financial Literacy"
     ],
     "published": "2026-09-23",
-    "updated": "2026-09-23",
-    "description": "Fahami beza antara deposit bank, pelaburan dan produk kewangan lain serta jenis perlindungan yang berkaitan.",
+    "updated": "2026-12-22",
+    "description": "Kak Ton nampak pelekat PIDM di pintu bank dan sangka semua di dalamnya selamat. Apa yang dilindungi, apa yang tak, dan macam mana had RM250,000 dikira.",
     "calculator": "",
     "status": "published"
   },
   {
-    "title": "Rancang Persaraan dan Pelaburan Lebih Awal",
+    "title": "RM100 Sebulan Boleh Kalahkan RM200? Kisah Dina dan Kak Mas",
     "slug": "rancang-persaraan-dan-pelaburan",
     "path": "articles/financial-literacy/rancang-persaraan-dan-pelaburan.md",
     "category": "Persaraan & Pelaburan",
@@ -668,8 +743,8 @@
       "Financial Literacy"
     ],
     "published": "2026-09-23",
-    "updated": "2026-09-23",
-    "description": "Asas merancang persaraan dan memahami beza antara simpanan dengan pelaburan supaya matlamat kewangan lebih jelas.",
+    "updated": "2026-12-22",
+    "description": "Dina simpan RM100 dari umur 25. Kak Mas simpan RM200 dari umur 40. Siapa dapat lebih pada umur 60, dan berapa sebenarnya yang cukup untuk bersara.",
     "calculator": "kwsp",
     "status": "published"
   },
@@ -706,7 +781,7 @@
       "DSR"
     ],
     "published": "2026-09-25",
-    "updated": "2026-09-25",
+    "updated": "2026-12-22",
     "description": "Faham beza CTOS dan CCRIS, apa yang mempengaruhi skor kredit anda, dan cara ia menjejaskan kelulusan pinjaman rumah, kereta atau peribadi.",
     "calculator": "dsr",
     "status": "published"
@@ -723,7 +798,7 @@
       "Persaraan"
     ],
     "published": "2026-09-25",
-    "updated": "2026-09-25",
+    "updated": "2026-12-22",
     "description": "Faham struktur tiga akaun KWSP — Persaraan, Sejahtera dan Fleksibel — termasuk peratusan caruman dan syarat pengeluaran setiap akaun.",
     "calculator": "kwsp",
     "status": "published"
@@ -740,7 +815,7 @@
       "Dividen"
     ],
     "published": "2026-09-25",
-    "updated": "2026-09-25",
+    "updated": "2026-12-22",
     "description": "Panduan asas melabur dalam ASB — cara ia berfungsi, dividen, pembiayaan ASB (ASB loan) dan risiko yang perlu difahami.",
     "calculator": "pelaburan",
     "status": "published"

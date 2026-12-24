@@ -4,7 +4,7 @@ slug: "akaun-kwsp-persaraan-sejahtera-fleksibel"
 category: "Persaraan & Pelaburan"
 tags: ["KWSP", "EPF", "Akaun Fleksibel", "Persaraan"]
 published: "2026-09-25"
-updated: "2026-09-25"
+updated: "2026-12-22"
 author: "Bajet MY"
 description: "Faham struktur tiga akaun KWSP — Persaraan, Sejahtera dan Fleksibel — termasuk peratusan caruman dan syarat pengeluaran setiap akaun."
 calculator: "kwsp"
@@ -41,12 +41,14 @@ Akaun ini bertujuan memenuhi keperluan kitaran hidup pra-persaraan jangka sederh
 - Pendidikan
 - Kesihatan
 - Perlindungan insurans/takaful
-- Haji
+- Haji (had dinaikkan daripada RM3,000 kepada RM10,000 mulai 2026)
 - Pengeluaran umur 50
+
+Mulai Januari 2027, Bajet 2027 mengumumkan ahli bawah 55 tahun boleh guna Akaun Sejahtera untuk membayar premium pelan perubatan **MediAsas**. Pada 2 Disember 2026, Menteri Kewangan II berkata kerajaan masih meneliti cadangan ini, jadi tunggu butiran rasmi KWSP.
 
 ## Akaun Fleksibel (10%)
 
-Akaun ini direka untuk memenuhi keperluan kewangan **jangka pendek** ahli. Simpanan dalam Akaun Fleksibel boleh dikeluarkan **pada bila-bila masa**, tertakluk kepada terma dan syarat KWSP — menjadikannya akaun paling cair berbanding dua akaun lain.
+Akaun ini direka untuk memenuhi keperluan kewangan **jangka pendek** ahli. Simpanan dalam Akaun Fleksibel boleh dikeluarkan **pada bila-bila masa** untuk sebarang tujuan, minimum RM50 setiap kali — menjadikannya akaun paling cair berbanding dua akaun lain.
 
 > **Nota:** Kebolehcairan ini bermakna Akaun Fleksibel mudah digunakan, tetapi bukan bermaksud ia patut dihabiskan sewenang-wenangnya. Wang yang dikeluarkan hari ini bermakna kurang wang yang berkembang dengan dividen untuk masa depan.
 
@@ -76,5 +78,7 @@ Fahami tujuan setiap akaun supaya anda boleh merancang penggunaan simpanan KWSP 
 
 ## Sumber
 
-- KWSP — Penstrukturan Semula Akaun (Account Restructuring)
-- KWSP — Akaun Fleksibel: Maklumat Lanjut
+- [RTM: Penstrukturan semula akaun KWSP, tiga akaun bermula 11 Mei 2024](https://berita.rtm.gov.my/niaga/senarai-berita-niaga/senarai-artikel/penstrukturan-semula-akaun-kwsp-tiga-akaun-bermula-11-mei-2024/)
+- [RTM: KWSP umum penambahbaikan dasar, berkuat kuasa 1 Januari 2026](https://berita.rtm.gov.my/niaga/senarai-berita-niaga/senarai-artikel/kwsp-umum-penambahbaikan-dasar-produk-berkuat-kuasa-esok/)
+- [Portal MyGOV: tiga akaun KWSP dan syarat pengeluaran](https://www.malaysia.gov.my/en/categories/career/employee-rights-and-benefits)
+- [Bernama: Govt looks into using EPF Akaun Sejahtera for MediAsas (2 Disember 2026)](https://bernama.com/tv/news.php?id=2642462)

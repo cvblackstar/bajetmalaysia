@@ -1,21 +1,82 @@
 ---
-title: "Emergency Fund: Berapa Banyak Simpanan Kecemasan Yang Anda Perlukan?"
+title: "Berapa Simpanan Kecemasan Korang Perlu? Kisah Duit “Nanti” Nurul"
 slug: "emergency-fund-malaysia"
 category: "Bajet & Simpanan"
 tags: [Emergency Fund, Simpanan, Bajet, Financial Safety Net]
 published: "2026-09-22"
-updated: "2026-09-22"
+updated: "2026-12-22"
 author: "Bajet MY"
-description: "Panduan membina emergency fund berdasarkan perbelanjaan, komitmen dan keadaan kewangan anda."
+description: "Hafiz selalu usik Nurul sebab simpan RM150 sebulan untuk “nanti”. Bulan ke-14, nanti pun sampai. Kisah mereka, dan cara kira simpanan kecemasan korang."
 calculator: "emergency-fund"
 status: "published"
 ---
 
-# Emergency Fund: Berapa Banyak Simpanan Kecemasan Yang Anda Perlukan?
+# Berapa Simpanan Kecemasan Korang Perlu? Kisah Duit “Nanti” Nurul
 
-Kereta rosak, kehilangan pekerjaan, ahli keluarga jatuh sakit atau perbelanjaan besar yang tidak dijangka boleh berlaku pada bila-bila masa.
+"RM150 je sebulan? Bila nak kaya kalau simpan macam tu?"
 
-Emergency fund ialah simpanan yang disediakan khusus untuk menghadapi kejadian tidak dijangka supaya anda tidak perlu bergantung sepenuhnya kepada kad kredit, pinjaman atau wang yang diperuntukkan untuk matlamat lain.
+Hafiz selalu usik Nurul pasal tu.
+
+"Bukan untuk kaya. Untuk nanti."
+
+"Nanti apa?"
+
+"Nanti la."
+
+Nurul kerani. Hafiz rider. Campur gaji bersih mereka, RM3,830 sebulan. Sewa RM900. Makan dan barang dapur RM1,050. Pengasuh anak RM500. Ansuran kereta dan motor RM730. Minyak kereta dan bil RM500.
+
+Tinggal RM150. Itulah yang Nurul simpan.
+
+Bulan kelima, Hafiz ternampak sofa cantik. "Guna duit nanti awak tu la."
+
+"Ini belum nanti lagi."
+
+Bulan kesembilan, TV pula. Jawapan sama.
+
+Bulan keempat belas, hujan lebat, motor Hafiz dilanggar kereta. Kaki retak. Doktor kata sebulan tak boleh kerja.
+
+Malam tu dia tak boleh tidur. Gaji Nurul RM2,030 je. Belanja rumah RM3,680. Motor nak kena baiki lagi, RM320.
+
+![Hafiz tanya kenapa simpan RM150 sebulan, Nurul jawab untuk nanti. Pada bulan ke-14 simpanan mereka RM2,100](assets/nanti-story.png)
+
+"Saya pinjam dengan abang saya la," kata dia. "Malu pun malu la."
+
+Nurul hulur phone. Baki simpanan: RM2,100.
+
+Hafiz tengok lama.
+
+"Ni ke nanti tu?"
+
+"Ni la nanti."
+
+Sebulan lepas tu, hari pertama Hafiz keluar bawa motor balik. Malam baru sampai rumah, baju basah. Dia letak RM20 atas meja.
+
+"Untuk apa ni?" tanya Nurul.
+
+"Untuk nanti."
+
+> **Nota:** Kisah dan bajet ini rekaan.
+
+## Cukup ke duit "nanti" tu?
+
+Cukup-cukup je.
+
+| Bulan Hafiz tak kerja | Jumlah |
+|---|---:|
+| Simpanan (RM150 × 14 bulan) | RM2,100 |
+| Belanja rumah yang tak cukup (RM3,680 − RM2,030) | −RM1,650 |
+| Baiki motor | −RM320 |
+| **Baki** | **RM130** |
+
+Perasan tak, Nurul tak perlu ganti semua belanja RM3,680 tu. Dia cuma perlu tampung bahagian yang gaji dia tak cukup. Tapi kalau Hafiz tak boleh kerja dua bulan, duit tu dah tak cukup. Sebab tu selepas guna, kena isi balik, macam RM20 Hafiz tu.
+
+**Kalau korang rider macam Hafiz:** semak caruman SKSPS PERKESO. Pencarum yang cedera masa bekerja boleh tuntut Faedah Hilang Upaya Sementara untuk tempoh cuti sakit. Jumlahnya ikut pelan caruman, dan ada masa untuk proses, jadi simpanan kecemasan tetap perlu.
+
+## Apa itu emergency fund?
+
+Duit "nanti" Nurul tu ada nama lain: emergency fund, atau simpanan kecemasan. Kereta rosak, kehilangan pekerjaan, ahli keluarga jatuh sakit atau perbelanjaan besar yang tidak dijangka boleh berlaku pada bila-bila masa.
+
+Emergency fund ialah simpanan yang disediakan khusus untuk menghadapi kejadian tidak dijangka supaya korang tidak perlu bergantung sepenuhnya kepada kad kredit, pinjaman atau wang yang diperuntukkan untuk matlamat lain.
 
 ![Infografik Emergency Fund: formula, contoh pengiraan dan rujukan BNM/PIDM](assets/emergency-infographic.png)
 
@@ -98,27 +159,27 @@ KWSP bertujuan menyediakan simpanan jangka panjang untuk persaraan, manakala eme
 
 ## Bagaimana jika saya belum ada emergency fund langsung?
 
-Jangan anggap anda perlu terus mempunyai enam bulan perbelanjaan sebelum mula.
+Jangan anggap korang perlu terus mempunyai enam bulan perbelanjaan sebelum mula.
 
 Mulakan dengan sasaran kecil yang boleh dicapai:
 
 **RM1,000 → RM3,000 → 1 bulan perbelanjaan → 3 bulan → 6 bulan**
 
-Jika sasaran akhir ialah RM18,000 dan anda mampu menyimpan RM500 sebulan:
+Jika sasaran akhir ialah RM18,000 dan korang mampu menyimpan RM500 sebulan:
 
 **RM18,000 ÷ RM500 = 36 bulan**
 
-Anda tidak perlu menunggu tiga tahun untuk mendapat manfaat. Setiap tambahan simpanan meningkatkan buffer anda.
+Korang tidak perlu menunggu tiga tahun untuk mendapat manfaat. Setiap tambahan simpanan meningkatkan buffer korang.
 
 ## Bila emergency fund perlu digunakan?
 
-Gunakan emergency fund apabila menggunakan wang tersebut membantu anda mengelakkan masalah kewangan yang lebih besar.
+Gunakan emergency fund apabila menggunakan wang tersebut membantu korang mengelakkan masalah kewangan yang lebih besar.
 
 Contohnya, jika kereta diperlukan untuk pergi bekerja dan mengalami kerosakan besar, menggunakan sebahagian emergency fund mungkin lebih baik daripada mengambil hutang mahal untuk membayar pembaikan tersebut.
 
 Selepas digunakan, **bina semula emergency fund**.
 
-Jumlah perbelanjaan, pendapatan, keluarga dan komitmen anda juga boleh berubah. Sasaran emergency fund patut disemak semula dari masa ke masa.
+Jumlah perbelanjaan, pendapatan, keluarga dan komitmen korang juga boleh berubah. Sasaran emergency fund patut disemak semula dari masa ke masa.
 
 ## Emergency fund bukan satu-satunya perlindungan
 
@@ -132,19 +193,20 @@ Emergency fund tidak menggantikan semua bentuk perlindungan kewangan. Ia bekerja
 
 Matlamatnya ialah membina beberapa lapisan perlindungan supaya satu kejadian tidak dijangka tidak terus menyebabkan masalah kewangan yang besar.
 
-> **Nota:** Kalkulator Emergency Fund di bawah ialah anggaran pendidikan berdasarkan perbelanjaan bulanan, komitmen, jumlah simpanan semasa dan kemampuan menyimpan setiap bulan. Sasaran sebenar anda bergantung pada keadaan kewangan, pekerjaan, tanggungan dan tahap risiko yang anda selesa tanggung.
+> **Nota:** Kalkulator Emergency Fund di bawah ialah anggaran pendidikan berdasarkan perbelanjaan bulanan, komitmen, jumlah simpanan semasa dan kemampuan menyimpan setiap bulan. Sasaran sebenar korang bergantung pada keadaan kewangan, pekerjaan, tanggungan dan tahap risiko yang korang selesa tanggung.
 
 ## Ringkasan
 
 Sebagai titik permulaan, sasaran **3 hingga 6 bulan perbelanjaan penting** boleh digunakan. PIDM secara khusus menggunakan enam bulan sebagai rujukan dalam bahan literasi kewangannya.
 
-**Perbelanjaan penting bulanan × bilangan bulan yang anda perlukan = sasaran emergency fund**
+**Perbelanjaan penting bulanan × bilangan bulan yang korang perlukan = sasaran emergency fund**
 
-Yang paling penting bukan mencapai angka tertentu dengan cepat. Yang penting ialah mempunyai wang yang boleh dicapai apabila anda benar-benar memerlukannya.
+Yang paling penting bukan mencapai angka tertentu dengan cepat. Yang penting ialah mempunyai wang yang boleh dicapai apabila korang benar-benar memerlukannya.
 
 ## Sumber
 
 - Bank Negara Malaysia — Financial Education Strategy
 - PIDM — Emergency Savings Calculator
+- [PERKESO: Risalah Pekerja Gig (SKSPS)](https://www.perkeso.gov.my/images/sps/risalah/RISALAH_PEKERJA_GIG.pdf)
 - PIDM — How To Start An Emergency Fund
 - KWSP — Pay Yourself First

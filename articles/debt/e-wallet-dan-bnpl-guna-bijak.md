@@ -4,7 +4,7 @@ slug: "e-wallet-dan-bnpl-guna-bijak"
 category: "Hutang & Pinjaman"
 tags: ["E-Wallet", "BNPL", "Digital Payment", "Hutang"]
 published: "2026-09-27"
-updated: "2026-09-27"
+updated: "2026-12-22"
 author: "Bajet MY"
 description: "E-wallet dan Buy Now Pay Later (BNPL) makin popular di Malaysia. Faham cara ia berfungsi, risiko sebenar dan cara guna dengan bijak tanpa terjebak hutang."
 calculator: "monthly-budget"
@@ -29,7 +29,7 @@ E-wallet dan Buy Now Pay Later (BNPL) kini sebahagian besar cara rakyat Malaysia
 
 - Pasaran pembayaran digital Malaysia dijangka meningkat kepada kira-kira **RM291.8 bilion pada 2026**, berbanding RM262.5 bilion pada 2025.
 - **Lebih 80%** rakyat Malaysia kini membeli-belah dalam talian menggunakan e-wallet, kad atau pemindahan bank segera.
-- Pengguna BNPL dijangka melebihi **6 juta orang**, dengan anggaran **RM900 juta** nilai transaksi pada 2026.
+- Pengguna aktif BNPL mencecah **9.2 juta orang** setakat 30 Jun 2026. Dalam enam bulan pertama 2026 sahaja, nilai transaksinya **RM14.7 bilion**, dengan baki belum dibayar **RM6.6 bilion**, menurut Kementerian Kewangan.
 - Rakyat Malaysia menghabiskan purata **3 jam sehari** di media sosial — platform yang semakin menjadi ruang niaga dan promosi BNPL/e-wallet secara langsung.
 
 ## Risiko yang perlu disedari
@@ -77,5 +77,6 @@ E-wallet dan BNPL ialah alat pembayaran moden yang sah dan berguna — tetapi BN
 
 ## Sumber
 
+- [New Straits Times: BNPL transactions rise 22.5pct to RM14.7bil, jawapan Kementerian Kewangan (Oktober 2026)](https://www.nst.com.my/amp/news/nation/2026/10/1560074/bnpl-transactions-rise-225pct-rm147bil)
 - Bank Negara Malaysia — Financial Consumer Alert & panduan literasi kewangan digital
 - Anggaran pasaran pembayaran digital dan penggunaan BNPL Malaysia, 2025–2026

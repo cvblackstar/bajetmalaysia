@@ -55,22 +55,17 @@
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9164251614891507"
      crossorigin="anonymous"></script>
 <link rel="stylesheet" href="fonts.css">
-<link rel="stylesheet" href="theme-glass.css?v=20261118">
-<link rel="stylesheet" href="theme-home.css?v=20261118">
-<script src="site-ui.js?v=20261119" data-skin="home"></script>
+<link rel="stylesheet" href="theme-glass.css?v=20261222b">
+<link rel="stylesheet" href="theme-home.css?v=20261222b">
+<link rel="stylesheet" href="site-chrome.css?v=20261222b">
+<script src="site-ui.js?v=20261224" data-skin="home"></script>
+<noscript><style>.home [role=tabpanel][hidden]{display:grid!important}.reveal{opacity:1!important;transform:none!important}</style></noscript>
 </head>
 <body>
 <header class="site-header">
     <div class="header-inner">
         <a href="index.html" class="logo">Bajet MY</a>
-        <nav class="main-nav">
-            <a href="index.html">Utama</a>
-            <a href="#kalkulator">Kalkulator</a>
-            <a href="permainan.html">Permainan</a>
-            <a href="panduan.html">Panduan</a>
-            <a href="#apps">Apps</a>
-            <a href="tentang-kami.html">Tentang Kami</a>
-        </nav>
+        <nav class="main-nav"><a href="index.html">Utama</a><a href="#kalkulator">Kalkulator</a><a href="permainan.html">Permainan</a><a href="panduan.html">Panduan</a><a href="#apps">Apps</a><a href="tentang-kami.html">Tentang Kami</a></nav>
     </div>
 </header>
 <main class="home">
@@ -78,7 +73,8 @@
     <div>
         <span class="h-badge">🇲🇾 Untuk rakyat Malaysia</span>
         <h1>Urus duit, <mark>senang je.</mark></h1>
-        <p>Kalkulator, panduan dan permainan untuk faham duit korang, plus apps kecil yang memudahkan hidup.</p>
+        <p>Kalkulator, panduan dan permainan untuk faham duit korang, semuanya percuma.</p>
+        
         <div class="h-search"><input id="homeSearch" type="search" placeholder="Cari apa-apa… cuba “rumah” atau “hutang”" autocomplete="off" aria-label="Cari kalkulator, panduan atau apps"><kbd aria-hidden="true">/</kbd><div class="h-results" id="homeResults" hidden></div></div>
         <div class="h-recent" id="homeRecent" hidden>Baru guna: <span id="homeRecentList"></span></div>
     </div>
@@ -97,64 +93,152 @@
     </div>
 </section>
 
-<section class="h-sec reveal" id="kalkulator">
-    <div class="h-head"><h2>Kalkulator</h2><span class="h-tag" style="background:var(--s-o)">15 alat percuma</span><p>Kira sebelum buat keputusan. Masukkan angka korang sendiri, dapat jawapan terus.</p></div>
-    <div class="h-grid">
-        <a href="gaji-bersih.html" class="h-card feat" data-recent><span class="h-ico" aria-hidden="true">💰</span><h3>Gaji Bersih</h3><p>Berapa sebenarnya gaji yang tinggal selepas potongan wajib?</p></a>
-        <a href="dsr.html" class="h-card" data-recent><span class="h-ico" aria-hidden="true">💳</span><h3>DSR</h3><p>Kira nisbah komitmen hutang berbanding pendapatan.</p></a>
-        <a href="kwsp.html" class="h-card" data-recent><span class="h-ico" aria-hidden="true">🏦</span><h3>Simpanan KWSP</h3><p>Anggarkan simpanan persaraan anda berdasarkan caruman.</p></a>
-        <a href="housing.html" class="h-card" data-recent><span class="h-ico" aria-hidden="true">🏠</span><h3>Pinjaman Rumah</h3><p>Anggarkan bayaran bulanan dan jumlah faedah/profit.</p></a>
-        <a href="car.html" class="h-card" data-recent><span class="h-ico" aria-hidden="true">🚗</span><h3>Pinjaman Kereta</h3><p>Lihat anggaran bayaran bulanan sebelum membeli kereta.</p></a>
-        <a href="fuel.html" class="h-card" data-recent><span class="h-ico" aria-hidden="true">⛽</span><h3>Kecekapan Minyak</h3><p>Bandingkan penggunaan dan kos RON95 antara dua kereta.</p></a>
-        <a href="emergency.html" class="h-card" data-recent><span class="h-ico" aria-hidden="true">🛟</span><h3>Dana Kecemasan</h3><p>Berapa banyak simpanan kecemasan yang patut anda ada?</p></a>
-        <a href="budget.html" class="h-card" data-recent><span class="h-ico" aria-hidden="true">📊</span><h3>Bajet Bulanan</h3><p>Lihat ke mana duit anda pergi setiap bulan.</p></a>
-        <a href="pakw.html" class="h-card" data-recent><span class="h-ico" aria-hidden="true">🧾</span><h3>Duit Sara Hidup</h3><p>Anggarkan perbelanjaan bulanan yang diperlukan berdasarkan lokasi dan saiz isi rumah.</p></a>
-        <a href="pelaburan.html" class="h-card" data-recent><span class="h-ico" aria-hidden="true">📈</span><h3>Pertumbuhan Pelaburan</h3><p>Anggarkan pertumbuhan pelaburan anda — sesuai untuk ASB, unit trust dan lain-lain.</p></a>
-        <a href="kos-beli-rumah.html" class="h-card" data-recent><span class="h-ico" aria-hidden="true">🔑</span><h3>Kos Beli Rumah</h3><p>Deposit, duti setem dan yuran guaman — berapa tunai perlu disediakan.</p></a>
-        <a href="jual-rumah.html" class="h-card" data-recent><span class="h-ico" aria-hidden="true">🏷️</span><h3>Untung Jual Rumah</h3><p>Jual rumah subsale untung atau rugi selepas pinjaman, kos jual dan RPGT.</p></a>
-        <a href="bayar-hutang.html" class="h-card" data-recent><span class="h-ico" aria-hidden="true">⛓️</span><h3>Bebas Hutang</h3><p>Bila hutang anda selesai, dan berapa jimat dengan bayaran tambahan.</p></a>
+<section class="h-sec h-first" id="kalkulator">
+    <div class="h-head"><h2>Kira duit korang</h2><span class="h-tag" style="background:var(--s-o)">16 kalkulator percuma</span><p>Mula dengan yang utama, atau pilih ikut topik.</p></div>
+        <div class="h-pills" role="tablist" aria-label="Pilih topik kalkulator">
+            <button type="button" role="tab" id="kira-tab-utama" aria-controls="kira-utama" aria-selected="true"><span aria-hidden="true">🧮</span>Utama</button>
+            <button type="button" role="tab" id="kira-tab-gaji" aria-controls="kira-gaji" aria-selected="false"><span aria-hidden="true">💰</span>Gaji &amp; Bajet</button>
+            <button type="button" role="tab" id="kira-tab-hutang" aria-controls="kira-hutang" aria-selected="false"><span aria-hidden="true">💳</span>Hutang</button>
+            <button type="button" role="tab" id="kira-tab-rumah" aria-controls="kira-rumah" aria-selected="false"><span aria-hidden="true">🏠</span>Rumah</button>
+            <button type="button" role="tab" id="kira-tab-kereta" aria-controls="kira-kereta" aria-selected="false"><span aria-hidden="true">🚗</span>Kereta</button>
+            <button type="button" role="tab" id="kira-tab-simpan" aria-controls="kira-simpan" aria-selected="false"><span aria-hidden="true">🌱</span>Simpan &amp; Bersara</button>
+        </div>
+    <div class="h-grid" role="tabpanel" id="kira-utama" aria-labelledby="kira-tab-utama">
+        <a href="housing.html" class="h-card" data-recent><span class="h-ico" aria-hidden="true">🏠</span><h3>Pinjaman Rumah</h3><p>Ansuran bulanan dan jumlah faedah sampai habis bayar.</p></a>
+        <a href="car.html" class="h-card" data-recent><span class="h-ico" aria-hidden="true">🚗</span><h3>Pinjaman Kereta</h3><p>Ansuran bulanan ikut cara kira baharu, dan kadar flat lama.</p></a>
+        <a href="gaji-bersih.html" class="h-card" data-recent><span class="h-ico" aria-hidden="true">💰</span><h3>Gaji Bersih</h3><p>Berapa masuk akaun selepas KWSP, PERKESO dan PCB.</p></a>
+        <a href="dsr.html" class="h-card" data-recent><span class="h-ico" aria-hidden="true">💳</span><h3>DSR</h3><p>Berapa banyak gaji korang pergi ke hutang.</p></a>
+        <a href="kwsp.html" class="h-card" data-recent><span class="h-ico" aria-hidden="true">🏦</span><h3>Simpanan KWSP</h3><p>Anggaran baki korang bila bersara nanti.</p></a>
+        <a href="kos-beli-rumah.html" class="h-card" data-recent><span class="h-ico" aria-hidden="true">🔑</span><h3>Kos Beli Rumah</h3><p>Deposit, duti setem dan yuran guaman. Berapa tunai perlu ada.</p></a>
+    </div>
+    <div class="h-grid" role="tabpanel" id="kira-gaji" aria-labelledby="kira-tab-gaji" hidden>
+        <a href="gaji-bersih.html" class="h-card" data-recent><span class="h-ico" aria-hidden="true">💰</span><h3>Gaji Bersih</h3><p>Berapa masuk akaun selepas KWSP, PERKESO dan PCB.</p></a>
+        <a href="budget.html" class="h-card" data-recent><span class="h-ico" aria-hidden="true">📊</span><h3>Bajet Bulanan</h3><p>Lihat ke mana duit korang pergi setiap bulan.</p></a>
+        <a href="pakw.html" class="h-card" data-recent><span class="h-ico" aria-hidden="true">🧾</span><h3>Duit Sara Hidup</h3><p>Anggaran belanja sebulan ikut lokasi dan saiz keluarga.</p></a>
+        <a href="kumpulan-pendapatan.html" class="h-card" data-recent><span class="h-ico" aria-hidden="true">🎯</span><h3>B40 / M40 / T20</h3><p>Semak kumpulan pendapatan isi rumah ikut negeri.</p></a>
         <a href="pendapatan-youtube.html" class="h-card" data-recent><span class="h-ico" aria-hidden="true">▶️</span><h3>Pendapatan YouTube</h3><p>Tampal pautan saluran dan anggarkan pendapatan iklan dalam ringgit.</p></a>
-        <a href="kumpulan-pendapatan.html" class="h-card" data-recent><span class="h-ico" aria-hidden="true">🎯</span><h3>B40 / M40 / T20</h3><p>Semak kumpulan pendapatan isi rumah anda mengikut negeri dan Malaysia.</p></a>
+    </div>
+    <div class="h-grid" role="tabpanel" id="kira-hutang" aria-labelledby="kira-tab-hutang" hidden>
+        <a href="dsr.html" class="h-card" data-recent><span class="h-ico" aria-hidden="true">💳</span><h3>DSR</h3><p>Berapa banyak gaji korang pergi ke hutang.</p></a>
+        <a href="bayar-hutang.html" class="h-card" data-recent><span class="h-ico" aria-hidden="true">⛓️</span><h3>Bebas Hutang</h3><p>Bila hutang habis, dan berapa jimat kalau bayar lebih.</p></a>
+    </div>
+    <div class="h-grid" role="tabpanel" id="kira-rumah" aria-labelledby="kira-tab-rumah" hidden>
+        <a href="housing.html" class="h-card" data-recent><span class="h-ico" aria-hidden="true">🏠</span><h3>Pinjaman Rumah</h3><p>Ansuran bulanan dan jumlah faedah sampai habis bayar.</p></a>
+        <a href="kos-beli-rumah.html" class="h-card" data-recent><span class="h-ico" aria-hidden="true">🔑</span><h3>Kos Beli Rumah</h3><p>Deposit, duti setem dan yuran guaman. Berapa tunai perlu ada.</p></a>
+        <a href="jual-rumah.html" class="h-card" data-recent><span class="h-ico" aria-hidden="true">🏷️</span><h3>Untung Jual Rumah</h3><p>Jual rumah subsale untung atau rugi selepas pinjaman, kos jual dan RPGT.</p></a>
+    </div>
+    <div class="h-grid" role="tabpanel" id="kira-kereta" aria-labelledby="kira-tab-kereta" hidden>
+        <a href="car.html" class="h-card" data-recent><span class="h-ico" aria-hidden="true">🚗</span><h3>Pinjaman Kereta</h3><p>Ansuran bulanan ikut cara kira baharu, dan kadar flat lama.</p></a>
+        <a href="fuel.html" class="h-card" data-recent><span class="h-ico" aria-hidden="true">⛽</span><h3>Kecekapan Minyak</h3><p>Bandingkan penggunaan dan kos RON95 antara dua kereta.</p></a>
+    </div>
+    <div class="h-grid" role="tabpanel" id="kira-simpan" aria-labelledby="kira-tab-simpan" hidden>
+        <a href="kwsp.html" class="h-card" data-recent><span class="h-ico" aria-hidden="true">🏦</span><h3>Simpanan KWSP</h3><p>Anggaran baki korang bila bersara nanti.</p></a>
+        <a href="kwsp-retirement.html" class="h-card" data-recent><span class="h-ico" aria-hidden="true">🌴</span><h3>Rancang Persaraan</h3><p>Berapa lama simpanan boleh tahan selepas bersara.</p></a>
+        <a href="pelaburan.html" class="h-card" data-recent><span class="h-ico" aria-hidden="true">📈</span><h3>Pertumbuhan Pelaburan</h3><p>Tengok simpanan bulanan membesar ikut masa.</p></a>
+        <a href="emergency.html" class="h-card" data-recent><span class="h-ico" aria-hidden="true">🛟</span><h3>Dana Kecemasan</h3><p>Berapa simpanan kecemasan yang patut korang ada.</p></a>
+    </div>
+</section>
+
+<section class="h-sec h-mula" id="mula">
+    <div class="h-head"><h2>Tak pasti nak mula mana?</h2><p>Pilih situasi korang. Kami susun tiga langkah pertama.</p></div>
+    <div class="h-start">
+        <div class="h-tabs" role="tablist" aria-label="Pilih situasi">
+            <button type="button" role="tab" id="mula-tab-kerja" aria-controls="mula-kerja" aria-selected="true"><span aria-hidden="true">🎓</span>Baru mula kerja</button>
+            <button type="button" role="tab" id="mula-tab-hutang" aria-controls="mula-hutang" aria-selected="false"><span aria-hidden="true">⛓️</span>Hutang banyak</button>
+            <button type="button" role="tab" id="mula-tab-rumah" aria-controls="mula-rumah" aria-selected="false"><span aria-hidden="true">🏠</span>Nak beli rumah</button>
+            <button type="button" role="tab" id="mula-tab-kereta" aria-controls="mula-kereta" aria-selected="false"><span aria-hidden="true">🚗</span>Nak beli kereta</button>
+            <button type="button" role="tab" id="mula-tab-simpan" aria-controls="mula-simpan" aria-selected="false"><span aria-hidden="true">🌱</span>Susah nak simpan</button>
+            <button type="button" role="tab" id="mula-tab-bersara" aria-controls="mula-bersara" aria-selected="false"><span aria-hidden="true">🌴</span>Fikir pasal bersara</button>
+        </div>
+        <div class="h-path" role="tabpanel" id="mula-kerja" aria-labelledby="mula-tab-kerja">
+            <h3>Baru mula kerja</h3><p>Gaji pertama masuk. Tahu dulu berapa yang betul-betul korang boleh guna.</p>
+            <ol>
+                <li><a href="gaji-bersih.html"><span class="h-ico" aria-hidden="true">💰</span><span><b>Tengok gaji sebenar</b><small>Berapa tinggal selepas KWSP, PERKESO dan PCB</small></span></a></li>
+                <li><a href="budget.html"><span class="h-ico" aria-hidden="true">📊</span><span><b>Bahagikan ikut bajet</b><small>Keperluan, kehendak dan simpanan</small></span></a></li>
+                <li><a href="emergency.html"><span class="h-ico" aria-hidden="true">🛟</span><span><b>Bina dana kecemasan</b><small>Tahu berapa sasaran yang patut</small></span></a></li>
+            </ol>
+            <div class="h-read"><span>Baca juga</span><a href="artikel/graduan-gaji-adil-bajet-2027.html">Graduan, Gaji Patut Berapa? Apa Data DOSM Cakap Sebelum Bajet 2027</a><a href="artikel/peraturan-50-30-20-bajet.html">Peraturan 50/30/20: Kaedah Mudah Bajet Bulanan</a></div>
+        </div>
+        <div class="h-path" role="tabpanel" id="mula-hutang" aria-labelledby="mula-tab-hutang" hidden>
+            <h3>Hutang banyak</h3><p>Tarik nafas dulu. Susun hutang satu-satu, baru nampak jalan keluar.</p>
+            <ol>
+                <li><a href="bayar-hutang.html"><span class="h-ico" aria-hidden="true">⛓️</span><span><b>Kira bila hutang habis</b><small>Dan berapa jimat kalau bayar lebih sikit</small></span></a></li>
+                <li><a href="dsr.html"><span class="h-ico" aria-hidden="true">💳</span><span><b>Semak DSR korang</b><small>Berapa banyak gaji pergi ke hutang</small></span></a></li>
+                <li><a href="budget.html"><span class="h-ico" aria-hidden="true">📊</span><span><b>Cari ruang dalam bajet</b><small>Lihat apa yang boleh dikurangkan</small></span></a></li>
+            </ol>
+            <div class="h-read"><span>Baca juga</span><a href="artikel/snowball-vs-avalanche-bayar-hutang.html">Snowball vs Avalanche: Cara Mana Paling Laju Habiskan Hutang?</a><a href="artikel/skor-kredit-ctos-ccris.html">CTOS &amp; CCRIS: Skor Kredit dan Kesannya Kepada Pinjaman Anda</a></div>
+        </div>
+        <div class="h-path" role="tabpanel" id="mula-rumah" aria-labelledby="mula-tab-rumah" hidden>
+            <h3>Nak beli rumah</h3><p>Deposit cuma sebahagian. Kira semua kos sebelum tandatangan.</p>
+            <ol>
+                <li><a href="dsr.html"><span class="h-ico" aria-hidden="true">💳</span><span><b>Semak kelayakan (DSR)</b><small>Tengok komitmen macam bank tengok</small></span></a></li>
+                <li><a href="kos-beli-rumah.html"><span class="h-ico" aria-hidden="true">🔑</span><span><b>Kira tunai perlu ada</b><small>Deposit, duti setem dan yuran guaman</small></span></a></li>
+                <li><a href="housing.html"><span class="h-ico" aria-hidden="true">🏠</span><span><b>Anggar bayaran bulanan</b><small>Ansuran dan jumlah faedah</small></span></a></li>
+            </ol>
+            <div class="h-read"><span>Baca juga</span><a href="artikel/kos-sebenar-beli-rumah.html">Berapa Sebenarnya Kos Beli Rumah? Bukan Deposit 10% Je</a><a href="artikel/panduan-beli-rumah-due-diligence.html">Panduan Beli Rumah: Semak Sebelum Tandatangan</a></div>
+        </div>
+        <div class="h-path" role="tabpanel" id="mula-kereta" aria-labelledby="mula-tab-kereta" hidden>
+            <h3>Nak beli kereta</h3><p>Ansuran tu baru permulaan. Minyak dan komitmen lain pun kena kira.</p>
+            <ol>
+                <li><a href="car.html"><span class="h-ico" aria-hidden="true">🚗</span><span><b>Kira ansuran bulanan</b><small>Ikut harga, deposit dan tempoh</small></span></a></li>
+                <li><a href="fuel.html"><span class="h-ico" aria-hidden="true">⛽</span><span><b>Banding kos minyak</b><small>Dua kereta, sebelah menyebelah</small></span></a></li>
+                <li><a href="dsr.html"><span class="h-ico" aria-hidden="true">💳</span><span><b>Pastikan masih selesa</b><small>DSR selepas tambah ansuran kereta</small></span></a></li>
+            </ol>
+            <div class="h-read"><span>Baca juga</span><a href="artikel/faham-hutang-sebelum-meminjam.html">Pinjaman 5% Lebih Mahal Daripada 8%? Kisah Dapur Mak Kamal</a><a href="artikel/debt-service-ratio-malaysia.html">DSR Malaysia: Apa Itu Debt Service Ratio dan Bagaimana Ia Dikira?</a></div>
+        </div>
+        <div class="h-path" role="tabpanel" id="mula-simpan" aria-labelledby="mula-tab-simpan" hidden>
+            <h3>Susah nak simpan</h3><p>Bukan salah korang seorang. Mula dengan tahu ke mana duit pergi.</p>
+            <ol>
+                <li><a href="budget.html"><span class="h-ico" aria-hidden="true">📊</span><span><b>Cari ke mana duit pergi</b><small>Bajet bulanan dalam beberapa minit</small></span></a></li>
+                <li><a href="pakw.html"><span class="h-ico" aria-hidden="true">🧾</span><span><b>Banding kos sara hidup</b><small>Ikut lokasi dan saiz isi rumah</small></span></a></li>
+                <li><a href="emergency.html"><span class="h-ico" aria-hidden="true">🛟</span><span><b>Tetapkan sasaran pertama</b><small>Dana kecemasan yang sesuai</small></span></a></li>
+            </ol>
+            <div class="h-read"><span>Baca juga</span><a href="artikel/gaji-naik-tapi-rasa-makin-sempit.html">Gaji Naik, Tapi Kenapa Rasa Makin Sempit?</a><a href="artikel/urus-duit-dan-simpanan-kecemasan.html">Ke Mana Gaji Pergi? Kisah Aiman dan Dua Highlighter</a></div>
+        </div>
+        <div class="h-path" role="tabpanel" id="mula-bersara" aria-labelledby="mula-tab-bersara" hidden>
+            <h3>Fikir pasal bersara</h3><p>Lagi awal mula, lagi ringan. Tengok korang di landasan mana.</p>
+            <ol>
+                <li><a href="kwsp.html"><span class="h-ico" aria-hidden="true">🏦</span><span><b>Unjur simpanan KWSP</b><small>Baki korang bila bersara nanti</small></span></a></li>
+                <li><a href="kwsp-retirement.html"><span class="h-ico" aria-hidden="true">🌴</span><span><b>Rancang persaraan</b><small>Berapa lama simpanan boleh tahan</small></span></a></li>
+                <li><a href="pelaburan.html"><span class="h-ico" aria-hidden="true">📈</span><span><b>Tengok kesan melabur</b><small>Pertumbuhan simpanan bulanan</small></span></a></li>
+            </ol>
+            <div class="h-read"><span>Baca juga</span><a href="artikel/ria-rangka-kesediaan-persaraan-kwsp.html">RIA KWSP 2026: Rangka Kerja Kecukupan Pendapatan Persaraan Baharu</a><a href="artikel/akaun-kwsp-persaraan-sejahtera-fleksibel.html">Akaun KWSP: Persaraan, Sejahtera, Fleksibel — Apa Beza dan Bila Boleh Keluarkan?</a></div>
+        </div>
     </div>
 </section>
 
 <section class="h-sec reveal" id="panduan">
-    <div class="h-head"><h2>Berita &amp; Panduan</h2><span class="h-tag" style="background:var(--s-l)">Terkini</span><p>Berita duit terkini dan panduan langkah demi langkah dalam bahasa yang senang faham.</p></div>
+    <div class="h-head"><h2>Berita &amp; Panduan</h2><span class="h-tag" id="homeCount" style="background:var(--s-l)">Percuma</span><p>Berita duit dan panduan langkah demi langkah dalam bahasa yang senang faham.</p></div>
     <div class="h-news" id="homeNews"><a href="panduan.html" class="glow"><span class="d">Panduan</span><b>Lihat semua berita dan panduan</b><span>Bajet, hutang, rumah, simpanan, persaraan dan cara elak scam.</span></a></div>
     <a class="h-link" href="panduan.html">📚 Semua berita &amp; panduan →</a>
 </section>
 
-<section class="h-sec reveal" id="permainan">
-    <div class="h-head"><h2>Main sambil belajar</h2><span class="h-tag" style="background:var(--s-y)">Baru: Kedai Runcit</span><p>Cuba urus duit dalam permainan yang santai, tanpa risiko duit sebenar.</p></div>
-    <div class="h-grid">
+<section class="h-sec reveal" id="apps">
+    <div class="h-head"><h2>Apps &amp; permainan</h2><span class="h-tag" style="background:var(--s-y)">Baharu</span><p>Apps kecil dari pembina Bajet MY, dan permainan santai untuk belajar urus duit.</p></div>
+    <div class="h-grid h-gamebox" id="permainan">
         <a href="permainan/kedai-runcit/index.html" class="h-card game" data-recent><span class="h-ico" aria-hidden="true">🏪</span><h3>Kedai Runcit Tycoon</h3><p>Buka kedai runcit 3D di taman: beli stok, tetapkan harga dan besarkan kedai dalam 84 hari.</p></a>
         <a href="permainan-kewangan.html" class="h-card game" data-recent><span class="h-ico" aria-hidden="true">🌸</span><h3>Cozy Financial Tycoon</h3><p>Buat gig, latih skill, simpan di bank dan buka bisnes sampai jadi tycoon.</p></a>
     </div>
-    <a class="h-link" href="permainan.html">🎮 Semua permainan →</a>
-</section>
-
-<section class="h-sec reveal" id="apps">
-    <div class="h-head"><h2>Apps</h2><span class="h-tag" style="background:var(--s-y)">Akan datang</span><p>Apps kecil dari pembina Bajet MY. Kini dalam ujian tertutup.</p></div>
     <div class="h-apps">
-        <div class="h-app"><span class="badge">Ujian tertutup</span><span class="h-app-ico" aria-hidden="true">🌳</span><div><h3>Salasilah <small>Family Tree</small></h3><p>Bina dan simpan salasilah keluarga, dari datuk nenek hingga cucu cicit.</p></div></div>
-        <div class="h-app"><span class="badge">Ujian tertutup</span><span class="h-app-ico" aria-hidden="true">🔤</span><div><h3>Sekilas <small>Screen Translator</small></h3><p>Terjemah apa sahaja di skrin telefon dengan sekali sentuh.</p></div></div>
+        <a class="h-app" href="salasilah"><span class="badge">Akan datang</span><span class="h-app-ico" aria-hidden="true">🌳</span><div><h3>Salasilah <small>Family Tree</small></h3><p>Bina dan simpan salasilah keluarga, dari datuk nenek hingga cucu cicit. Lihat lebih lanjut →</p></div></a>
+        <a class="h-app" href="sekilas.html"><span class="badge">Di Google Play</span><span class="h-app-ico" aria-hidden="true">🔤</span><div><h3>Sekilas <small>Screen Translator</small></h3><p>Terjemah apa sahaja di skrin telefon dengan sekali sentuh. Lihat lebih lanjut →</p></div></a>
     </div>
 </section>
 
 <section class="h-sec reveal" id="tentang-kami">
-    <div class="h-head"><h2>Kenapa Bajet MY?</h2><p>Dibina dengan satu tujuan mudah: membantu lebih ramai rakyat Malaysia memahami kewangan mereka dan membuat keputusan dengan lebih yakin.</p></div>
+    <div class="h-head"><h2>Boleh percaya ke?</h2><p>Soalan yang bagus. Ini cara kami buat kerja.</p></div>
     <div class="h-about">
-        <div><span aria-hidden="true">📚</span><b>Literasi kewangan</b><p>Ilmu kewangan yang mudah difahami dan dekat dengan kehidupan harian, daripada gaji dan hutang hingga simpanan dan persaraan.</p></div>
-        <div><span aria-hidden="true">🧮</span><b>Semua alat di satu tempat</b><p>Kalkulator kewangan yang praktikal, daripada gaji bersih, DSR dan bajet bulanan hingga pinjaman, dana kecemasan dan KWSP.</p></div>
-        <div><span aria-hidden="true">🤝</span><b>Untuk masyarakat</b><p>Usaha kecil untuk berkongsi ilmu dan alat yang berguna, supaya lebih ramai boleh merancang masa depan dengan lebih baik.</p></div>
+        <div><span aria-hidden="true">✍️</span><b>Ada orang di sebaliknya</b><p>Bajet MY dikendalikan oleh Mahzuz. Kami terangkan dan kira. Kami bukan bank atau ejen.</p></div>
+        <div><span aria-hidden="true">🔍</span><b>Angka ada sumber</b><p>Kami utamakan BNM, KWSP, LHDN, DOSM dan PIDM. Contoh kiraan disemak semula.</p></div>
+        <div><span aria-hidden="true">🛠️</span><b>Silap, kami betulkan</b><p>Pembetulan dicatat secara terbuka supaya korang tahu apa yang berubah.</p></div>
     </div>
-    <a class="h-link" href="tentang-kami.html">Baca Tentang Kami &amp; Data →</a>
+    <a class="h-link" href="cara-kami-semak.html">Cara kami semak angka →</a>
 </section>
 
 <section class="h-principle reveal"><h2>Kami terangkan. Korang buat keputusan.</h2><p>Bajet MY menyediakan maklumat kewangan untuk tujuan pendidikan dan rujukan umum. Angka yang dipaparkan adalah anggaran dan tidak semestinya tepat.</p></section>
 </main>
-<footer class="site-footer"><div class="footer-inner"><p class="footer-brand">BAJET MY</p><p>Faham Duit. Urus Duit. Rancang Hidup.</p><p>Maklumat di laman ini adalah untuk tujuan pendidikan dan rujukan umum sahaja.</p><p>© 2026 Bajet MY</p></div><p class="footer-policies"><a href="tentang-kami.html#hubungi-kami">Hubungi Kami</a><a href="disclaimer.html">Penafian</a><a href="privacy.html">Privasi</a><a href="affiliate-disclosure.html">Pendedahan Affiliate</a></p>
+<footer class="site-footer"><div class="footer-inner"><p class="footer-brand">BAJET MY</p><p>Faham Duit. Urus Duit. Rancang Hidup.</p><p>Maklumat di laman ini adalah untuk tujuan pendidikan dan rujukan umum sahaja.</p><p>© 2026 Bajet MY</p></div><p class="footer-policies"><a href="tentang-kami.html#hubungi-kami">Hubungi Kami</a><a href="cara-kami-semak.html">Cara Kami Semak</a><a href="disclaimer.html">Penafian</a><a href="privacy.html">Privasi</a><a href="affiliate-disclosure.html">Pendedahan Affiliate</a></p>
 </footer>
-<script src="home.js" defer></script>
+<script src="home.js?v=20261222b" defer></script>
 </body>
 </html>

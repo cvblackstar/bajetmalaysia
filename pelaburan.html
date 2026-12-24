@@ -7,7 +7,7 @@
 <meta name="description" content="Anggarkan pertumbuhan pelaburan anda dari semasa ke semasa — sesuai untuk ASB, unit trust atau simpanan pelaburan jangka panjang lain.">
 <link rel="stylesheet" href="style.css">
 <style>
-.chart-wrap{overflow-x:auto;border:1px solid rgba(0,0,0,.1);border-radius:14px;padding:.75rem;background:rgba(0,0,0,.015)}#growthChart{width:100%;min-width:680px;height:auto;display:block}
+.chart-wrap{overflow-x:auto;border:1px solid rgba(0,0,0,.1);border-radius:14px;padding:.75rem;background:rgba(0,0,0,.015)}#growthChart{width:100%;height:auto;display:block}
 .chart-legend{display:flex;gap:1.5rem;flex-wrap:wrap;margin:.75rem 0 0;font-size:.85rem;opacity:.85}
 .chart-legend span{display:inline-flex;align-items:center;gap:.4rem}
 .chart-legend .swatch{width:14px;height:3px;border-radius:2px;display:inline-block}
@@ -66,20 +66,16 @@
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9164251614891507"
      crossorigin="anonymous"></script>
 <link rel="stylesheet" href="fonts.css">
-<link rel="stylesheet" href="theme-sticker.css?v=20261118">
-<script src="site-ui.js?v=20261119" data-skin="sticker"></script>
+<link rel="stylesheet" href="theme-sticker.css?v=20261222">
+<link rel="stylesheet" href="site-chrome.css?v=20261222b">
+<script src="site-ui.js?v=20261224" data-skin="sticker"></script>
 </head>
 <body>
 
 <header class="site-header">
     <div class="header-inner">
-        <a href="index.html" class="logo">BAJET MY</a>
-        <nav class="main-nav">
-            <a href="index.html">Utama</a>
-            <a href="index.html#kalkulator">Kalkulator</a>
-            <a href="permainan.html">Permainan</a>
-            <a href="panduan.html">Panduan</a>
-        </nav>
+        <a href="index.html" class="logo">Bajet MY</a>
+        <nav class="main-nav"><a href="index.html">Utama</a><a href="index.html#kalkulator">Kalkulator</a><a href="permainan.html">Permainan</a><a href="panduan.html">Panduan</a><a href="index.html#apps">Apps</a><a href="tentang-kami.html">Tentang Kami</a></nav>
     </div>
 </header>
 
@@ -156,7 +152,7 @@
                     </div>
 
                     <div class="chart-wrap">
-                        <svg id="growthChart" viewBox="0 0 900 360" role="img" aria-label="Graf pertumbuhan pelaburan berbanding jumlah disumbangkan"></svg>
+                        <svg id="growthChart" viewBox="0 0 420 300" role="img" aria-label="Graf pertumbuhan pelaburan berbanding jumlah disumbangkan"></svg>
                     </div>
                     <div class="chart-legend">
                         <span><i class="swatch value"></i>Nilai Portfolio</span>
@@ -171,6 +167,30 @@
                 </div>
 
             </div>
+<section class="calc-guide">
+<h2>Macam mana duit tu membesar?</h2>
+<p>Setiap bulan, pulangan ditambah pada baki. Bulan depan, pulangan dikira atas baki yang dah besar sikit. Mula-mula memang tak terasa. Lama-lama, pulangan sendiri mula menghasilkan pulangan.</p>
+<h2>Contoh: mula RM1,000, tambah RM200 sebulan</h2>
+<p>Andaian pulangan 5% setahun.</p>
+<div class="tbl"><table><thead><tr><th>Tempoh</th><th>Duit sendiri</th><th>Pertumbuhan</th><th>Jumlah</th></tr></thead><tbody>
+<tr><td>10 tahun</td><td>RM25,000</td><td>RM7,703</td><td>RM32,703</td></tr><tr><td>20 tahun</td><td>RM49,000</td><td>RM35,919</td><td>RM84,919</td></tr><tr><td>30 tahun</td><td>RM73,000</td><td>RM97,919</td><td>RM170,919</td></tr></tbody></table></div>
+<p>Dalam 10 tahun pertama, kebanyakan duit datang daripada korang sendiri. Selepas 30 tahun, <strong>pertumbuhan dah lebih besar daripada semua yang korang simpan</strong>.</p>
+<h2>Jangan percaya satu kadar sahaja</h2>
+<p>Tiada siapa tahu pulangan 20 tahun akan datang. Jadi kira tiga kali, bukan sekali. Ini contoh yang sama untuk 20 tahun:</p>
+<div class="tbl"><table><thead><tr><th>Kadar setahun</th><th>Jumlah selepas 20 tahun</th></tr></thead><tbody><tr><td>3% (berhati-hati)</td><td>RM67,481</td></tr><tr><td>5% (sederhana)</td><td>RM84,919</td></tr><tr><td>7% (optimis)</td><td>RM108,224</td></tr></tbody></table></div>
+<p>Kalau rancangan korang cuma menjadi pada 7%, rancangan itu terlalu rapuh.</p>
+<h2>Dua perkara yang makan pulangan</h2>
+<ul><li><strong>Yuran.</strong> Kalau yuran tahunan 1.5%, pulangan 5% tinggal 3.5%. Jumlah selepas 20 tahun jatuh daripada RM84,919 ke lebih kurang RM71,400.</li><li><strong>Harga barang naik.</strong> Dengan inflasi 3% setahun, RM84,919 dalam 20 tahun cuma boleh beli apa yang RM47,000 boleh beli hari ini.</li></ul>
+<h2>Soalan lazim</h2>
+<details><summary>Kadar berapa untuk ASB?</summary><p>ASB mengumumkan 6.00 sen seunit untuk 2026 dan 5.75 sen untuk 2025. Kadar berubah setiap tahun dan tak dijamin. Kalkulator ini menambah pulangan setiap bulan, manakala ASB membayar sekali setahun, jadi jawapan di sini mungkin tinggi sedikit.</p></details>
+<details><summary>Ada pelaburan yang janji 10% sebulan. Boleh masukkan?</summary><p>Kalkulator boleh kira apa-apa nombor, tapi pelaburan sah tak menjanjikan pulangan macam itu. Semak dulu di <a href="https://www.sc.com.my/investment-checker" target="_blank" rel="noopener">Investment Checker Suruhanjaya Sekuriti</a>, dan baca <a href="artikel/elak-scam-dan-semak-entiti.html">kisah Faizal</a>.</p></details>
+<details><summary>Patut melabur atau bayar hutang dulu?</summary><p>Kalau hutang kad kredit korang kena faedah 15% hingga 18% setahun, membayarnya biasanya lebih berbaloi daripada pelaburan 5%. Kira dengan <a href="bayar-hutang.html">kalkulator bebas hutang</a>.</p></details>
+<details><summary>Duit kecemasan boleh dilabur?</summary><p>Elok jangan. Nilai pelaburan boleh jatuh tepat masa korang perlukan duit. Asingkan <a href="emergency.html">dana kecemasan</a> dulu.</p></details>
+<h2>Sumber</h2>
+<ul class="src"><li><a href="https://berita.rtm.gov.my/niaga/senarai-berita-niaga/senarai-artikel/asb-umum-dividen-6-00-sen-seunit-tertinggi-dalam-tujuh-tahun/" target="_blank" rel="noopener">RTM: ASB umum dividen 6.00 sen seunit bagi 2026</a></li><li><a href="https://berita.rtm.gov.my/?p=204772" target="_blank" rel="noopener">RTM: Dividen ASB 2025 kekal 5.75 sen seunit</a></li></ul>
+<p class="src">Contoh dikira oleh Bajet MY. Ini bukan nasihat pelaburan. <a href="cara-kami-semak.html">Cara kami semak angka</a>.</p>
+</section>
+
 
         </div>
     </section>
@@ -182,9 +202,9 @@
         <p>Faham Duit. Urus Duit. Rancang Hidup.</p>
         <p>© 2026 Bajet MY</p>
     </div>
-<p class="footer-policies"><a href="tentang-kami.html#hubungi-kami">Hubungi Kami</a><a href="disclaimer.html">Penafian</a><a href="privacy.html">Privasi</a><a href="affiliate-disclosure.html">Pendedahan Affiliate</a></p>
+<p class="footer-policies"><a href="tentang-kami.html#hubungi-kami">Hubungi Kami</a><a href="cara-kami-semak.html">Cara Kami Semak</a><a href="disclaimer.html">Penafian</a><a href="privacy.html">Privasi</a><a href="affiliate-disclosure.html">Pendedahan Affiliate</a></p>
 </footer>
 
-<script src="pelaburan.js"></script>
+<script src="pelaburan.js?v=20261222"></script>
 </body>
 </html>

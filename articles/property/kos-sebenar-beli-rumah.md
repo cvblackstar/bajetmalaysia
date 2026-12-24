@@ -4,7 +4,7 @@ slug: "kos-sebenar-beli-rumah"
 category: "Rumah & Hartanah"
 tags: ["Beli Rumah", "Duti Setem", "Yuran Guaman", "Rumah Pertama"]
 published: "2026-09-30"
-updated: "2026-09-30"
+updated: "2026-12-22"
 author: "Bajet MY"
 description: "Selain deposit 10%, pembeli rumah perlu sediakan duti setem dan yuran guaman. Contoh pengiraan untuk rumah RM400,000, termasuk pengecualian pembeli rumah pertama."
 calculator: "kos-beli-rumah"
@@ -56,9 +56,21 @@ Maksudnya, selain deposit, ada **RM19,060** lagi — hampir 5% daripada harga ru
 
 ## Pembeli rumah pertama? Boleh jimat duti setem
 
-Di bawah pengecualian pembeli rumah pertama (i-MILIKI), warganegara yang tidak pernah memiliki rumah kediaman boleh dapat **pengecualian 100% duti setem** — untuk MOT dan perjanjian pinjaman — bagi rumah berharga sehingga **RM500,000**, dengan SPA ditandatangani antara 1 Januari 2026 hingga 31 Disember 2027.
+Warganegara yang belum pernah memiliki rumah kediaman boleh dapat pengecualian duti setem untuk pindah milik (MOT) dan perjanjian pinjaman. Bajet 2027 meluaskan had harga rumah yang layak:
+
+| Harga rumah | SPA dalam 2026 | SPA 1 Januari 2027 hingga 31 Disember 2030 |
+|---|---|---|
+| Sehingga RM500,000 | Dikecualikan 100% | Dikecualikan 100% |
+| RM500,001 hingga RM750,000 | Tiada | 100% untuk RM500,000 pertama, 50% untuk baki |
 
 Untuk contoh RM400,000 di atas, ini menjimatkan **RM8,800**. Jumlah perlu disediakan turun kepada **RM50,260**. Yuran guaman masih perlu dibayar.
+
+Untuk rumah **RM750,000**, LHDN beri contoh ini: duti MOT biasa ialah RM16,500. Dengan pengecualian baharu, pembeli bayar **RM3,750** sahaja. Jadi kalau rumah yang korang nak beli berharga lebih RM500,000, tarikh tandatangan SPA memang penting.
+
+Dua perkara yang ramai tak tahu:
+
+- Orang yang dapat rumah melalui **warisan atau hadiah** dianggap sudah memiliki rumah, jadi tidak layak.
+- Setakat Disember 2026, LHDN berkata perintah pengecualian baharu ini dijangka diwartakan sebelum hujung bulan. Sahkan dengan peguam sebelum tandatangan.
 
 ## Tips sebelum beli
 
@@ -71,6 +83,8 @@ Guna Kalkulator Kos Beli Rumah Bajet MY untuk kira berdasarkan harga rumah dan m
 
 ## Sumber
 
-- Akta Setem 1949 — kadar duti setem pindah milik
-- Solicitors' Remuneration Order 2023 (Jadual A, Semenanjung Malaysia)
-- Pengecualian duti setem pembeli rumah pertama (i-MILIKI), Bajet 2026
+- [Berita Harian: LHDN terangkan pengecualian duti setem hingga RM750,000 (Disember 2026)](https://www.bharian.com.my/bisnes/hartanah/2026/12/1741753/pengecualian-duti-setem-rumah-pertama-hingga-rm750000-bermula)
+- [Kementerian Kewangan: Ucapan Belanjawan MADANI Kelima (2027)](https://www.mof.gov.my/portal/ms/berita/ucapan/ucapan-belanjawan-madani-kelima-2027)
+- [RinggitPlus: Budget 2026 stamp duty exemptions extended](https://ringgitplus.com/en/blog/budget-2026/budget-2026-stamp-duty-exemptions-extended-for-homebuyers.html)
+- [PwC Malaysia: Stamp duty rates](https://www.pwc.com/my/en/publications/mtb/stamp-duty.html)
+- [Malay Mail: Solicitors' Remuneration Order 2023, kadar 1.25% dan 1%](https://www.malaymail.com/news/malaysia/2023/07/13/property-fees-to-increase-after-changes-to-lawyers-rules-but-buyers-might-get-higher-discounts/79453)

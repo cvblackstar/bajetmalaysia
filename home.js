@@ -8,7 +8,8 @@
   const fmtDate = d => { const [y, m, day] = String(d).split("-"); return day ? `${+day} ${MONTHS[+m - 1]} ${y}` : d; };
 
   // Indeks carian: kad kalkulator & permainan (dari HTML), apps, kemudian artikel bila data dimuatkan
-  const index = [...document.querySelectorAll(".h-card")].map(a => ({
+  const seen = new Set();
+  const index = [...document.querySelectorAll(".h-card")].filter(a => !seen.has(a.getAttribute("href")) && seen.add(a.getAttribute("href"))).map(a => ({
     href: a.getAttribute("href"), ico: a.querySelector(".h-ico").textContent, title: a.querySelector("h3").textContent,
     text: a.querySelector("p").textContent, kind: a.classList.contains("game") ? "Permainan" : "Kalkulator"
   }));
@@ -50,6 +51,33 @@
   });
   paintRecent();
 
+  // Kumpulan tab: semua panel ada dalam HTML; JS tunjuk satu sahaja
+  const setupTabs = (selector, prefix, key, eventName, param) => {
+    const tabs = [...document.querySelectorAll(selector + " [role=tab]")];
+    if (!tabs.length) return;
+    const pick = (tab, focus) => {
+      tabs.forEach(t => {
+        const on = t === tab;
+        t.setAttribute("aria-selected", on); t.tabIndex = on ? 0 : -1;
+        $(t.getAttribute("aria-controls")).hidden = !on;
+      });
+      if (focus) tab.focus();
+    };
+    pick((key && tabs.find(t => t.id === read(key, ""))) || tabs[0]);
+    tabs.forEach((tab, i) => {
+      tab.addEventListener("click", () => {
+        pick(tab); if (key) write(key, tab.id);
+        if (typeof window.gtag === "function") window.gtag("event", eventName, { [param]: tab.id.replace(prefix, "") });
+      });
+      tab.addEventListener("keydown", e => {
+        const step = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[e.key];
+        if (step) { e.preventDefault(); pick(tabs[(i + step + tabs.length) % tabs.length], true); }
+      });
+    });
+  };
+  setupTabs(".h-tabs", "mula-tab-", "bmySituasi", "pick_situation", "situation");
+  setupTabs(".h-pills", "kira-tab-", "", "pick_calculator_topic", "topic");
+
   // Kalkulator mini: anggaran ringkas sebelum PCB (KWSP 11%, PERKESO 0.5% & SIP 0.2% atas gaji sehingga RM6,000)
   const gross = $("miniGross");
   const fmt = v => "RM" + v.toLocaleString("ms-MY", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
@@ -68,6 +96,7 @@
   fetch("data/articles.json", { cache: "no-cache" }).then(r => r.ok ? r.json() : []).then(all => {
     const published = all.filter(a => a.status === "published");
     published.forEach(a => index.push({ href: `artikel/${encodeURIComponent(a.slug)}.html`, ico: a.type === "berita" ? "📰" : a.type === "sudut-pandang" ? "💭" : "📘", title: a.title, text: `${a.description} ${a.category} ${(a.tags || []).join(" ")}`, kind: a.type === "berita" ? "Berita" : a.type === "sudut-pandang" ? "Sudut Pandang" : "Panduan" }));
+    if (published.length) $("homeCount").textContent = `${published.length} artikel`;
     const latest = [...published].sort((a, b) => String(b.published).localeCompare(String(a.published))).slice(0, 3);
     if (latest.length) $("homeNews").innerHTML = latest.map(a => `<a class="glow" href="artikel/${encodeURIComponent(a.slug)}.html"><span class="d">${a.type === "berita" ? "Berita" : a.type === "sudut-pandang" ? "Sudut Pandang" : "Panduan"} · ${fmtDate(a.published)}</span><b>${esc(a.title)}</b><span>${esc(a.description)}</span></a>`).join("");
     if (input.value) run();

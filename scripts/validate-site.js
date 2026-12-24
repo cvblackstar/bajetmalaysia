@@ -29,7 +29,7 @@ function checkLocalReference(sourceFile, value, kind) {
   const sourceDir = path.dirname(sourceFile);
   const target = path.normalize(path.join(sourceDir, clean));
   if (target.startsWith('..')) return;
-  if (!exists(target)) fail(`${sourceFile}: broken ${kind} -> ${value}`);
+  if (!exists(target) && !exists(`${target}.html`)) fail(`${sourceFile}: broken ${kind} -> ${value}`);
 }
 
 function walk(dir) {
@@ -106,13 +106,24 @@ if (exists(OUT_DIR)) {
   }
 }
 
+// 2b. Ensure the two Salasilah pages match their shared template.
+const salasilahNote = 'run node scripts/build-salasilah.js';
+try {
+  for (const page of require('./build-salasilah.js').buildSalasilahPages()) {
+    if (!exists(page.file)) fail(`${page.file}: missing (${salasilahNote})`);
+    else if (fs.readFileSync(path.join(root, page.file), 'utf8') !== page.html) fail(`${page.file}: out of date (${salasilahNote})`);
+  }
+} catch (error) {
+  fail(`scripts/build-salasilah.js: ${error.message}`);
+}
+
 // 3. Ensure every public page and published article is listed in sitemap.xml.
 const sitemap = exists('sitemap.xml') ? fs.readFileSync(path.join(root, 'sitemap.xml'), 'utf8') : '';
 const sitemapNote = 'run node scripts/build-sitemap.js';
 for (const page of fs.readdirSync(root).filter(name => name.endsWith('.html'))) {
   if (page === '404.html' || page === 'article.html') continue;
   const loc = page === 'index.html' ? 'https://bajetmy.my/' : `https://bajetmy.my/${page}`;
-  if (!sitemap.includes(`<loc>${loc}</loc>`)) fail(`sitemap.xml: missing ${page} (${sitemapNote})`);
+  if (!sitemap.includes(`<loc>${loc}</loc>`) && !sitemap.includes(`<loc>${loc.replace(/\.html$/, '')}</loc>`)) fail(`sitemap.xml: missing ${page} (${sitemapNote})`);
 }
 for (const article of articles) {
   if (article.status === 'published' && !sitemap.includes(`<loc>https://bajetmy.my/${OUT_DIR}/${article.slug}.html</loc>`)) {

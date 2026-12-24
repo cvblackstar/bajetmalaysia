@@ -1,79 +1,93 @@
 ---
-title: "Scam Cinta: Bila Kasih Sayang Direka Untuk Kosongkan Akaun Bank Anda"
+title: "Scam Cinta: Kisah Kak Lina dan Tanda Yang Dia Terlepas Pandang"
 slug: "scam-cinta-romance-scam-online"
 category: "Keselamatan Kewangan"
 tags: ["Scam Cinta", "Romance Scam", "Scam Online", "Keselamatan Kewangan"]
 published: "2026-09-27"
-updated: "2026-09-27"
+updated: "2026-12-22"
 author: "Bajet MY"
-description: "Kenali cara scam cinta (romance scam) beroperasi sepenuhnya secara online — daripada kenalan di media sosial sehingga permintaan wang — dan cara melindungi diri."
+description: "Adam ucap selamat pagi setiap hari. Enam minggu kemudian, dia minta RM300. Ini kisah Kak Lina, tanda scam yang tersembunyi di dalamnya, dan apa korang patut buat."
 calculator: ""
 status: "published"
 ---
 
-# Scam Cinta: Bila Kasih Sayang Direka Untuk Kosongkan Akaun Bank Anda
+# Scam Cinta: Kisah Kak Lina dan Tanda Yang Dia Terlepas Pandang
 
-![Infografik scam cinta: peringkat romance scam dan tanda amaran](assets/scam-cinta-infographic.png)
+Setiap pagi pukul 6:48, telefon Kak Lina berbunyi.
 
-Ia bermula dengan mesej mesra di Facebook, Instagram, atau aplikasi *dating*. Perbualan jadi rapat dalam masa singkat — panggilan video jarang atau tak pernah berlaku sebab "signal teruk" atau "kerja di luar negara". Beberapa minggu kemudian, satu permintaan kecil muncul: tambang penerbangan, yuran kastam untuk parcel, atau bantu selesaikan "kecemasan". Itu bukan cinta — itu **scam cinta (romance scam)**, dan ia salah satu scam kewangan paling menghancurkan dari segi emosi dan wang di Malaysia hari ini.
+"Selamat pagi. Dah sarapan? Jangan skip tau."
+
+Sejak bercerai tiga tahun lepas, tak ada siapa tanya dia dah makan ke belum. Adam tanya. Setiap hari.
+
+![Perbualan antara Adam dan Kak Lina: mula-mula ucapan selamat pagi, kemudian permintaan RM300](assets/scam-cinta-story.png)
+
+Adam kata dia jurutera di pelantar minyak. Bila Kak Lina ajak video call, signal teruk. Bila ajak jumpa, bulan depan. Tapi suara dia ada. Doa dia ada. Janji dia pun ada.
+
+Minggu keenam, Adam segan-segan minta **RM300**. Kad dia kena block. Kak Lina bagi. RM300 je.
+
+Lepas tu **RM250**, tambah duit tambang nak balik jumpa dia.
+
+Lepas tu **RM400**. Hadiah untuk Kak Lina tersangkut di kastam.
+
+"Jangan bagitahu adik awak dulu. Nanti dia salah faham."
+
+Malam tu, adik dia ternampak resit pindahan. Dia ambil gambar profil Adam dan cari di internet. Gambar tu milik orang lain. Seorang bapa anak dua, di negara lain, yang tak pernah kenal Kak Lina.
+
+RM950 hilang. Duit belanja dapur sebulan. Tapi bukan itu yang buat Kak Lina menangis.
+
+Esoknya, pukul 6:48 pagi, telefon dia senyap.
+
+> **Nota:** Kisah ini rekaan, berdasarkan taktik scam cinta yang sebenar.
+
+## Tanda yang Kak Lina terlepas pandang
+
+Baca balik kisah tadi. Setiap langkah Adam ada tujuannya.
+
+| Dalam kisah | Taktik sebenar |
+|---|---|
+| Mesej selamat pagi setiap hari | Perhatian melampau supaya korang cepat rapat |
+| Kerja di pelantar minyak, signal teruk | Alasan siap untuk elak video call dan berjumpa |
+| Mula dengan RM300 | Uji dulu sama ada korang akan bagi |
+| RM250, kemudian RM400 | Minta lagi, dengan sebab baru setiap kali |
+| Jangan bagitahu adik | Jauhkan korang daripada orang yang boleh nampak penipuan itu |
+
+Tanda paling jelas: **orang yang korang tak pernah jumpa mula minta duit**, walaupun sikit.
 
 !video[Contoh ringkas bagaimana scam cinta berlaku, dan tanda amaran utama untuk dikenali](assets/scam-cinta-video.mp4)
 
-## Bagaimana scam cinta beroperasi
+## Kenapa orang bijak pun boleh terkena
 
-Scam cinta biasanya melalui beberapa fasa yang direka dengan teliti:
+Sebab penipu tak serang akal. Dia serang rasa sunyi. Ada yang ambil masa berminggu-minggu atau berbulan-bulan sebelum minta duit, jadi bila permintaan itu datang, ia rasa macam tolong orang tersayang.
 
-**1. Pemilihan sasaran**
-Penipu menyasarkan profil media sosial yang menunjukkan tanda kesunyian, baru bercerai/kematian pasangan, atau aktif di aplikasi *dating*.
+Kak Lina rugi RM950, dan itu pun sebab adik dia perasan awal. Ramai yang rugi jauh lebih banyak. Polis merekodkan **251 kes dengan kerugian lebih RM6.6 juta** antara Januari dan Mac 2026. Purata kasarnya sekitar RM26,000 satu kes.
 
-**2. "Love bombing"**
-Perhatian intensif dan pujian berlebihan dalam masa singkat — mesej sepanjang hari, panggilan suara kerap, janji masa depan bersama. Ini reka bentuk sengaja untuk bina ikatan emosi pantas sebelum mangsa sempat berfikir kritis.
+Pada Januari 2026 pula, 60% mangsa ialah wanita dan 72% berumur 30 hingga 50 tahun.
 
-**3. Alasan tak boleh jumpa/video call**
-Watak biasa: askar/tentera bertugas luar negara, jurutera minyak di pelantar (oil rig), doktor dalam misi kemanusiaan. Semua alasan ini menerangkan kenapa tiada panggilan video jelas dan kenapa perlu "sabar" sebelum bertemu.
+## Apa korang boleh buat sebelum percaya
 
-**4. Kecemasan atau permintaan berperingkat**
-Permintaan pertama biasanya kecil ("tolong bayar bil hospital anak saya") untuk uji kesediaan mangsa. Jika berjaya, permintaan seterusnya membesar — yuran kastam parcel mahal, "cukai" untuk keluarkan wang tersekat, atau pelaburan bersama (kombinasi dengan scam pelaburan, dikenali sebagai *pig butchering scam*).
+- **Cari gambar profil dia di internet.** Guna Google Lens, macam adik Kak Lina buat.
+- **Minta video call awal.** Sekali signal teruk, biasa. Setiap kali, itu jawapannya.
+- **Cerita pada seorang yang korang percaya.** Kalau dia minta rahsiakan, lagi kuat sebab untuk cerita.
+- **Jangan hantar duit** kepada orang yang belum pernah korang jumpa.
+- **Semak nombor akaun** di portal Semak Mule PDRM sebelum buat apa-apa pindahan.
 
-**5. Isolasi sosial**
-Penipu sering menggalakkan mangsa rahsiakan hubungan daripada keluarga/rakan — supaya tiada sesiapa sempat beri amaran atau nasihat objektif.
+## Dah terlanjur hantar duit?
 
-## Tanda amaran scam cinta
+1. **Hubungi bank korang dan NSRC di talian 997 segera.** Lagi cepat dilaporkan, lagi besar peluang duit itu sempat disekat.
+2. **Simpan semua bukti:** perbualan, nombor telefon, nombor akaun dan resit pindahan.
+3. **Buat laporan polis.**
+4. **Berhenti balas mesej dia.** Kadang-kadang ada orang lain muncul dan tawarkan untuk dapatkan balik duit korang dengan bayaran. Itu pun scam.
 
-- ⚠️ Nyatakan cinta atau rancang masa depan dalam masa beberapa hari/minggu tanpa pernah bertemu
-- ⚠️ Sentiasa ada alasan kukuh kenapa tidak boleh panggilan video atau bertemu bersemuka
-- ⚠️ Profil/gambar kelihatan terlalu sempurna — cuba buat carian imej terbalik (reverse image search) untuk semak kesahihan
-- ⚠️ Mula minta wang — walau kecil pada mulanya — untuk "kecemasan", tambang, atau yuran
-- ⚠️ Menggalakkan pindah perbualan ke platform peribadi (WhatsApp/Telegram) dengan cepat
-- ⚠️ Minta dirahsiakan daripada keluarga/rakan
-- ⚠️ Ajak sertai "peluang pelaburan" bersama — tanda kombinasi dengan scam pelaburan
+Jangan malu untuk melapor. Yang salah ialah orang yang menipu, bukan yang percaya.
 
-## Kenapa ramai terjebak walaupun bijak
-
-Scam cinta bukan tentang kebodohan mangsa — ia direka khusus untuk mengeksploitasi keperluan asas manusia untuk disayangi dan didengari. Penipu sering:
-
-- Meluangkan **berbulan-bulan** membina kepercayaan sebelum minta wang pertama
-- Guna skrip psikologi yang telah terbukti berkesan merentas ribuan mangsa
-- Menyasarkan waktu mangsa paling terdedah secara emosi (kesunyian, kehilangan pasangan, tekanan hidup)
-
-## Cara lindungi diri
-
-1. **Buat carian imej terbalik** untuk gambar profil sebelum percaya sepenuhnya — ramai scam guna gambar orang lain yang dicuri
-2. **Insist panggilan video awal** dan perhatikan sebarang alasan berulang untuk mengelaknya
-3. **Jangan sesekali hantar wang** kepada seseorang yang belum pernah anda temui secara bersemuka
-4. **Berkongsi dengan keluarga/rakan** tentang hubungan baru — pandangan luar sering kesan tanda bahaya yang anda mungkin terlepas pandang kerana terlibat emosi
-5. **Waspada bila diminta rahsiakan hubungan** — ini corak kawalan biasa dalam scam cinta
-6. **Semak nombor akaun bank/e-wallet** yang diminta terhadap senarai laporan scam awam sebelum buat pemindahan
-
-## Dah terlanjur hantar wang?
-
-Segera hubungi bank untuk cuba sekat/tarik balik pemindahan, simpan semua bukti perbualan dan bukti pemindahan, dan buat laporan polis serta laporan kepada Pusat Respons Siber Kebangsaan (NC4 / CyberSecurity Malaysia). Jangan biarkan rasa malu menghalang anda melaporkan — semakin awal dilaporkan, semakin tinggi peluang bank/pihak berkuasa boleh bertindak.
+![Infografik scam cinta: peringkat romance scam dan tanda amaran](assets/scam-cinta-infographic.png)
 
 ## Ringkasan
 
-Scam cinta mengeksploitasi keperluan emosi manusia melalui hubungan yang direka sepenuhnya secara online — lengkap dengan "love bombing", alasan tidak boleh bertemu, dan permintaan wang berperingkat. Tanda paling jelas: seseorang yang belum pernah anda temui bersemuka mula minta wang, walau atas alasan sekecil mana pun. Sentiasa insist panggilan video, jangan rahsiakan hubungan baru daripada orang tersayang, dan jangan sesekali hantar wang kepada seseorang yang wujudnya hanya di skrin telefon anda.
+Scam cinta jarang bermula dengan duit. Ia bermula dengan "dah sarapan?". Kalau ada orang yang tak pernah korang jumpa mula minta duit atau minta rahsia, berhenti dulu dan cerita pada seseorang. Kalau dah terhantar, call bank dan 997.
 
 ## Sumber
 
-- Polis Diraja Malaysia (PDRM) — Amaran Scam Cinta / Romance Scam
-- CyberSecurity Malaysia — Pusat Respons Siber Kebangsaan (NC4)
+- [New Straits Times: 251 kes love scam, kerugian lebih RM6.6 juta (12 April 2026)](https://www.nst.com.my/amp/news/nation/2026/04/1416223/romance-scams-exploit-emotions-and-trust-causing-rm66mil-losses-police)
+- [RTM: Wanita catat 60 peratus mangsa love scam, statistik JSJK Januari 2026](https://berita.rtm.gov.my/kes/senarai-berita-kes/senarai-artikel/wanita-catat-60-peratus-mangsa-love-scam-januari-lalu/)
+- Polis Diraja Malaysia (PDRM): Semak Mule dan talian NSRC 997

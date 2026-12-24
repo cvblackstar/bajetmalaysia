@@ -4,7 +4,7 @@ slug: "skim-piramid-rekrut-bukan-jualan"
 category: "Keselamatan Kewangan"
 tags: ["Skim Piramid", "MLM", "Scam", "Get Rich Quick"]
 published: "2026-09-27"
-updated: "2026-09-27"
+updated: "2026-12-22"
 author: "Bajet MY"
 description: "Kenali perbezaan antara perniagaan direct selling yang sah dengan skim piramid — di mana pendapatan sebenar datang dari rekrut ahli baru, bukan jualan produk."
 calculator: ""
@@ -38,8 +38,8 @@ Ini bukan pandangan, ini matematik mudah. Katakan setiap ahli perlu rekrut 5 ora
 - Peringkat 3: 25 orang
 - Peringkat 4: 125 orang
 - Peringkat 5: 625 orang
-- Peringkat 8: **lebih 390,000 orang**
-- Peringkat 12: **lebih 244 juta orang** — melebihi populasi Malaysia berkali-kali ganda
+- Peringkat 9: **lebih 390,000 orang**
+- Peringkat 13: **lebih 244 juta orang** — melebihi populasi Malaysia berkali-kali ganda
 
 Dalam masa beberapa peringkat sahaja, skim akan kehabisan manusia baru untuk direkrut. Apabila rekrutmen berhenti, **majoriti ahli di peringkat bawah — iaitu majoriti besar peserta — akan rugi wang mereka**. Hanya segelintir di peringkat atas (biasanya pengasas dan pelopor awal) yang benar-benar untung.
 

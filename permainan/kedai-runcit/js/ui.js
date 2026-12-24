@@ -309,7 +309,7 @@ KR.ui = (function () {
         '<div class="big-num' + (B.balance < 0 ? ' neg' : '') + '">' + rm(B.balance) + '</div>' +
         (B.balance < 0 ? '<p class="hint">' + t('Korang mula dengan pinjaman bank {v} tanpa faedah. Simpan duit di sini untuk bayar balik. Simpanan mula dapat pulangan bila baki lebih dari RM0.', { v: rm0(C.startLoan) }) + '</p>' : '') +
         '<p class="hint">' + t('Pulangan {p}% sehari atas baki dalam bank, dibayar setiap malam. Jumlah dapat setakat ini: {e}.', { p: +(rate * 100).toFixed(2), e: rm(B.earned || 0) }) + '</p>' +
-        (B.balance ? '<p class="hint">' + t('Malam ini dijangka dapat {v}.', { v: rm(S.round2(B.balance * rate)) }) + '</p>' : '') +
+        (B.balance > 0 ? '<p class="hint">' + t('Malam ini dijangka dapat {v}.', { v: rm(S.round2(B.balance * rate)) }) + '</p>' : '') +
       '</div></div>' +
       '<div class="card"><h4>' + t(B.balance < 0 ? 'Bayar balik / simpan' : 'Simpan') + ' <small>' + t('(duit boleh simpan: {v})', { v: rm(free) }) + '</small></h4><div class="bank-btns">' + btns('in', free) + '</div>' +
       '<h4>' + t('Keluarkan') + '</h4><div class="bank-btns">' + btns('out', Math.max(0, B.balance)) + '</div>' +

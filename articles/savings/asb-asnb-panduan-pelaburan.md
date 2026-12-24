@@ -4,7 +4,7 @@ slug: "asb-asnb-panduan-pelaburan"
 category: "Simpanan & Pelaburan"
 tags: ["ASB", "ASNB", "Pelaburan", "Dividen"]
 published: "2026-09-25"
-updated: "2026-09-25"
+updated: "2026-12-22"
 author: "Bajet MY"
 description: "Panduan asas melabur dalam ASB — cara ia berfungsi, dividen, pembiayaan ASB (ASB loan) dan risiko yang perlu difahami."
 calculator: "pelaburan"
@@ -15,7 +15,7 @@ status: "published"
 
 Amanah Saham Bumiputera (ASB), diuruskan oleh Permodalan Nasional Berhad (PNB) melalui Amanah Saham Nasional Berhad (ASNB), merupakan salah satu produk pelaburan paling banyak dipegang oleh rakyat Malaysia. Panduan ini menerangkan asas cara ia berfungsi.
 
-![Infografik ASB: pengagihan pendapatan FY2025 dan konsep pembiayaan ASB](assets/asb-infographic.png)
+![Infografik ASB: agihan 6.00 sen seunit untuk 2026 dan konsep pembiayaan ASB](assets/asb-infographic.png)
 
 ## Apa itu ASB?
 
@@ -28,7 +28,17 @@ Pengagihan pendapatan ASB biasanya terdiri daripada dua komponen:
 - **Dividen** — pengagihan asas berdasarkan prestasi dana
 - **Bonus** — pengagihan tambahan apabila prestasi dana membenarkan
 
-Sebagai contoh, bagi tahun kewangan berakhir Disember 2025, ASNB mengisytiharkan pengagihan pendapatan sebanyak 5.75 sen seunit untuk ASB — terdiri daripada 5.20 sen dividen dan 0.55 sen bonus — dengan jumlah pembayaran RM10.4 bilion kepada 11.4 juta pemegang unit.
+**Untuk 2026, ASNB mengumumkan 6.00 sen seunit**, tertinggi dalam tujuh tahun. Jumlahnya dianggarkan RM11.3 bilion untuk 11.9 juta pemegang unit. Maksudnya, baki RM10,000 yang kekal sepanjang tahun dapat RM600. Pemegang unit Kelas B, yang zakatnya dibayar secara kolektif, dapat kira-kira 5.85 sen selepas zakat.
+
+Untuk perbandingan:
+
+| Tahun | Agihan (sen seunit) |
+|---|---:|
+| 2026 | 6.00 |
+| 2025 | 5.75 |
+| 2024 | 5.75 |
+| 2023 | 5.25 |
+| 2018 | 7.00 |
 
 > **Penting:** Kadar dividen dan bonus **berbeza setiap tahun** dan ditentukan oleh prestasi pelaburan sebenar. Jangan anggap kadar tahun lepas sebagai jaminan untuk tahun akan datang.
 
@@ -42,7 +52,7 @@ Sesetengah bank menawarkan pembiayaan khusus untuk melabur dalam ASB — biasa d
 
 **Contoh konsep (bukan jaminan):**
 
-Jika kadar pinjaman efektif bank sekitar 4.4%–4.75% setahun, dan ASB mengagihkan 5.75% setahun, "jurang positif" kasar adalah sekitar 1.00%–1.35%.
+Maybank menyenaraikan kadar efektif sekitar 4.15% hingga 4.55% setahun untuk pembiayaan ASB. Jika ASB mengagihkan 6.00%, jurang kasarnya sekitar 1.45% hingga 1.85%. Tetapi dengan agihan 5.25% seperti pada 2023, jurang itu mengecil kepada 0.70% hingga 1.10%. Kadar bank berubah, jadi minta sebut harga terkini.
 
 > **Risiko:** Jurang ini **tidak dijamin setiap tahun**. Jika dividen ASB jatuh di bawah kadar faedah pinjaman pada tahun tertentu, anda masih perlu membayar ansuran pinjaman penuh walaupun pulangan pelaburan lebih rendah. Pembiayaan ASB meningkatkan potensi pulangan, tetapi turut meningkatkan risiko kewangan anda — ia bukan strategi bebas risiko.
 
@@ -73,5 +83,7 @@ ASB ialah dana amanah saham harga tetap yang popular dalam kalangan rakyat Malay
 
 ## Sumber
 
-- ASNB — Pengagihan Pendapatan ASB
-- PNB — Kenyataan Media Pengagihan Pendapatan
+- [RTM: ASB umum 6.00 sen seunit, tertinggi dalam tujuh tahun (17 Disember 2026)](https://berita.rtm.gov.my/niaga/senarai-berita-niaga/senarai-artikel/asb-umum-dividen-6-00-sen-seunit-tertinggi-dalam-tujuh-tahun/)
+- [RinggitPlus: Dividen ASB 2026 dan sejarah kadar sejak 2018](https://ringgitplus.com/ms/blog/berita-kewangan-peribadi/asb-umum-dividen-6-sen-seunit-simpanan-rm10000-dapat-rm600.html)
+- [The Star: ASB declares 5.75 sen for 2025](https://www.thestar.com.my/business/business-news/2025/12/19/amanah-saham-nasional-declares-575-senunit-dividend-for-asb-fund)
+- [Maybank: ASB Financing-i, kadar efektif](https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/loans/investment/asb_financing_i.page)

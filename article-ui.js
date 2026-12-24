@@ -24,28 +24,30 @@
     if (heads.length >= 2) {
       const toc = el("aside", "art-toc", `<b>📑 Dalam artikel ini</b><nav>${links}</nav><div class="art-fs">Saiz teks <button type="button" data-fs="-1" aria-label="Kecilkan teks">A−</button><button type="button" data-fs="1" aria-label="Besarkan teks">A+</button></div>`);
       layout.append(toc);
-      const mtoc = el("details", "art-mtoc", `<summary>📑 Dalam artikel ini</summary><nav>${links}</nav>`);
+      const mtoc = el("details", "art-mtoc", `<summary>📑 Dalam artikel ini <span>${heads.length} bahagian</span></summary><nav>${links}</nav>`);
       content.before(mtoc);
       mtoc.addEventListener("click", e => { if (e.target.closest("a")) mtoc.open = false; });
     }
 
-    // Masa baca + butang kongsi dalam baris meta
-    const meta = article.querySelector(".article-meta");
-    if (meta) {
-      const words = content.innerText.trim().split(/\s+/).length;
-      meta.append(el("span", null, `⏱️ ${Math.max(1, Math.round(words / 200))} min baca`));
-      const share = el("span", "art-share", `<a href="https://wa.me/?text=${encodeURIComponent(title + " " + pageUrl)}" target="_blank" rel="noopener">WhatsApp</a><button type="button">🔗 Salin pautan</button>`);
+    // Butang kongsi: ringkas dalam baris meta, penuh di hujung artikel
+    const shareBox = compact => {
+      const share = el("span", "art-share", `<a href="https://wa.me/?text=${encodeURIComponent(title + " " + pageUrl)}" target="_blank" rel="noopener">WhatsApp</a><button type="button">${compact ? "🔗 Salin" : "🔗 Salin pautan"}</button>`);
       share.querySelector("button").addEventListener("click", async () => {
         try { await navigator.clipboard.writeText(pageUrl); toast("Pautan disalin ✓"); } catch { toast(pageUrl); }
       });
-      meta.append(share);
-    }
+      return share;
+    };
+    const meta = article.querySelector(".article-meta");
+    if (meta) meta.append(shareBox(true));
 
     // Jadual boleh skrol di telefon; gambar boleh dizum
     content.querySelectorAll("table").forEach(t => { if (!t.parentElement.classList.contains("table-wrap")) { const w = el("div", "table-wrap"); t.before(w); w.append(t); } });
     content.querySelectorAll(".article-figure img").forEach(img => img.addEventListener("click", () => {
-      const lb = el("div", "art-lightbox"); const big = el("img"); big.src = img.src; big.alt = img.alt;
-      lb.append(big); lb.addEventListener("click", () => lb.remove()); document.body.append(lb);
+      // Di telefon gambar dibuka pada saiz yang boleh dibaca dan boleh digerakkan
+      const lb = el("div", "art-lightbox", '<button type="button" aria-label="Tutup gambar">✕</button>'); const big = el("img"); big.src = img.src; big.alt = img.alt;
+      const close = () => { lb.remove(); document.removeEventListener("keydown", onKey); }; const onKey = e => { if (e.key === "Escape") close(); };
+      lb.setAttribute("role", "dialog"); lb.setAttribute("aria-modal", "true"); lb.setAttribute("aria-label", img.alt || "Gambar");
+      lb.append(big); lb.addEventListener("click", close); document.addEventListener("keydown", onKey); document.body.append(lb); lb.querySelector("button").focus();
     }));
 
     // Saiz teks (disimpan dalam pelayar)
@@ -60,11 +62,12 @@
 
     // Reaksi (disimpan dalam pelayar sahaja)
     const react = el("div", "art-react", `<b>Artikel ni membantu?</b><div><button type="button" data-r="ya">👍 Membantu</button><button type="button" data-r="baru">💡 Baru tahu</button><button type="button" data-r="kurang">🤔 Kurang jelas</button></div><small>Maklum balas korang bantu kami tulis lebih baik.</small>`);
-    content.after(react);
-    const key = "bmyReact-" + slug, paint = v => react.querySelectorAll("button").forEach(b => b.classList.toggle("on", b.dataset.r === v));
+    react.append(shareBox(false));
+    (article.querySelector(".article-cta") || content).after(react);
+    const key = "bmyReact-" + slug, paint = v => react.querySelectorAll("[data-r]").forEach(b => b.classList.toggle("on", b.dataset.r === v));
     paint(read(key, null));
     react.addEventListener("click", e => {
-      const b = e.target.closest("button"); if (!b) return;
+      const b = e.target.closest("[data-r]"); if (!b) return;
       write(key, b.dataset.r); paint(b.dataset.r); react.querySelector("small").textContent = "Terima kasih! 🙏";
       if (typeof window.gtag === "function") window.gtag("event", "article_reaction", { reaction: b.dataset.r, article: slug });
     });

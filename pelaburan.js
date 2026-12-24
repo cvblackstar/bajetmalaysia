@@ -52,8 +52,8 @@ function formatCompactRM(amount) {
 
 function renderGrowthChart(timeline) {
     const svg = document.getElementById('growthChart');
-    const width = 900, height = 360;
-    const pad = { left: 64, right: 24, top: 28, bottom: 48 };
+    const width = 420, height = 300;
+    const pad = { left: 62, right: 22, top: 20, bottom: 40 };
     const plotW = width - pad.left - pad.right;
     const plotH = height - pad.top - pad.bottom;
 
@@ -68,12 +68,12 @@ function renderGrowthChart(timeline) {
 
     const grid = [0, 0.25, 0.5, 0.75, 1].map(r => {
         const yy = pad.top + plotH * (1 - r);
-        return `<line x1="${pad.left}" y1="${yy}" x2="${width - pad.right}" y2="${yy}" stroke="currentColor" opacity="0.12"/><text x="${pad.left - 10}" y="${yy + 4}" text-anchor="end" font-size="11" fill="currentColor">${formatCompactRM(maxValue * r)}</text>`;
+        return `<line x1="${pad.left}" y1="${yy}" x2="${width - pad.right}" y2="${yy}" stroke="currentColor" opacity="0.12"/><text x="${pad.left - 10}" y="${yy + 4}" text-anchor="end" font-size="13" fill="currentColor">${formatCompactRM(maxValue * r)}</text>`;
     }).join('');
 
     const xTicks = timeline
         .filter((p, i) => i === 0 || i === timeline.length - 1 || (p.month / 12) % Math.max(1, Math.round(maxYear / 5)) === 0)
-        .map(p => `<text x="${x(p.month)}" y="${height - 18}" text-anchor="middle" font-size="11" fill="currentColor">Thn ${Math.round(p.month / 12)}</text>`)
+        .map(p => `<text x="${x(p.month)}" y="${height - 14}" text-anchor="middle" font-size="13" fill="currentColor">Thn ${Math.round(p.month / 12)}</text>`)
         .join('');
 
     svg.innerHTML = `${grid}<polyline points="${contribPoints}" fill="none" stroke="#98a2b3" stroke-width="2" stroke-dasharray="7 5"/><polyline points="${valuePoints}" fill="none" stroke="#0f8b5f" stroke-width="3"/>${xTicks}`;
