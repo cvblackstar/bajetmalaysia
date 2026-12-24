@@ -3,6 +3,8 @@
   var C = KR.kafeConfig, G = KR.config, S = KR.kafeSim, V = KR.kafeScene, A = KR.art, SFX = KR.audio, I = KR.i18n, t = I.t;
   var $ = function (id) { return document.getElementById(id); }, esc = KR.regions.esc;
   var s = S.load(), day = null, speed = 2;
+  // Test builds only: kafe.html#uji opens the cafe without playing region 1 first. Off on the live site.
+  if (!s && window.location.hash === '#uji' && !/(^|\.)bajetmy\.my$/.test(window.location.hostname)) s = S.fresh();
 
   function rm(n) { return (n < 0 ? '-RM' : 'RM') + Math.abs(n).toFixed(2); }
   function rm0(n) { return (n < 0 ? '-RM' : 'RM') + Math.abs(Math.round(n)).toLocaleString('en-MY'); }
