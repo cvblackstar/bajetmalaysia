@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator Nilai Bersih: Harta Tolak Hutang | Bajet MY</title>
+    <meta name="description" content="Kira nilai bersih korang: semua harta tolak semua hutang. Simpan rekod setiap bulan, tengok graf kemajuan dan muat turun imej untuk dikongsi. Percuma, tanpa akaun.">
+    <link rel="stylesheet" href="style.css">
+<style>
+main [hidden]{display:none!important}
+.nw-tools{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.nw-btn{font:800 .88rem "Plus Jakarta Sans",sans-serif;min-height:42px;padding:8px 14px;border:var(--s-bd);border-radius:12px;background:var(--s-lift);color:var(--s-ink);box-shadow:3px 3px 0 var(--s-line);cursor:pointer}
+.nw-btn.y{background:var(--s-y);color:var(--s-on)}.nw-btn:disabled{opacity:.5;cursor:not-allowed}
+.nw-demo{background:var(--s-o);color:var(--s-on);border:var(--s-bd);border-radius:14px;padding:10px 14px;margin:0 0 18px;font-weight:700}
+.nw-demo button{margin-top:8px}
+.nw-group{border:0;padding:0;margin:0 0 24px;min-width:0}
+.nw-group legend{font:800 1.15rem "Bricolage Grotesque",sans-serif;padding:0;margin:0 0 4px;color:var(--s-ink)}
+.nw-group>p{margin:0 0 10px;font-size:.86rem;color:var(--s-muted)}
+.nw-f{display:grid;grid-template-columns:minmax(0,1fr) 168px;gap:2px 12px;align-items:center;padding:8px 0;border-bottom:2px dashed var(--s-dash)}
+.nw-f label{font-weight:800;font-size:.92rem;color:var(--s-ink)}
+.nw-f label.solo{grid-row:1/span 2}
+.nw-f small{grid-column:1;color:var(--s-muted);font-size:.78rem;line-height:1.4}
+.nw-f .input-wrapper{grid-column:2;grid-row:1/span 2}
+.nw-f .input-wrapper span{padding:0 9px}
+.nw-f input,.nw-goal input,.nw-old input[type=text]{width:100%;font:700 1rem "Plus Jakarta Sans",sans-serif;background:transparent;color:var(--s-ink);text-align:right}
+.nw-f.sub{padding-left:16px}.nw-f.sub label{font-weight:700;font-size:.86rem}
+.nw-f.bad .input-wrapper{background:#ffe0e6}.nw-f.bad input{color:#1a1a1a}
+.nw-err{grid-column:1/-1;color:#b3261e;font-size:.82rem;font-weight:700}[data-theme=dark] .nw-err{color:#ffb3bf}
+.nw-sum{display:flex;justify-content:space-between;gap:12px;padding:10px 0 0;font-weight:800;color:var(--s-ink)}
+.nw-live{display:none}
+.nw-hero strong{font-size:clamp(1.7rem,6.4vw,2.7rem);overflow-wrap:anywhere;line-height:1.1}
+.nw-delta{display:inline-block;margin-top:8px;font-weight:800;font-size:.88rem;background:#fff;color:#1a1a1a;border:2px solid var(--s-line);border-radius:999px;padding:3px 12px}
+.nw-two{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0}
+.nw-two div{border:var(--s-bd);border-radius:14px;padding:10px 12px;background:var(--s-lift)}
+.nw-two span{display:block;font-size:.8rem;color:var(--s-muted);font-weight:700}.nw-two strong{font-size:1.08rem;color:var(--s-ink)}
+.nw-goal{margin:16px 0 0}.nw-goal label{font-weight:800;color:var(--s-ink);display:block;margin-bottom:6px}
+.nw-chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 12px}
+.nw-chips button{font:800 .8rem "Plus Jakarta Sans",sans-serif;min-height:34px;padding:4px 11px;border:2px solid var(--s-line);border-radius:999px;background:var(--s-lift);color:var(--s-ink);cursor:pointer}
+.nw-chips button[aria-pressed=true]{background:var(--s-y);color:var(--s-on)}
+.nw-prog{display:flex;justify-content:space-between;gap:10px;font-weight:800;margin-bottom:6px;color:var(--s-ink)}
+.nw-goal .progress-track{height:20px}.nw-goal .progress-fill{height:100%;background:var(--s-g);border-radius:999px;transition:width .3s}
+.nw-goal small,.nw-note{color:var(--s-muted);font-size:.84rem;display:block;margin-top:8px}
+.nw-note a{color:inherit;font-weight:800;text-decoration:underline}
+.nw-tips{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:8px}
+.nw-tips li{background:var(--s-b);color:var(--s-on);border:var(--s-bd);border-radius:14px;padding:10px 12px;font-size:.88rem;font-weight:600}.nw-tips a{color:inherit;font-weight:800;text-decoration:underline}
+.nw-cards{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start;margin-top:28px}
+.nw-card{background:var(--s-paper);border:var(--s-bd);border-radius:22px;box-shadow:6px 6px 0 var(--s-line);padding:24px;min-width:0;color:var(--s-ink)}
+.nw-card.wide{margin-top:28px}
+.nw-card h2{display:inline-block;margin:0 0 14px;font-size:1.2rem;color:var(--s-on);background:var(--s-y);border:var(--s-bd);border-radius:12px;padding:2px 12px;box-shadow:3px 3px 0 var(--s-line)}
+.nw-total{font:800 1.7rem "Bricolage Grotesque",sans-serif;margin:0 0 12px;overflow-wrap:anywhere}
+.nw-total small{font:700 .84rem "Plus Jakarta Sans",sans-serif;white-space:nowrap}
+.nw-bar{display:flex;gap:2px;height:30px;border:2px solid var(--s-line);border-radius:10px;overflow:hidden;background:var(--s-line);margin-bottom:12px}
+.nw-bar.empty{background:var(--s-lift)}
+.nw-bar i{display:flex;align-items:center;min-width:3px;padding-left:6px;font:800 .76rem "Plus Jakarta Sans",sans-serif;background:var(--c);color:var(--t);overflow:hidden;white-space:nowrap}
+.c{--c:var(--l);--t:var(--lt)}[data-theme=dark] .c{--c:var(--d);--t:var(--dt)}
+.nw-row{display:grid;grid-template-columns:16px minmax(0,1fr) auto;gap:2px 10px;align-items:center;padding:9px 8px;margin:0 -8px;border-bottom:2px dashed var(--s-dash);border-radius:10px}
+.nw-row.hot{background:var(--s-soft)}
+.nw-row i{width:16px;height:16px;border-radius:5px;border:2px solid var(--s-line);background:var(--c)}
+.nw-row b{font-weight:800}.nw-row b small{font-weight:700;color:var(--s-muted);margin-left:6px}
+.nw-row strong{text-align:right;font-variant-numeric:tabular-nums}
+.nw-row em{grid-column:3;font-style:normal;font-size:.8rem;font-weight:700;text-align:right}
+.up{color:#0b7a4f}.down{color:#b3261e}[data-theme=dark] .up{color:#7fe3b4}[data-theme=dark] .down{color:#ffb3bf}
+.nw-empty{color:var(--s-muted);font-weight:600;margin:6px 0}
+.nw-chart{position:relative;margin:4px 0 8px;--ln:#257de0}[data-theme=dark] .nw-chart{--ln:#338ced}
+.nw-chart svg{display:block;width:100%;touch-action:pan-y;border-radius:12px}
+.nw-chart text{fill:var(--s-muted);font:600 12px "Plus Jakarta Sans",sans-serif}.nw-chart text.k{fill:var(--s-ink);font-weight:800;font-size:13px}
+.nw-tip{position:absolute;top:0;pointer-events:none;background:var(--s-ink);color:var(--s-paper);border-radius:10px;padding:6px 10px;font-size:.8rem;white-space:nowrap}
+.nw-tip b{display:block;font-size:.95rem}
+.nw-tbl{overflow-x:auto;max-height:340px;overflow-y:auto;border:var(--s-bd);border-radius:14px;margin-top:14px}
+.nw-tbl table{width:100%;border-collapse:collapse;font-size:.9rem}
+.nw-tbl th,.nw-tbl td{padding:8px 10px;text-align:right;border-bottom:2px dashed var(--s-dash);font-variant-numeric:tabular-nums;white-space:nowrap}
+.nw-tbl :is(th,td):first-child{text-align:left}.nw-tbl thead th{position:sticky;top:0;background:var(--s-lift);z-index:1}
+.nw-tbl button{font:800 1.05rem/1 "Plus Jakarta Sans",sans-serif;width:36px;height:36px;padding:0;border:2px solid var(--s-line);border-radius:9px;background:var(--s-lift);color:var(--s-ink);cursor:pointer}
+.nw-card details{border:var(--s-bd);border-radius:14px;background:var(--s-lift);margin-top:14px;padding:0 14px}
+.nw-card summary{cursor:pointer;font-weight:800;padding:12px 0}
+.nw-old{display:grid;grid-template-columns:1fr 1fr 1.4fr auto;gap:10px;align-items:end;padding-bottom:14px}
+.nw-old label{font-weight:700;font-size:.84rem;display:block;margin-bottom:4px}
+.nw-old select{width:100%;min-height:44px;border:var(--s-bd);border-radius:12px;background:var(--s-paper);color:var(--s-ink);font:700 .95rem "Plus Jakarta Sans",sans-serif;padding:0 8px}
+.nw-old .chk{grid-column:1/-1;display:flex;gap:8px;align-items:center;margin:0}
+.nw-status{min-height:1.5em;font-weight:700;font-size:.9rem;margin:10px 0 0}.nw-status button{margin-left:8px;font:800 .84rem "Plus Jakarta Sans",sans-serif;text-decoration:underline;background:none;border:0;color:inherit;cursor:pointer;min-height:32px}
+.nw-slides{display:flex;gap:16px;overflow-x:auto;padding:4px 4px 14px;scroll-snap-type:x proximity}
+.nw-slides figure{flex:0 0 min(250px,70vw);margin:0;scroll-snap-align:start}
+.nw-slides canvas{width:100%;height:auto;display:block;border:2px solid var(--s-line);border-radius:14px}
+.nw-slides button{width:100%;margin-top:10px}
+.nw-check{display:flex;gap:10px;align-items:center;font-weight:700;margin:0 0 14px}
+@media(max-width:860px){.nw-cards{grid-template-columns:minmax(0,1fr)}.nw-card{padding:18px;box-shadow:4px 4px 0 var(--s-line)}.calculator-form-card,.calculator-result-card{padding:18px}
+.nw-live{display:flex;justify-content:space-between;gap:10px;position:sticky;top:78px;z-index:5;background:var(--s-g);color:#1a1a1a;border:var(--s-bd);border-radius:14px;box-shadow:3px 3px 0 var(--s-line);padding:8px 14px;margin-bottom:14px;font-weight:800}
+.nw-live.neg{background:var(--s-loss)}.calculator-result-card{position:static}
+.nw-old{grid-template-columns:1fr 1fr}.nw-old>:nth-child(3),.nw-old>button{grid-column:1/-1}}
+@media(max-width:420px){.nw-tbl th,.nw-tbl td{padding:7px 6px;font-size:.85rem}.nw-f{grid-template-columns:minmax(0,1fr) 142px}.nw-f .input-wrapper span{padding:0 7px;font-size:.8rem}.nw-f input{padding:11px 9px!important}}
+</style>
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="canonical" href="https://bajetmy.my/nilai-bersih.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bajet MY">
+<meta property="og:locale" content="ms_MY">
+<meta property="og:url" content="https://bajetmy.my/nilai-bersih.html">
+<meta property="og:title" content="Kalkulator Nilai Bersih: Harta Tolak Hutang | Bajet MY">
+<meta property="og:description" content="Kira nilai bersih korang: semua harta tolak semua hutang. Simpan rekod setiap bulan, tengok graf kemajuan dan muat turun imej untuk dikongsi. Percuma, tanpa akaun.">
+<meta name="twitter:title" content="Kalkulator Nilai Bersih: Harta Tolak Hutang | Bajet MY">
+<meta name="twitter:description" content="Kira nilai bersih korang: semua harta tolak semua hutang. Simpan rekod setiap bulan, tengok graf kemajuan dan muat turun imej untuk dikongsi. Percuma, tanpa akaun.">
+<meta property="og:image" content="https://bajetmy.my/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://bajetmy.my/assets/og-image.png">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SKRD4Q889Y"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-SKRD4Q889Y');
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Kalkulator Nilai Bersih: Harta Tolak Hutang",
+  "url": "https://bajetmy.my/nilai-bersih.html",
+  "description": "Kira nilai bersih korang: semua harta tolak semua hutang. Simpan rekod setiap bulan, tengok graf kemajuan dan muat turun imej untuk dikongsi. Percuma, tanpa akaun.",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Any",
+  "inLanguage": "ms-MY",
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "MYR"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Bajet MY",
+    "url": "https://bajetmy.my/"
+  }
+}
+</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9164251614891507"
+     crossorigin="anonymous"></script>
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="theme-sticker.css?v=20261222">
+<link rel="stylesheet" href="site-chrome.css?v=20261222b">
+<script src="site-ui.js?v=20261222" data-skin="sticker"></script>
+</head>
+<body>
+<header class="site-header">
+    <div class="header-inner">
+        <a href="index.html" class="logo">Bajet MY</a>
+        <nav class="main-nav"><a href="index.html">Utama</a><a href="index.html#kalkulator">Kalkulator</a><a href="panduan.html">Panduan</a><a href="index.html#apps">Apps</a><a href="tentang-kami.html">Tentang Kami</a></nav>
+    </div>
+</header>
+
+<main>
+<section class="section">
+<div class="container">
+    <div class="section-heading">
+        <span class="eyebrow">KALKULATOR</span>
+        <h1>Berapa Nilai Bersih Korang?</h1>
+        <p>Semua yang korang ada, tolak semua yang korang hutang. Isi sekali, kemas kini setiap bulan, dan tengok sama ada korang makin ke depan.</p>
+    </div>
+
+    <div class="calculator-layout">
+        <div class="calculator-form-card">
+            <h2>Harta dan hutang</h2>
+            <div id="demoBar" class="nw-demo" hidden>Ini nombor contoh dan ia tak disimpan.<br><button type="button" class="nw-btn" id="demoExit">Guna nombor saya</button></div>
+            <div class="nw-live" id="live"><span>Nilai bersih</span><span id="liveNet">RM0</span></div>
+            <div class="nw-tools" id="formTools"><button type="button" class="nw-btn y" id="demoBtn">Cuba contoh</button><button type="button" class="nw-btn" id="clearForm">Kosongkan borang</button></div>
+            <fieldset class="nw-group"><legend>Harta</legend><p>Letak nilai hari ini. Yang tak ada, biar kosong.</p><div id="fieldsA"></div><div class="nw-sum"><span>Jumlah harta</span><span id="sumA">RM0</span></div></fieldset>
+            <fieldset class="nw-group"><legend>Hutang</legend><p>Letak baki yang tinggal, bukan ansuran bulanan.</p><div id="fieldsD"></div><div class="nw-sum"><span>Jumlah hutang</span><span id="sumD">RM0</span></div></fieldset>
+            <p class="nw-note">Nombor ini hanya disimpan dalam pelayar korang. Kami tak nampak dan tak menghantarnya ke mana-mana. <a href="privacy.html">Notis Privasi</a>.</p>
+        </div>
+
+        <div class="calculator-result-card">
+            <h2>Keputusan</h2>
+            <div class="take-home nw-hero" id="hero"><span>Nilai bersih korang</span><strong id="net" aria-live="polite">RM0</strong><div class="nw-delta" id="delta" hidden></div></div>
+            <div class="nw-two"><div><span>Boleh guna sekarang</span><strong id="liquid">RM0</strong></div><div><span>Terkunci atau perlu dijual</span><strong id="locked">RM0</strong></div></div>
+            <button type="button" class="button primary calculate-button" id="saveMonth">Simpan rekod bulan ini</button>
+            <p class="nw-status" id="saveStatus" aria-live="polite"></p>
+            <div class="nw-goal">
+                <label for="goal">Sasaran korang</label>
+                <div class="input-wrapper"><span>RM</span><input type="text" inputmode="decimal" autocomplete="off" id="goal"></div>
+                <div class="nw-chips" id="goalChips"></div>
+                <div id="goalBox"><div class="nw-prog"><span id="goalText"></span><span id="goalPct"></span></div><div class="progress-track" id="goalTrack" role="progressbar" aria-label="Kemajuan ke sasaran" aria-valuemin="0" aria-valuemax="100"><div class="progress-fill" id="goalFill"></div></div><small id="goalNote"></small></div>
+            </div>
+            <ul class="nw-tips" id="tips"></ul>
+        </div>
+    </div>
+
+    <div class="nw-cards">
+        <div class="nw-card"><h2>Harta korang</h2><div id="boxA"></div></div>
+        <div class="nw-card"><h2>Hutang korang</h2><div id="boxD"></div></div>
+    </div>
+
+    <div class="nw-card wide" id="rekod">
+        <h2>Kemajuan setiap bulan</h2>
+        <div class="nw-chart" id="chart"></div>
+        <div id="histBox"></div>
+        <details id="oldBox"><summary>Tambah rekod bulan atau tahun lepas</summary>
+            <form class="nw-old" id="oldForm">
+                <div><label for="oldM">Bulan</label><select id="oldM"></select></div>
+                <div><label for="oldY">Tahun</label><select id="oldY"></select></div>
+                <div><label for="oldNet">Nilai bersih masa tu</label><div class="input-wrapper"><span>RM</span><input type="text" inputmode="decimal" autocomplete="off" id="oldNet"></div></div>
+                <button type="submit" class="nw-btn y">Tambah</button>
+                <label class="chk"><input type="checkbox" id="oldNeg"> Masa tu hutang lebih besar daripada harta (nilai negatif)</label>
+            </form>
+        </details>
+        <details><summary>Sandaran: supaya rekod tak hilang</summary>
+            <p class="nw-note" style="margin-top:0">Rekod duduk dalam pelayar ini sahaja. Ia hilang kalau korang padam data pelayar atau tukar telefon. Safari pada iPhone juga boleh memadamnya selepas lebih kurang 7 hari guna Safari tanpa buka laman ini. Muat turun fail sandaran sekali-sekala, dan pulihkan bila perlu.</p>
+            <div class="nw-tools" style="margin-top:12px"><button type="button" class="nw-btn y" id="backup">Muat turun sandaran</button><button type="button" class="nw-btn" id="restoreBtn">Pulihkan sandaran</button><button type="button" class="nw-btn" id="wipe">Padam semua</button><input type="file" id="restore" accept="application/json,.json" hidden></div>
+            <p class="nw-note" id="backupInfo" style="margin:0 0 14px"></p>
+        </details>
+        <p class="nw-status" id="recStatus" aria-live="polite"></p>
+    </div>
+
+    <div class="nw-card wide" id="kongsi">
+        <h2>Imej untuk dikongsi</h2>
+        <label class="nw-check"><input type="checkbox" id="hideRM"> Sorok jumlah RM, tunjuk peratus sahaja</label>
+        <div class="nw-slides" id="slides"></div>
+        <div class="nw-tools" style="margin:6px 0 0"><button type="button" class="nw-btn y" id="shareAll">Kongsi semua</button><button type="button" class="nw-btn" id="dlAll">Muat turun semua</button></div>
+        <p class="nw-status" id="shareStatus" aria-live="polite"></p>
+    </div>
+
+<section class="calc-guide">
+<h2>Apa itu nilai bersih?</h2>
+<p>Bayangkan korang jual semua yang ada hari ini, lepas tu bayar semua hutang. Apa yang tinggal, itulah nilai bersih. Gaji tunjuk berapa yang masuk. Nilai bersih tunjuk <strong>berapa yang melekat</strong>.</p>
+<h2>Contoh kiraan</h2>
+<p>Ini nombor yang sama kalau korang tekan "Cuba contoh" di atas.</p>
+<div class="tbl"><table><thead><tr><th>Harta</th><th>Nilai</th></tr></thead><tbody><tr><td>Tunai dan akaun bank</td><td>RM8,500</td></tr><tr><td>Simpanan tetap (FD)</td><td>RM10,000</td></tr><tr><td>ASB / ASNB</td><td>RM22,000</td></tr><tr><td>Tabung Haji</td><td>RM4,500</td></tr><tr><td>Saham dan dana</td><td>RM6,000</td></tr><tr><td>Emas</td><td>RM3,000</td></tr><tr><td>KWSP (RM5,200 boleh dikeluarkan)</td><td>RM68,000</td></tr><tr><td>Rumah</td><td>RM320,000</td></tr><tr><td>Kereta</td><td>RM32,000</td></tr><tr><td><strong>Jumlah harta</strong></td><td><strong>RM474,000</strong></td></tr></tbody></table></div>
+<div class="tbl"><table><thead><tr><th>Hutang</th><th>Baki</th></tr></thead><tbody><tr><td>Kad kredit</td><td>RM1,800</td></tr><tr><td>PTPTN</td><td>RM14,200</td></tr><tr><td>Pinjaman rumah</td><td>RM281,000</td></tr><tr><td>Pinjaman kereta</td><td>RM27,500</td></tr><tr><td><strong>Jumlah hutang</strong></td><td><strong>RM324,500</strong></td></tr></tbody></table></div>
+<p>RM474,000 tolak RM324,500 = <strong>nilai bersih RM149,500</strong>. Tapi yang boleh guna sekarang cuma RM59,200.</p>
+<h2>Kenapa kami asingkan duit yang boleh guna?</h2>
+<p>Nilai bersih RM150,000 nampak selesa. Tapi kalau kebanyakannya rumah dan KWSP, korang tetap boleh sesak bila kereta rosak esok. Sebab tu kami tunjuk dua nombor. "Boleh guna sekarang" ialah tunai, FD, ASB, Tabung Haji, saham, emas dan bahagian KWSP yang boleh dikeluarkan.</p>
+<p class="note">Bawah umur 55 tahun, bahagian KWSP yang boleh dikeluarkan bila-bila masa ialah Akaun Fleksibel. Akaun Persaraan dan Akaun Sejahtera ada syaratnya sendiri.</p>
+<h2>Nilai mana nak letak?</h2>
+<ul>
+<li><strong>Rumah:</strong> anggaran harga pasaran sekarang, bukan harga masa beli.</li>
+<li><strong>Kereta:</strong> harga kalau dijual hari ini. Tengok iklan terpakai untuk model dan tahun yang sama. Jangan guna baki pinjaman sebagai harga kereta.</li>
+<li><strong>Emas:</strong> harga kedai beli balik, bukan harga kedai jual.</li>
+<li><strong>KWSP:</strong> jumlah semua akaun dalam aplikasi KWSP i-Akaun.</li>
+<li><strong>ASB yang dicagar:</strong> letak di "Harta lain" sebab belum boleh dikeluarkan, dan letak baki pembiayaannya di "Pinjaman peribadi".</li>
+<li><strong>Hutang:</strong> baki terkini dalam penyata atau aplikasi bank.</li>
+</ul>
+<h2>Soalan lazim</h2>
+<details><summary>Nilai bersih saya negatif. Teruk ke?</summary><p>Tak semestinya. Ramai yang baru habis belajar mula dengan PTPTN, jadi nombor pertama memang boleh negatif. Yang penting arahnya. Kalau bulan ini kurang negatif daripada bulan lepas, korang sedang ke depan.</p></details>
+<details><summary>Berapa yang patut ada ikut umur?</summary><p>Tiada angka rasmi untuk nilai bersih ikut umur. Gaji, tempat tinggal dan tanggungan setiap orang berbeza. Lebih berguna bandingkan diri korang hari ini dengan diri korang setahun lepas. Untuk simpanan persaraan sahaja, cuba <a href="kwsp.html">kalkulator KWSP</a>.</p></details>
+<details><summary>Berapa kerap patut kemas kini?</summary><p>Sebulan sekali dah cukup, misalnya selepas gaji masuk. Harga saham dan emas naik turun, jadi jangan risau sangat pasal satu bulan. Tengok garisan untuk setahun.</p></details>
+<details><summary>Nilai bersih naik, tapi saya tak rasa kaya pun. Kenapa?</summary><p>Biasanya sebab kenaikan itu datang daripada rumah atau KWSP, bukan duit dalam tangan. Tengok kotak "Boleh guna sekarang", dan semak <a href="emergency.html">dana kecemasan</a> korang.</p></details>
+<details><summary>Ada sesiapa boleh nampak nombor saya?</summary><p>Kami tak nampak. Nombor disimpan dalam pelayar korang, dan kalkulator ini memang tak ada pautan kongsi. Imej dan fail sandaran pula dibuat terus dalam peranti korang. Sesiapa yang boleh buka pelayar atau fail sandaran itu boleh membacanya, jadi simpan elok-elok.</p></details>
+<h2>Sumber</h2>
+<ul class="src"><li><a href="https://www.kwsp.gov.my/ms/ahli/akaun-pengguna/penstrukturan-akaun" target="_blank" rel="noopener">KWSP: Penstrukturan akaun ahli bawah 55 tahun</a></li><li><a href="https://webkit.org/tracking-prevention/" target="_blank" rel="noopener">WebKit: Had 7 hari untuk data laman dalam Safari</a></li></ul>
+<p class="src">Contoh dikira oleh Bajet MY. Ini alat untuk rujukan sendiri, bukan nasihat kewangan. <a href="cara-kami-semak.html">Cara kami semak angka</a>.</p>
+</section>
+</div>
+</section>
+</main>
+
+<footer class="site-footer">
+    <div class="footer-inner">
+        <p class="footer-brand">BAJET MY</p>
+        <p>Faham Duit. Urus Duit. Rancang Hidup.</p>
+        <p>Maklumat di laman ini adalah untuk tujuan pendidikan dan rujukan umum sahaja.</p>
+        <p>© 2026 Bajet MY</p>
+    </div>
+<p class="footer-policies"><a href="tentang-kami.html#hubungi-kami">Hubungi Kami</a><a href="cara-kami-semak.html">Cara Kami Semak</a><a href="disclaimer.html">Penafian</a><a href="privacy.html">Privasi</a><a href="affiliate-disclosure.html">Pendedahan Affiliate</a></p>
+</footer>
+<script src="nilai-bersih.js"></script>
+</body>
+</html>

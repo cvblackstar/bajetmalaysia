@@ -23,7 +23,8 @@ const calculatorLinks = {
   'jual-rumah': { href: 'jual-rumah.html', label: 'Kira Untung Jual Rumah Anda' },
   'pendapatan-youtube': { href: 'pendapatan-youtube.html', label: 'Anggarkan Pendapatan YouTube' },
   'bayar-hutang': { href: 'bayar-hutang.html', label: 'Kira Pelan Bayar Hutang Anda' },
-  'gaji-bersih': { href: 'gaji-bersih.html', label: 'Kira Gaji Bersih Anda' }
+  'gaji-bersih': { href: 'gaji-bersih.html', label: 'Kira Gaji Bersih Anda' },
+  'nilai-bersih': { href: 'nilai-bersih.html', label: 'Kira Nilai Bersih Anda' }
 };
 const AUTHOR = { name: 'Mahzuz', page: 'cara-kami-semak.html#penulis' };
 const typeLabels = { berita: 'Berita', 'sudut-pandang': 'Sudut Pandang' };
