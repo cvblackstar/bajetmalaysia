@@ -8,7 +8,7 @@
    - Spouses speak to each other as saya/awak, never aku.
    - Money must add up from a realistic salary: show rent, food and other commitments, not just the one problem expense. Recalculate every figure.
    - The article carries the same story first, then the financial or scam advice, linked back to moments in the story.
-   - Schedule: one day post (12:15 to 1:15 PM) and one night post (8:00 to 10:15 PM), at a different minute each day. Extra posts only when needed.
+   - Schedule: one post a day, at night (8:00 to 10:15 PM), at a different minute each day. Check what is already scheduled first, so no day gets two.
 3. Instagram: **always carousel format** (multiple 1080×1080 slides), link-in-bio in caption.
 4. Threads: **multi-post thread (main post + chained replies)**, text-first — no infographic, no single long infodump.
 
