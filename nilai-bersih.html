@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Kalkulator Nilai Bersih: Harta Tolak Hutang | Bajet MY</title>
-    <meta name="description" content="Kira nilai bersih korang: semua harta tolak semua hutang. Simpan rekod setiap bulan, tengok graf kemajuan dan muat turun imej untuk dikongsi. Percuma, tanpa akaun.">
+    <meta name="description" content="Kira nilai bersih korang: semua harta tolak semua hutang. Simpan rekod setiap bulan, bandingkan dengan bulan lepas dan muat turun imej untuk dikongsi. Percuma, tanpa akaun.">
     <link rel="stylesheet" href="style.css">
 <style>
 main [hidden]{display:none!important}
@@ -61,7 +61,8 @@ main [hidden]{display:none!important}
 .nw-row em{grid-column:3;font-style:normal;font-size:.8rem;font-weight:700;text-align:right}
 .up{color:#0b7a4f}.down{color:#b3261e}[data-theme=dark] .up{color:#7fe3b4}[data-theme=dark] .down{color:#ffb3bf}
 .nw-empty{color:var(--s-muted);font-weight:600;margin:6px 0}
-.nw-chart{position:relative;margin:4px 0 8px;--ln:#257de0}[data-theme=dark] .nw-chart{--ln:#338ced}
+.nw-chart{position:relative;margin:4px 0 8px}
+.nw-chart .bar{fill:var(--s-g);stroke:var(--s-line);stroke-width:2.5}.nw-chart .bar.neg{fill:var(--s-p)}.nw-chart .bar.live{fill-opacity:.4;stroke:var(--s-ink);stroke-dasharray:6 4}.nw-chart .bar.on{fill:var(--s-y);fill-opacity:1}
 .nw-chart svg{display:block;width:100%;touch-action:pan-y;border-radius:12px}
 .nw-chart text{fill:var(--s-muted);font:600 12px "Plus Jakarta Sans",sans-serif}.nw-chart text.k{fill:var(--s-ink);font-weight:800;font-size:13px}
 .nw-tip{position:absolute;top:0;pointer-events:none;background:var(--s-ink);color:var(--s-paper);border-radius:10px;padding:6px 10px;font-size:.8rem;white-space:nowrap}
@@ -100,9 +101,9 @@ main [hidden]{display:none!important}
 <meta property="og:locale" content="ms_MY">
 <meta property="og:url" content="https://bajetmy.my/nilai-bersih.html">
 <meta property="og:title" content="Kalkulator Nilai Bersih: Harta Tolak Hutang | Bajet MY">
-<meta property="og:description" content="Kira nilai bersih korang: semua harta tolak semua hutang. Simpan rekod setiap bulan, tengok graf kemajuan dan muat turun imej untuk dikongsi. Percuma, tanpa akaun.">
+<meta property="og:description" content="Kira nilai bersih korang: semua harta tolak semua hutang. Simpan rekod setiap bulan, bandingkan dengan bulan lepas dan muat turun imej untuk dikongsi. Percuma, tanpa akaun.">
 <meta name="twitter:title" content="Kalkulator Nilai Bersih: Harta Tolak Hutang | Bajet MY">
-<meta name="twitter:description" content="Kira nilai bersih korang: semua harta tolak semua hutang. Simpan rekod setiap bulan, tengok graf kemajuan dan muat turun imej untuk dikongsi. Percuma, tanpa akaun.">
+<meta name="twitter:description" content="Kira nilai bersih korang: semua harta tolak semua hutang. Simpan rekod setiap bulan, bandingkan dengan bulan lepas dan muat turun imej untuk dikongsi. Percuma, tanpa akaun.">
 <meta property="og:image" content="https://bajetmy.my/assets/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://bajetmy.my/assets/og-image.png">
@@ -120,7 +121,7 @@ main [hidden]{display:none!important}
   "@type": "WebApplication",
   "name": "Kalkulator Nilai Bersih: Harta Tolak Hutang",
   "url": "https://bajetmy.my/nilai-bersih.html",
-  "description": "Kira nilai bersih korang: semua harta tolak semua hutang. Simpan rekod setiap bulan, tengok graf kemajuan dan muat turun imej untuk dikongsi. Percuma, tanpa akaun.",
+  "description": "Kira nilai bersih korang: semua harta tolak semua hutang. Simpan rekod setiap bulan, bandingkan dengan bulan lepas dan muat turun imej untuk dikongsi. Percuma, tanpa akaun.",
   "applicationCategory": "FinanceApplication",
   "operatingSystem": "Any",
   "inLanguage": "ms-MY",
@@ -195,6 +196,7 @@ main [hidden]{display:none!important}
 
     <div class="nw-card wide" id="rekod">
         <h2>Kemajuan setiap bulan</h2>
+        <div class="nw-chips" id="viewBox" hidden><button type="button" data-view="m">12 bulan terakhir</button><button type="button" data-view="y">Ikut tahun</button></div>
         <div class="nw-chart" id="chart"></div>
         <div id="histBox"></div>
         <details id="oldBox"><summary>Tambah rekod bulan atau tahun lepas</summary>
@@ -226,17 +228,17 @@ main [hidden]{display:none!important}
 <h2>Apa itu nilai bersih?</h2>
 <p>Bayangkan korang jual semua yang ada hari ini, lepas tu bayar semua hutang. Apa yang tinggal, itulah nilai bersih. Gaji tunjuk berapa yang masuk. Nilai bersih tunjuk <strong>berapa yang melekat</strong>.</p>
 <h2>Contoh kiraan</h2>
-<p>Ini nombor yang sama kalau korang tekan "Cuba contoh" di atas.</p>
-<div class="tbl"><table><thead><tr><th>Harta</th><th>Nilai</th></tr></thead><tbody><tr><td>Tunai dan akaun bank</td><td>RM8,500</td></tr><tr><td>Simpanan tetap (FD)</td><td>RM10,000</td></tr><tr><td>ASB / ASNB</td><td>RM22,000</td></tr><tr><td>Tabung Haji</td><td>RM4,500</td></tr><tr><td>Saham dan dana</td><td>RM6,000</td></tr><tr><td>Emas</td><td>RM3,000</td></tr><tr><td>KWSP (RM5,200 boleh dikeluarkan)</td><td>RM68,000</td></tr><tr><td>Rumah</td><td>RM320,000</td></tr><tr><td>Kereta</td><td>RM32,000</td></tr><tr><td><strong>Jumlah harta</strong></td><td><strong>RM474,000</strong></td></tr></tbody></table></div>
-<div class="tbl"><table><thead><tr><th>Hutang</th><th>Baki</th></tr></thead><tbody><tr><td>Kad kredit</td><td>RM1,800</td></tr><tr><td>PTPTN</td><td>RM14,200</td></tr><tr><td>Pinjaman rumah</td><td>RM281,000</td></tr><tr><td>Pinjaman kereta</td><td>RM27,500</td></tr><tr><td><strong>Jumlah hutang</strong></td><td><strong>RM324,500</strong></td></tr></tbody></table></div>
-<p>RM474,000 tolak RM324,500 = <strong>nilai bersih RM149,500</strong>. Tapi yang boleh guna sekarang cuma RM59,200.</p>
+<p>Contoh rekaan: seseorang yang dah kerja tiga tahun, tinggal dengan keluarga, ada motor dan masih bayar PTPTN. Nombor yang sama keluar kalau korang tekan "Cuba contoh" di atas.</p>
+<div class="tbl"><table><thead><tr><th>Harta</th><th>Nilai</th></tr></thead><tbody><tr><td>Tunai dan akaun bank</td><td>RM3,200</td></tr><tr><td>ASB / ASNB</td><td>RM6,500</td></tr><tr><td>Tabung Haji</td><td>RM1,800</td></tr><tr><td>Emas</td><td>RM900</td></tr><tr><td>KWSP (RM1,900 boleh dikeluarkan)</td><td>RM21,000</td></tr><tr><td>Motor</td><td>RM4,500</td></tr><tr><td><strong>Jumlah harta</strong></td><td><strong>RM37,900</strong></td></tr></tbody></table></div>
+<div class="tbl"><table><thead><tr><th>Hutang</th><th>Baki</th></tr></thead><tbody><tr><td>Kad kredit</td><td>RM650</td></tr><tr><td>BNPL</td><td>RM240</td></tr><tr><td>PTPTN</td><td>RM16,800</td></tr><tr><td>Pinjaman motor</td><td>RM2,900</td></tr><tr><td><strong>Jumlah hutang</strong></td><td><strong>RM20,590</strong></td></tr></tbody></table></div>
+<p>RM37,900 tolak RM20,590 = <strong>nilai bersih RM17,310</strong>. Yang boleh guna sekarang pula RM14,300.</p>
 <h2>Kenapa kami asingkan duit yang boleh guna?</h2>
-<p>Nilai bersih RM150,000 nampak selesa. Tapi kalau kebanyakannya rumah dan KWSP, korang tetap boleh sesak bila kereta rosak esok. Sebab tu kami tunjuk dua nombor. "Boleh guna sekarang" ialah tunai, FD, ASB, Tabung Haji, saham, emas dan bahagian KWSP yang boleh dikeluarkan.</p>
+<p>Dalam contoh tadi, hartanya RM37,900. Tapi kalau motor rosak esok, dia tak boleh guna KWSP yang terkunci untuk bayar bengkel. Sebab tu kami tunjuk dua nombor. "Boleh guna sekarang" ialah tunai, FD, ASB, Tabung Haji, saham, emas dan bahagian KWSP yang boleh dikeluarkan.</p>
 <p class="note">Bawah umur 55 tahun, bahagian KWSP yang boleh dikeluarkan bila-bila masa ialah Akaun Fleksibel. Akaun Persaraan dan Akaun Sejahtera ada syaratnya sendiri.</p>
 <h2>Nilai mana nak letak?</h2>
 <ul>
 <li><strong>Rumah:</strong> anggaran harga pasaran sekarang, bukan harga masa beli.</li>
-<li><strong>Kereta:</strong> harga kalau dijual hari ini. Tengok iklan terpakai untuk model dan tahun yang sama. Jangan guna baki pinjaman sebagai harga kereta.</li>
+<li><strong>Kereta:</strong> harga kalau dijual hari ini. Tengok iklan terpakai untuk model dan tahun yang sama.</li>
 <li><strong>Emas:</strong> harga kedai beli balik, bukan harga kedai jual.</li>
 <li><strong>KWSP:</strong> jumlah semua akaun dalam aplikasi KWSP i-Akaun.</li>
 <li><strong>ASB yang dicagar:</strong> letak di "Harta lain" sebab belum boleh dikeluarkan, dan letak baki pembiayaannya di "Pinjaman peribadi".</li>
@@ -245,7 +247,7 @@ main [hidden]{display:none!important}
 <h2>Soalan lazim</h2>
 <details><summary>Nilai bersih saya negatif. Teruk ke?</summary><p>Tak semestinya. Ramai yang baru habis belajar mula dengan PTPTN, jadi nombor pertama memang boleh negatif. Yang penting arahnya. Kalau bulan ini kurang negatif daripada bulan lepas, korang sedang ke depan.</p></details>
 <details><summary>Berapa yang patut ada ikut umur?</summary><p>Tiada angka rasmi untuk nilai bersih ikut umur. Gaji, tempat tinggal dan tanggungan setiap orang berbeza. Lebih berguna bandingkan diri korang hari ini dengan diri korang setahun lepas. Untuk simpanan persaraan sahaja, cuba <a href="kwsp.html">kalkulator KWSP</a>.</p></details>
-<details><summary>Berapa kerap patut kemas kini?</summary><p>Sebulan sekali dah cukup, misalnya selepas gaji masuk. Harga saham dan emas naik turun, jadi jangan risau sangat pasal satu bulan. Tengok garisan untuk setahun.</p></details>
+<details><summary>Berapa kerap patut kemas kini?</summary><p>Sebulan sekali dah cukup, misalnya selepas gaji masuk. Harga saham dan emas naik turun, jadi jangan risau sangat pasal satu bulan. Tengok arahnya untuk setahun.</p></details>
 <details><summary>Nilai bersih naik, tapi saya tak rasa kaya pun. Kenapa?</summary><p>Biasanya sebab kenaikan itu datang daripada rumah atau KWSP, bukan duit dalam tangan. Tengok kotak "Boleh guna sekarang", dan semak <a href="emergency.html">dana kecemasan</a> korang.</p></details>
 <details><summary>Ada sesiapa boleh nampak nombor saya?</summary><p>Kami tak nampak. Nombor disimpan dalam pelayar korang, dan kalkulator ini memang tak ada pautan kongsi. Imej dan fail sandaran pula dibuat terus dalam peranti korang. Sesiapa yang boleh buka pelayar atau fail sandaran itu boleh membacanya, jadi simpan elok-elok.</p></details>
 <h2>Sumber</h2>

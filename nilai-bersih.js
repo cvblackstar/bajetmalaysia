@@ -20,7 +20,7 @@ const FIELDS = {
 };
 const IDS = [...FIELDS.a, ...FIELDS.d].map(f => f[0]);
 const LIQUID = ["tunai","fd","asb","th","saham","emas"];
-const GOALS = [10000, 50000, 100000, 250000, 500000, 1000000];
+const GOALS = [5000, 10000, 25000, 50000, 100000, 250000];
 
 const rm = n => (n < 0 ? "-" : "") + "RM" + Math.abs(Math.round(n)).toLocaleString("en-US");
 const short = n => { const a = Math.abs(n), s = n < 0 ? "-" : ""; return a >= 1e6 ? s + +(a / 1e6).toFixed(2) + " juta" : a >= 1e3 ? s + +(a / 1e3).toFixed(1) + "k" : s + a; };
@@ -70,13 +70,13 @@ function save() {
 }
 let demo = false, mine = null, state = load();
 
+// Contoh rekaan: kerja tiga tahun, tinggal dengan keluarga, ada motor dan PTPTN. Nombor yang sama dalam jadual di nilai-bersih.html.
 function example() {
   const now = idx(thisMonth());
-  const past = [[36,61000],[30,72500],[24,84000],[18,97800],[12,112400],[9,119000],[6,128300],[4,126900],[3,133600],[2,139800]];
-  return clean({ goal: 250000,
-    in: { tunai: 8500, fd: 10000, asb: 22000, th: 4500, saham: 6000, emas: 3000, kwsp: 68000, kwspCair: 5200, rumah: 320000, kereta: 32000, dKad: 1800, dPtptn: 14200, dRumah: 281000, dKereta: 27500 },
-    hist: [...past.map(([back, net]) => ({ m: fromIdx(now - back), net })),
-      { m: fromIdx(now - 1), a: { tunai: 17800, asb: 26000, saham: 5700, emas: 3000, kwsp: 67000, rumah: 320000, kereta: 32500 }, d: { kad: 2300, ptptn: 14400, rumah: 281600, kereta: 28100 } }] });
+  return clean({ goal: 25000,
+    in: { tunai: 3200, asb: 6500, th: 1800, emas: 900, kwsp: 21000, kwspCair: 1900, kereta: 4500, dKad: 650, dBnpl: 240, dPtptn: 16800, dKereta: 2900 },
+    hist: [...[[5, 10900], [4, 12350], [3, 12300], [2, 13900]].map(([back, net]) => ({ m: fromIdx(now - back), net })),
+      { m: fromIdx(now - 1), a: { tunai: 2900, asb: 8000, emas: 900, kwsp: 20400, kereta: 4550 }, d: { kad: 800, bnpl: 360, ptptn: 16900, kereta: 3050 } }] });
 }
 
 /* ---------- Kiraan ---------- */
@@ -120,7 +120,7 @@ function projection(r) {
 /* ---------- Borang ---------- */
 for (const k of ["a", "d"]) $(k === "a" ? "fieldsA" : "fieldsD").innerHTML = FIELDS[k].map(([id, label, , note]) =>
   `<div class="nw-f${id === "kwspCair" ? " sub" : ""}" data-f="${id}"><label for="f-${id}"${note ? "" : ' class="solo"'}>${label}</label>${note ? `<small id="n-${id}">${note}</small>` : ""}<div class="input-wrapper"><span>RM</span><input type="text" inputmode="decimal" autocomplete="off" placeholder="0" id="f-${id}"${note ? ` aria-describedby="n-${id}"` : ""}></div></div>`).join("");
-$("goalChips").innerHTML = GOALS.map(g => `<button type="button" data-goal="${g}">${g === 1e6 ? "RM1 juta" : rm(g)}</button>`).join("");
+$("goalChips").innerHTML = GOALS.map(g => `<button type="button" data-goal="${g}">${rm(g)}</button>`).join("");
 $("oldM").innerHTML = BULAN.map((b, i) => `<option value="${String(i + 1).padStart(2, "0")}">${b}</option>`).join("");
 { const y = new Date().getFullYear(); $("oldY").innerHTML = Array.from({ length: 40 }, (_, i) => `<option>${y - i}</option>`).join(""); $("oldM").value = "01"; }
 
@@ -151,7 +151,6 @@ function tips(r) {
   if (r.net < 0) out.push("Nilai bersih negatif biasa berlaku pada orang yang baru mula kerja dan masih ada PTPTN atau pinjaman besar. Yang penting, nombor ini naik dari bulan ke bulan.");
   if (v.dKad) out.push(`Baki kad kredit korang ${rm(v.dKad)}. Kalau tak dibayar penuh, faedahnya biasanya 15% hingga 18% setahun. <a href="bayar-hutang.html">Kira bila boleh habis</a>.`);
   if (v.kereta && v.dKereta > v.kereta) out.push(`Baki pinjaman kereta lebih tinggi ${rm(v.dKereta - v.kereta)} daripada harga jualnya. Kalau jual sekarang, korang masih perlu tambah duit.`);
-  if (v.kereta && v.kereta === v.dKereta) out.push("Harga kereta sama dengan baki pinjaman. Semak semula: letak harga kalau dijual hari ini, bukan baki pinjaman.");
   if (r.A && r.liquid < r.A * .1) out.push(`Cuma ${rm(r.liquid)} daripada ${rm(r.A)} harta korang boleh guna sekarang. <a href="emergency.html">Semak dana kecemasan</a>.`);
   $("tips").innerHTML = out.slice(0, 3).map(t => `<li>${t}</li>`).join("");
 }
@@ -196,145 +195,127 @@ function history() {
   }).reverse().join("")}</tbody></table></div>`;
 }
 
-/* ---------- Graf ---------- */
-function scale(h) {
-  let lo = Math.min(0, ...h.map(x => x.net)), hi = Math.max(0, ...h.map(x => x.net));
-  const goal = state.goal && state.goal <= hi * 1.8 ? state.goal : 0;
-  hi = Math.max(hi, goal) || 1000;
-  const rough = (hi - lo) / 4, mag = 10 ** Math.floor(Math.log10(rough)), step = [1, 2, 2.5, 5, 10].map(s => s * mag).find(s => s >= rough);
-  const ticks = []; for (let t = Math.floor(lo / step) * step; t < hi + step * .999; t += step) ticks.push(Math.round(t));
-  return { lo: ticks[0], hi: ticks[ticks.length - 1], ticks, goal, x0: idx(h[0].m), x1: idx(h[h.length - 1].m) };
+/* ---------- Graf tiang ---------- */
+// Ikut bulan: satu ruang bagi setiap bulan (paling banyak 12), bulan tanpa rekod dibiar kosong. Ikut tahun: rekod terakhir setiap tahun.
+let view = "m";
+function columns() {
+  const h = series(); if (!h.length) return { slots: [], wide: false };
+  const end = h[h.length - 1], years = [...new Set(h.map(x => x.m.slice(0, 4)))], wide = years.length > 1 && idx(end.m) - idx(h[0].m) > 11, slots = [];
+  if (wide && view === "y") for (let y = Math.max(+years[0], +end.m.slice(0, 4) - 11); y <= +end.m.slice(0, 4); y++) slots.push({ label: String(y), rec: h.filter(x => +x.m.slice(0, 4) === y).pop() || null });
+  else for (let i = Math.max(idx(h[0].m), idx(end.m) - 11); i <= idx(end.m); i++) slots.push({ label: BLN[i % 12], year: i % 12 === 0 || !slots.length ? String(Math.floor(i / 12)) : "", rec: h.find(x => x.m === fromIdx(i)) || null });
+  return { slots, wide };
 }
-function xLabels(s, width, gap) {
-  const span = s.x1 - s.x0;
-  if (!span) return [[s.x0, brief(fromIdx(s.x0))]];
-  if (span <= 18) { const every = Math.max(1, Math.ceil((span + 1) / Math.max(2, Math.floor(width / gap)))), out = []; for (let i = s.x1; i >= s.x0; i -= every) out.push([i, BLN[i % 12] + " " + String(Math.floor(i / 12)).slice(2)]); return out; }
-  const first = Math.ceil(s.x0 / 12), last = Math.floor(s.x1 / 12), every = Math.max(1, Math.ceil((last - first + 1) / Math.max(1, Math.floor(width / gap)))), out = [];
-  for (let y = last; y >= first; y -= every) out.push([y * 12, String(y)]);
-  return out;
+function scale(list) {
+  const lo = Math.min(0, ...list.map(x => x.net)), hi = Math.max(0, ...list.map(x => x.net)) || (lo ? 0 : 1000);
+  const rough = (hi - lo) / 3, mag = 10 ** Math.floor(Math.log10(rough)), step = [1, 2, 2.5, 5, 10].map(s => s * mag).find(s => s >= rough), ticks = [];
+  for (let t = Math.floor(lo / step) * step; t < hi + step * .999; t += step) ticks.push(Math.round(t));
+  return { lo: ticks[0], hi: ticks[ticks.length - 1], ticks };
 }
 let hover = null;
 function chart() {
-  const host = $("chart"), h = series();
-  if (!h.length) { host.innerHTML = '<p class="nw-empty">Isi borang dan tekan "Simpan rekod". Setiap bulan yang disimpan jadi satu titik pada graf ini.</p>'; hover = null; return; }
-  const W = Math.max(260, host.clientWidth || 600), H = W < 520 ? 250 : 320, L = 58, R = 22, T = 30, B = 30, s = scale(h);
-  const X = i => s.x1 === s.x0 ? (L + W - R) / 2 : L + (i - s.x0) / (s.x1 - s.x0) * (W - L - R), Y = v => T + (s.hi - v) / (s.hi - s.lo) * (H - T - B);
-  const pts = h.map(x => [X(idx(x.m)), Y(x.net)]), line = pts.map(p => p.map(v => v.toFixed(1)).join(",")).join(" L"), last = pts[pts.length - 1], base = Y(0).toFixed(1);
-  const label = rm(h[h.length - 1].net), anchor = s.x1 === s.x0 ? "middle" : "end";
-  host.innerHTML = `<svg viewBox="0 0 ${W} ${H}" height="${H}" tabindex="0" role="img" aria-label="Graf nilai bersih dari ${long(h[0].m)} (${rm(h[0].net)}) hingga ${long(h[h.length - 1].m)} (${label}). Guna anak panah kiri dan kanan untuk baca setiap rekod.">` +
-    s.ticks.map(t => `<line x1="${L}" x2="${W - R}" y1="${Y(t)}" y2="${Y(t)}" stroke="currentColor" stroke-opacity="${t ? .13 : .45}"/><text x="${L - 8}" y="${Y(t) + 4}" text-anchor="end">${short(t)}</text>`).join("") +
-    xLabels(s, W - L - R, 58).map(([i, t]) => `<text x="${X(i)}" y="${H - 8}" text-anchor="middle">${t}</text>`).join("") +
-    `<path d="M${pts[0][0].toFixed(1)},${base} L${line} L${last[0].toFixed(1)},${base}Z" fill="var(--ln)" fill-opacity=".12"/>` +
-    (s.goal ? `<line x1="${L}" x2="${W - R}" y1="${Y(s.goal)}" y2="${Y(s.goal)}" stroke="var(--s-muted)" stroke-width="1.5" stroke-dasharray="6 4"/><text x="${L + 4}" y="${Y(s.goal) - 7}">Sasaran ${rm(s.goal)}</text>` : "") +
-    `<path d="M${line}" fill="none" stroke="var(--ln)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>` +
-    (pts.length <= 40 ? pts.map(p => `<circle cx="${p[0]}" cy="${p[1]}" r="4" fill="var(--ln)" stroke="var(--s-paper)" stroke-width="2"/>`).join("") : "") +
-    `<circle cx="${last[0]}" cy="${last[1]}" r="6" ${h[h.length - 1].live ? 'fill="var(--s-paper)" stroke="var(--ln)" stroke-width="3"' : 'fill="var(--ln)" stroke="var(--s-paper)" stroke-width="2"'}/><text class="k" x="${last[0] + (anchor === "end" ? 6 : 0)}" y="${last[1] - 13}" text-anchor="${anchor}">${label}</text>` +
-    `<g id="cross" visibility="hidden"><line y1="${T}" y2="${H - B}" stroke="currentColor" stroke-opacity=".5"/><circle r="7" fill="var(--ln)" stroke="var(--s-paper)" stroke-width="2"/></g></svg><div class="nw-tip" hidden></div>${h[h.length - 1].live ? '<p class="nw-note">Titik kosong ialah nombor bulan ini yang belum disimpan.</p>' : ""}`;
-  const svg = host.firstChild, cross = $("cross"), tip = host.children[1];
+  const host = $("chart"), { slots, wide } = columns(), recs = slots.filter(s => s.rec);
+  $("viewBox").hidden = !wide; $("viewBox").querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", b.dataset.view === view));
+  if (!recs.length) { host.innerHTML = '<p class="nw-empty">Isi borang dan tekan "Simpan rekod". Setiap bulan yang disimpan jadi satu tiang di sini.</p>'; hover = null; return; }
+  const W = Math.max(260, host.clientWidth || 600), H = W < 520 ? 250 : 300, L = 50, R = 6, T = 26, B = 42, s = scale(recs.map(x => x.rec));
+  const slot = (W - L - R) / Math.max(slots.length, 4), bw = Math.min(64, slot * .64), X = i => L + slot * (i + .5), Y = v => T + (s.hi - v) / (s.hi - s.lo) * (H - T - B), all = recs.length <= 6, lastRec = recs[recs.length - 1];
+  host.innerHTML = `<svg viewBox="0 0 ${W} ${H}" height="${H}" tabindex="0" role="img" aria-label="Graf tiang nilai bersih, ${long(recs[0].rec.m)} (${rm(recs[0].rec.net)}) hingga ${long(lastRec.rec.m)} (${rm(lastRec.rec.net)}). Guna anak panah kiri dan kanan untuk baca setiap rekod.">` +
+    s.ticks.map(t => `<line x1="${L}" x2="${W - R}" y1="${Y(t)}" y2="${Y(t)}" stroke="currentColor" stroke-opacity="${t ? .13 : .6}"/><text x="${L - 8}" y="${Y(t) + 4}" text-anchor="end">${short(t)}</text>`).join("") +
+    slots.map((c, i) => {
+      const lab = `<text x="${X(i)}" y="${H - 22}" text-anchor="middle">${slot < 36 && c.label.length === 4 && +c.label ? "'" + c.label.slice(2) : c.label}</text>${c.year ? `<text x="${X(i)}" y="${H - 6}" text-anchor="middle">${c.year}</text>` : ""}`;
+      if (!c.rec) return lab;
+      const n = c.rec.net, y = Math.min(Y(n), Y(0)), hgt = Math.max(2, Math.abs(Y(n) - Y(0)));
+      return lab + `<rect class="bar${n < 0 ? " neg" : ""}${c.rec.live ? " live" : ""}" x="${X(i) - bw / 2}" y="${y}" width="${bw}" height="${hgt}" rx="4"/>` + (all || c === lastRec ? `<text class="k" x="${Math.min(X(i), W - 24)}" y="${n < 0 ? y + hgt + 16 : y - 8}" text-anchor="middle">${short(n)}</text>` : "");
+    }).join("") + `</svg><div class="nw-tip" hidden></div>${lastRec.rec.live ? '<p class="nw-note">Tiang bergaris putus-putus ialah nombor bulan ini yang belum disimpan.</p>' : ""}`;
+  const svg = host.firstChild, tip = host.children[1], bars = [...svg.querySelectorAll(".bar")], at = recs.map(c => slots.indexOf(c));
   const show = i => {
-    hover = i; if (i === null) { cross.setAttribute("visibility", "hidden"); tip.hidden = true; return; }
-    const [x, y] = pts[i], ln = cross.firstChild, dot = cross.lastChild;
-    ln.setAttribute("x1", x); ln.setAttribute("x2", x); dot.setAttribute("cx", x); dot.setAttribute("cy", y); cross.setAttribute("visibility", "visible");
-    tip.innerHTML = `<b>${rm(h[i].net)}</b>${long(h[i].m)}${h[i].live ? " (belum disimpan)" : ""}`; tip.hidden = false;
-    tip.style.left = Math.max(0, Math.min(W - tip.offsetWidth, x - tip.offsetWidth / 2)) + "px"; tip.style.top = (y > T + 70 ? y - tip.offsetHeight - 14 : y + 16) + "px";
+    hover = i; bars.forEach((b, j) => b.classList.toggle("on", j === i)); tip.hidden = i === null; if (i === null) return;
+    const r = recs[i].rec; tip.innerHTML = `<b>${rm(r.net)}</b>${long(r.m)}${r.live ? " (belum disimpan)" : ""}`;
+    tip.style.left = Math.max(0, Math.min(W - tip.offsetWidth, X(at[i]) - tip.offsetWidth / 2)) + "px"; tip.style.top = Math.max(0, Math.min(Y(r.net), Y(0)) - tip.offsetHeight - (all || i === recs.length - 1 ? 26 : 8)) + "px";
   };
-  const near = e => { const b = svg.getBoundingClientRect(), x = (e.clientX - b.left) / b.width * W; let best = 0; pts.forEach((p, i) => { if (Math.abs(p[0] - x) < Math.abs(pts[best][0] - x)) best = i; }); show(best); };
+  const near = e => { const b = svg.getBoundingClientRect(), x = (e.clientX - b.left) / b.width * W; let best = 0; at.forEach((a, i) => { if (Math.abs(X(a) - x) < Math.abs(X(at[best]) - x)) best = i; }); show(best); };
   svg.addEventListener("pointermove", near); svg.addEventListener("pointerdown", near);
   svg.addEventListener("pointerleave", () => show(null)); svg.addEventListener("blur", () => show(null));
-  svg.addEventListener("keydown", e => { const step = { ArrowLeft: -1, ArrowRight: 1 }[e.key]; if (!step) return; e.preventDefault(); show(hover === null ? pts.length - 1 : Math.max(0, Math.min(pts.length - 1, hover + step))); });
+  svg.addEventListener("keydown", e => { const step = { ArrowLeft: -1, ArrowRight: 1 }[e.key]; if (!step) return; e.preventDefault(); show(hover === null ? recs.length - 1 : Math.max(0, Math.min(recs.length - 1, hover + step))); });
 }
+$("viewBox").addEventListener("click", e => { const v = e.target.dataset.view; if (!v) return; view = v; chart(); queueSlides(); });
 
-/* ---------- Imej 1080 x 1350 ---------- */
+/* ---------- Imej 1080 x 1080 ---------- */
 const INK = "#1a1a1a", MUTE = "#4b4b4b", HEAD = '"Bricolage Grotesque","Plus Jakarta Sans",sans-serif', BODY = '"Plus Jakarta Sans",sans-serif';
+const YELLOW = "#ffd23f", PINK = "#ff8fb1", GREEN = "#5fd39b", BLUE = "#7ab8ff", CREAM = "#fff6e5";
 function slideList(r) {
   const out = [];
-  if (r.A || r.D) out.push(["ringkas", slideNet]);
-  if (r.A) out.push(["harta", (c, x) => slideParts(c, x, "a")]);
-  if (r.D) out.push(["hutang", (c, x) => slideParts(c, x, "d")]);
-  if (series().length > 1) out.push(["graf", slideChart]);
+  if (r.A || r.D) out.push(["kiraan", slideSum]);
+  if (r.A) out.push(["simpanan", slideWhere]);
+  if (columns().slots.filter(s => s.rec).length > 1) out.push(["tiang", slideBars]);
   return out;
 }
 const round = (c, x, y, w, h, r) => { r = Math.min(r, w / 2, h / 2); c.beginPath(); c.moveTo(x + r, y); c.arcTo(x + w, y, x + w, y + h, r); c.arcTo(x + w, y + h, x, y + h, r); c.arcTo(x, y + h, x, y, r); c.arcTo(x, y, x + w, y, r); c.closePath(); };
 const rr = (c, x, y, w, h, r, fill, line) => { round(c, x, y, w, h, r); if (fill) { c.fillStyle = fill; c.fill(); } if (line) { c.strokeStyle = INK; c.lineWidth = line; c.stroke(); } };
+const card = (c, x, y, w, h, fill) => { rr(c, x + 10, y + 10, w, h, 30, INK); rr(c, x, y, w, h, 30, fill, 6); };
 function text(c, t, x, y, size, o = {}) {
   const font = s => `${o.w || 800} ${s}px ${o.body ? BODY : HEAD}`; c.font = font(size);
   while (o.max && size > 18 && c.measureText(t).width > o.max) c.font = font(--size);
   c.fillStyle = o.fill || INK; c.textAlign = o.align || "left"; c.textBaseline = "alphabetic"; c.fillText(t, x, y); return c.measureText(t).width;
 }
-function frame(c, page, pages, title, sub) {
-  c.fillStyle = "#fff6e5"; c.fillRect(0, 0, 1080, 1350); c.fillStyle = "rgba(26,26,26,.12)";
-  for (let y = 20; y < 1350; y += 40) for (let x = 20; x < 1080; x += 40) { c.beginPath(); c.arc(x, y, 2.2, 0, 7); c.fill(); }
-  rr(c, 72, 92, 960, 1130, 44, INK); rr(c, 60, 80, 960, 1130, 44, "#fff", 6);
-  c.font = `800 34px ${BODY}`; const w = c.measureText("NILAI BERSIH").width + 56; rr(c, 110, 50, w, 64, 32, "#ff8fb1", 5); text(c, "NILAI BERSIH", 138, 94, 34, { body: 1 });
-  if (demo) { rr(c, 770, 50, 200, 64, 32, "#ff9f4a", 5); text(c, "CONTOH", 870, 94, 34, { body: 1, align: "center" }); }
-  text(c, title, 110, 222, 84, { max: 860 }); text(c, sub, 112, 280, 38, { body: 1, w: 700, fill: MUTE, max: 860 });
-  text(c, "Kira korang punya: bajetmy.my/nilai-bersih", 72, 1296, 34, { body: 1 });
-  for (let i = 0; i < pages; i++) rr(c, 1016 - (pages - i) * 30, 1274, 18, 18, 9, i === page ? INK : "rgba(26,26,26,.25)");
+function frame(c, title, tag) {
+  c.fillStyle = CREAM; c.fillRect(0, 0, 1080, 1080); c.fillStyle = "rgba(26,26,26,.12)";
+  for (let y = 20; y < 980; y += 40) for (let x = 20; x < 1080; x += 40) { c.beginPath(); c.arc(x, y, 2.2, 0, 7); c.fill(); }
+  c.font = `800 60px ${HEAD}`; const w = c.measureText(title).width + 64;
+  c.save(); c.translate(60, 52); c.rotate(-.025); rr(c, 8, 18, w, 100, 24, INK); rr(c, 0, 10, w, 100, 24, PINK, 6); text(c, title, 32, 82, 60); c.restore();
+  text(c, demo ? "Contoh" : tag, 1020, 116, 36, { body: 1, align: "right", fill: MUTE });
+  c.fillStyle = INK; c.fillRect(0, 984, 1080, 96); text(c, "Kira korang punya di bajetmy.my/nilai-bersih", 540, 1045, 36, { body: 1, align: "center", fill: CREAM });
 }
-function pill(c, t, x, y, good) { c.font = `800 36px ${BODY}`; const w = c.measureText(t).width + 52; rr(c, x, y, w, 66, 33, good ? "#5fd39b" : "#ffc9d6", 5); text(c, t, x + 26, y + 46, 36, { body: 1 }); }
 const growth = (now, old) => old > 0 ? Math.abs((now - old) / old * 100).toFixed(1).replace(/\.0$/, "") + "%" : "";
-function slideNet(c, x) {
-  const { r, hide } = x; frame(c, x.i, x.n, "Nilai bersih saya", long(r.now));
-  rr(c, 118, 338, 860, 210, 30, INK); rr(c, 110, 330, 860, 210, 30, r.net < 0 ? "#ffc9d6" : "#ffd23f", 6);
-  text(c, hide ? "RM ••••••" : rm(r.net), 540, 482, 136, { align: "center", max: 800 });
-  const diff = r.prev ? r.net - r.prev.net : 0;
-  if (diff) { const g = growth(r.net, r.prev.net); pill(c, `${arrow(diff)} ${hide ? g || (diff > 0 ? "Naik" : "Turun") : rm(Math.abs(diff))} sejak ${brief(r.prev.m)}`, 110, 588, diff > 0); }
-  let y = diff ? 760 : 690;
-  if (state.goal) {
-    const pct = pctOf(r.net, state.goal);
-    text(c, hide ? "Sasaran saya" : "Sasaran " + rm(state.goal), 110, y, 46, { max: 640 }); text(c, pct + "%", 970, y, 62, { align: "right" });
-    rr(c, 110, y + 30, 860, 58, 29, "#fff", 6); if (pct) { c.save(); round(c, 113, y + 33, 854, 52, 26); c.clip(); c.fillStyle = "#5fd39b"; c.fillRect(113, y + 33, 854 * pct / 100, 52); c.restore(); }
-    text(c, pct >= 100 ? "Sasaran dicapai" : hide ? `Lagi ${100 - pct}%` : `Lagi ${rm(state.goal - r.net)}`, 110, y + 146, 36, { body: 1, w: 700, fill: MUTE }); y += 200;
-  }
-  const cell = (cx, name, v) => { rr(c, cx, y, 420, 170, 26, "#fff6e5", 5); text(c, name, cx + 30, y + 62, 34, { body: 1, w: 700, fill: MUTE }); text(c, v, cx + 30, y + 130, 58, { max: 360 }); };
-  const share = v => r.A ? Math.round(v / r.A * 100) + "%" : "0%";
-  if (hide) { cell(110, "Boleh guna sekarang", share(r.liquid)); cell(550, "Hutang banding harta", r.A ? share(r.D) : "-"); } else { cell(110, "Harta", rm(r.A)); cell(550, "Hutang", rm(r.D)); }
+const change = (now, old, m, hide) => now === old ? `Sama macam ${brief(m)}` : `${now > old ? "Naik" : "Turun"} ${hide ? growth(now, old) : rm(Math.abs(now - old))} sejak ${brief(m)}`.replace("  ", " ");
+// 1. Susun sebagai kiraan: yang ada, tolak yang hutang, sama dengan nilai bersih
+function slideSum(c, { r, hide }) {
+  const part = v => r.A ? Math.round(v / r.A * 100) + "%" : "-", show = v => hide ? part(v) : rm(v);
+  frame(c, "Harta tolak hutang", long(r.now));
+  const line = (y, h, fill, name, v, size) => { card(c, 130, y, 880, h, fill); text(c, name, 170, y + h / 2 + 14, 40, { body: 1, max: 330 }); text(c, v, 970, y + h / 2 + size * .34, size, { align: "right", max: 460 }); };
+  const sign = (t, y) => { c.beginPath(); c.arc(110, y, 48, 0, 7); c.fillStyle = "#fff"; c.fill(); c.strokeStyle = INK; c.lineWidth = 6; c.stroke(); c.fillStyle = INK; c.fillRect(86, y - (t === "=" ? 15 : 5), 48, 10); if (t === "=") c.fillRect(86, y + 5, 48, 10); };
+  line(220, 150, GREEN, "Yang saya ada", show(r.A), 76); line(414, 150, BLUE, "Yang saya hutang", show(r.D), 76); sign("-", 392);
+  line(640, 210, YELLOW, "Nilai bersih", show(r.net), 108); sign("=", 602);
+  text(c, r.prev ? change(r.net, r.prev.net, r.prev.m, hide) : hide ? "Peratus daripada semua harta" : "Bulan pertama saya kira", 540, 932, 40, { body: 1, align: "center", max: 940 });
 }
-function slideParts(c, x, k) {
-  const { r, hide } = x, total = k === "a" ? r.A : r.D, list = rows(k, r).filter(v => v.v), old = r.prev && r.prev[k] ? total - sum(r.prev[k]) : 0;
-  frame(c, x.i, x.n, k === "a" ? "Harta saya" : "Hutang saya", long(r.now));
-  let y = 326;
-  if (!hide) { c.font = `800 72px ${HEAD}`; const w = Math.min(600, c.measureText(rm(total)).width) + 56; rr(c, 116, y + 6, w, 104, 24, INK); rr(c, 110, y, w, 104, 24, "#ffd23f", 5); text(c, rm(total), 138, y + 78, 72, { max: 600 });
-    if (old) text(c, `${arrow(old)} ${short(Math.abs(old))}`, 970, y + 70, 44, { body: 1, align: "right", fill: (k === "a") === old > 0 ? "#0b7a4f" : "#b3261e", max: 230 }); y += 150; }
-  c.save(); round(c, 110, y, 860, 76, 20); c.clip(); c.fillStyle = INK; c.fillRect(110, y, 860, 76);
-  const room = 860 - (list.length - 1) * 5; let px = 110;
-  list.forEach((v, i) => { const w = i === list.length - 1 ? 970 - px : Math.max(4, room * v.v / total); c.fillStyle = HUE[v.i][0]; c.fillRect(px, y, w, 76); if (w > 92) text(c, v.pct, px + 16, y + 50, 34, { body: 1, fill: inkOn(HUE[v.i][0]) }); px += w + 5; });
-  c.restore(); rr(c, 110, y, 860, 76, 20, null, 6); y += 104;
-  const step = Math.min(126, (1190 - y) / list.length);
-  list.forEach((v, i) => {
-    const my = y + step * (i + .5); if (i) { c.strokeStyle = "rgba(26,26,26,.22)"; c.lineWidth = 3; c.setLineDash([10, 9]); c.beginPath(); c.moveTo(110, y + step * i); c.lineTo(970, y + step * i); c.stroke(); c.setLineDash([]); }
-    rr(c, 112, my - 19, 38, 38, 11, HUE[v.i][0], 4); const w = text(c, v.name, 172, my + 14, 40, { body: 1, max: 400 }); text(c, v.pct, 172 + w + 16, my + 14, 32, { body: 1, w: 700, fill: MUTE });
-    if (hide) return;
-    const d = v.diff ? `${arrow(v.diff)} ${short(Math.abs(v.diff))}` : ""; text(c, rm(v.v), 970, my + (d ? 0 : 14), 38, { body: 1, align: "right", max: 290 });
-    if (d) text(c, d, 970, my + 29, 25, { body: 1, align: "right", fill: (k === "a") === v.diff > 0 ? "#0b7a4f" : "#b3261e" });
+// 2. Berapa boleh guna sekarang, berapa yang terkunci
+function slideWhere(c, { r, hide }) {
+  frame(c, "Duit saya di mana?", long(r.now));
+  const cair = Math.min(state.in.kwspCair || 0, state.in.kwsp || 0), names = Object.fromEntries(GROUPS.a), list = (o, last) => Object.entries(o).filter(([, v]) => v).map(([g, v]) => [g === "kwsp" ? last : names[g], v]).sort((x, y) => y[1] - x[1]);
+  const p = r.A ? Math.round(r.liquid / r.A * 100) : 0, take = g => r.a[g] || 0;
+  const cols = [["Boleh guna sekarang", r.liquid, p, GREEN, list({ tunai: take("tunai"), asb: take("asb"), saham: take("saham"), emas: take("emas"), kwsp: cair }, "KWSP boleh keluar")], ["Terkunci atau perlu dijual", r.locked, 100 - p, BLUE, list({ kwsp: take("kwsp") - cair, rumah: take("rumah"), kereta: take("kereta"), lain: take("lain") }, "KWSP terkunci")]];
+  const fits = z => cols.every(k => k[4].every(([n, v]) => { c.font = `700 ${z}px ${BODY}`; const w = c.measureText(n).width; c.font = `800 ${z}px ${BODY}`; return w + c.measureText(rm(v)).width <= 384; }));
+  let size = 34; while (size > 18 && !fits(size)) size--;
+  cols.forEach(([name, total, pct, fill, items], i) => {
+    const x = 60 + i * 490; card(c, x, 210, 460, 716, "#fff"); c.save(); round(c, x + 3, 213, 454, 710, 27); c.clip(); c.fillStyle = fill; c.fillRect(x, 210, 460, 270); c.fillStyle = INK; c.fillRect(x, 477, 460, 6); c.restore();
+    text(c, name, x + 230, 272, 33, { body: 1, align: "center", max: 410 }); text(c, pct + "%", x + 230, 386, 112, { align: "center" }); if (!hide) text(c, rm(total), x + 230, 448, 46, { align: "center", max: 400 });
+    if (!items.length) text(c, "Tiada", x + 230, 560, 36, { body: 1, w: 700, align: "center", fill: MUTE });
+    items.forEach(([n, v], j) => { const y = 548 + j * 78; if (hide) text(c, n, x + 230, y, 36, { body: 1, w: 700, align: "center", max: 400 }); else { text(c, n, x + 30, y, size, { body: 1, w: 700 }); text(c, rm(v), x + 430, y, size, { body: 1, align: "right" }); } });
   });
 }
-function slideChart(c, x) {
-  const h = series(), s = scale(h), first = h[0], last = h[h.length - 1], { hide } = x, up = last.net - first.net, g = growth(last.net, first.net);
-  frame(c, x.i, x.n, "Perjalanan saya", `${brief(first.m)} hingga ${brief(last.m)}`);
-  if (up) pill(c, `${arrow(up)} ${hide ? g || (up > 0 ? "Naik" : "Turun") : rm(Math.abs(up)) + (g ? ` (${g})` : "")}`, 110, 322, up > 0);
-  const L = hide ? 130 : 250, R = 940, T = 500, B = 1110, X = i => L + (i - s.x0) / (s.x1 - s.x0) * (R - L), Y = v => T + (s.hi - v) / (s.hi - s.lo) * (B - T);
-  for (const t of s.ticks) { c.strokeStyle = t ? "rgba(26,26,26,.15)" : "rgba(26,26,26,.55)"; c.lineWidth = 2; c.beginPath(); c.moveTo(L, Y(t)); c.lineTo(970, Y(t)); c.stroke(); if (!hide) text(c, short(t), L - 20, Y(t) + 11, 30, { body: 1, w: 700, align: "right", fill: MUTE }); }
-  for (const [i, t] of xLabels(s, R - L, 120)) text(c, t, X(i), 1160, 30, { body: 1, w: 700, align: "center", fill: MUTE });
-  const path = () => { c.beginPath(); h.forEach((p, i) => c[i ? "lineTo" : "moveTo"](X(idx(p.m)), Y(p.net))); };
-  path(); c.lineTo(X(s.x1), Y(0)); c.lineTo(X(s.x0), Y(0)); c.closePath(); c.fillStyle = "rgba(37,125,224,.14)"; c.fill();
-  if (s.goal) { c.strokeStyle = MUTE; c.lineWidth = 3; c.setLineDash([14, 9]); c.beginPath(); c.moveTo(L, Y(s.goal)); c.lineTo(970, Y(s.goal)); c.stroke(); c.setLineDash([]); text(c, hide ? "Sasaran" : "Sasaran " + rm(s.goal), L + 6, Y(s.goal) - 16, 30, { body: 1, fill: MUTE }); }
-  path(); c.strokeStyle = "#257de0"; c.lineWidth = 7; c.lineJoin = c.lineCap = "round"; c.stroke();
-  const dot = (p, r) => { c.beginPath(); c.arc(X(idx(p.m)), Y(p.net), r, 0, 7); c.fillStyle = "#257de0"; c.fill(); c.strokeStyle = "#fff"; c.lineWidth = 5; c.stroke(); };
-  if (h.length <= 40) h.forEach(p => dot(p, 10)); dot(last, 17);
-  if (!hide) text(c, rm(last.net), 975, Y(last.net) - 34, 46, { align: "right", max: 420 });
+// 3. Satu tiang untuk setiap bulan atau tahun
+function slideBars(c, { hide }) {
+  const { slots, wide } = columns(), recs = slots.filter(x => x.rec), first = recs[0].rec, last = recs[recs.length - 1].rec, nets = recs.map(x => x.rec.net), s = { lo: Math.min(0, ...nets), hi: Math.max(0, ...nets) || 1 };
+  frame(c, wide && view === "y" ? "Tahun demi tahun" : "Bulan demi bulan", last.m.slice(0, 4)); card(c, 60, 210, 960, 640, "#fff");
+  const L = 100, R = 980, T = 290, B = s.lo < 0 ? 716 : 760, slot = (R - L) / slots.length, bw = Math.min(130, slot * .7), Y = v => T + (s.hi - v) / (s.hi - s.lo) * (B - T), all = recs.length <= 7;
+  slots.forEach((k, i) => {
+    const x = L + slot * (i + .5); text(c, k.label, x, 818, 32, { body: 1, w: 700, align: "center", fill: MUTE, max: slot - 4 }); if (!k.rec) return;
+    const n = k.rec.net, y = Math.min(Y(n), Y(0)), h = Math.max(6, Math.abs(Y(n) - Y(0))), end = k.rec === last;
+    rr(c, x - bw / 2, y, bw, h, 12, n < 0 ? PINK : end ? YELLOW : GREEN, 5); if (!hide && (all || end || k.rec === first)) text(c, short(n), x, n < 0 ? y + h + 38 : y - 16, 34, { align: "center", max: Math.max(slot * 1.5, 90) });
+  });
+  c.fillStyle = INK; c.fillRect(L, Y(0) - 3, R - L, 6);
+  text(c, change(last.net, first.net, first.m, hide), 540, 932, 40, { body: 1, align: "center", max: 940 });
 }
 
 let timer = 0, visible = false, dirty = true;
 function queueSlides() { dirty = true; clearTimeout(timer); if (visible) timer = setTimeout(drawSlides, 250); }
 async function drawSlides() {
   try { await Promise.all([document.fonts.load(`800 40px ${HEAD}`), document.fonts.load(`800 40px ${BODY}`)]); } catch {}
-  dirty = false; const r = calc(), list = slideList(r), host = $("slides"), names = { ringkas: "Ringkasan", harta: "Harta", hutang: "Hutang", graf: "Graf" };
+  dirty = false; const r = calc(), list = slideList(r), host = $("slides"), names = { kiraan: "Kiraan", simpanan: "Duit saya", tiang: "Graf" };
   if (host.dataset.k !== list.map(v => v[0]).join()) {
     host.dataset.k = list.map(v => v[0]).join();
-    host.innerHTML = list.length ? list.map(([k]) => `<figure><canvas width="1080" height="1350" data-k="${k}" role="img" aria-label="Imej ${names[k]}"></canvas><button type="button" class="nw-btn" data-dl="${k}">Muat turun ${names[k]}</button></figure>`).join("") : '<p class="nw-empty">Isi borang dulu. Imej untuk Instagram, Threads atau WhatsApp akan muncul di sini.</p>';
+    host.innerHTML = list.length ? list.map(([k]) => `<figure><canvas width="1080" height="1080" data-k="${k}" role="img" aria-label="Imej ${names[k]}"></canvas><button type="button" class="nw-btn" data-dl="${k}">Muat turun ${names[k]}</button></figure>`).join("") : '<p class="nw-empty">Isi borang dulu. Imej untuk Instagram, Threads atau WhatsApp akan muncul di sini.</p>';
   }
-  host.querySelectorAll("canvas").forEach((cv, i) => { const c = cv.getContext("2d"); c.clearRect(0, 0, 1080, 1350); list[i][1](c, { r, i, n: list.length, hide: $("hideRM").checked }); });
+  host.querySelectorAll("canvas").forEach((cv, i) => { const c = cv.getContext("2d"); c.clearRect(0, 0, 1080, 1080); list[i][1](c, { r, hide: $("hideRM").checked }); });
   $("shareAll").disabled = $("dlAll").disabled = !list.length;
 }
 new IntersectionObserver(e => { visible = e[0].isIntersecting; if (visible && dirty) drawSlides(); }, { rootMargin: "500px" }).observe($("kongsi"));
